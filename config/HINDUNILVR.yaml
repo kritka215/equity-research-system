@@ -1,0 +1,108 @@
+ticker: HINDUNILVR.NS
+slug: hindunilvr
+company_name: "Hindustan Unilever Limited"
+exchange: NSE
+isin: INE030A01027
+currency: INR
+fy_end_month: 3
+fy_label_offset: 0
+accounting: ind_as_116
+include_leases_in_debt: true
+business_model: consumer_staples_fmcg
+benchmark: "^NSEI"
+secondary_benchmarks: ["^GSPC"]
+peers: [NESTLEIND.NS, BRITANNIA.NS, ITC.NS, GODREJCP.NS, PG, CL, NESN.SW]
+as_of: "2026-11-20"
+valuation_date: "2026-11-20"
+history_start: "2014-01-01"
+
+market:
+  # HUL diluted shares: ~2,349.59M (INR 1 face value)
+  shares_override_m: 2349.59
+  beta_start: "2021-01-01"
+  # FRED INDIRLTLT01STM (India 10Y G-Sec Yield, Oct 2026): 7.38%
+  risk_free_fallback: 0.0738
+  rf_series_fred: "INDIRLTLT01STM"
+  # NSE Close on 2026-11-20: INR 2,052.50
+  price: 2052.50
+  price_date: "2026-11-20"
+  # Damodaran India Equity Risk Premium (Country Risk-Adjusted, Nov 2026): 6.50% (provisional)
+  equity_risk_premium: 0.065
+  # AAA Indian corporate INR borrowing yield approximation: 7.80% (provisional)
+  pre_tax_cost_of_debt: 0.078
+
+forecast:
+  horizon: 5
+  long_run_growth: 0.065
+  terminal_growth: 0.050
+  ronic: 0.35
+  # FMCG Volume-Price-Mix & Cost Structure Drivers (FY2027E-FY2031E, INR)
+  scenarios:
+    Base:
+      # Gradual rural volume recovery + modest pricing/premiumization mix
+      volume_growth: [0.045, 0.050, 0.055, 0.055, 0.050]
+      price_growth:  [0.020, 0.025, 0.025, 0.025, 0.025]
+      mix_growth:    [0.010, 0.010, 0.010, 0.008, 0.008]
+      gross_margin:  [0.490, 0.495, 0.500, 0.505, 0.508]
+      ap_pct:        [0.130, 0.130, 0.128, 0.128, 0.125]
+      other_sga_pct: [0.135, 0.134, 0.132, 0.130, 0.128]
+      da_pct:        [0.023, 0.023, 0.022, 0.022, 0.022]
+      capex_pct:     [0.022, 0.022, 0.022, 0.021, 0.021]
+      tax_rate:      0.255
+      dso:           19.5
+      dio:           52.0
+      dpo:           145.0
+      payout_ratio:  0.90
+      buyback_pct_ni: 0.00
+      net_borrowing: 0.0
+      share_change:  0.000
+      interest_rate_debt: 0.078
+      interest_yield_cash: 0.065
+    Bear:
+      # Commodity inflation (palm oil/crude) + regional competition squeezing A&P/margins
+      volume_growth: [0.020, 0.025, 0.030, 0.035, 0.035]
+      price_growth:  [0.015, 0.020, 0.020, 0.020, 0.020]
+      mix_growth:    [0.005, 0.005, 0.005, 0.005, 0.005]
+      gross_margin:  [0.470, 0.472, 0.475, 0.478, 0.480]
+      ap_pct:        [0.138, 0.138, 0.135, 0.135, 0.132]
+      other_sga_pct: [0.140, 0.138, 0.138, 0.136, 0.135]
+      da_pct:        [0.024, 0.024, 0.023, 0.023, 0.023]
+      capex_pct:     [0.023, 0.023, 0.022, 0.022, 0.022]
+      tax_rate:      0.260
+      dso:           22.0
+      dio:           56.0
+      dpo:           135.0
+      payout_ratio:  0.92
+      buyback_pct_ni: 0.00
+      net_borrowing: 0.0
+      share_change:  0.000
+      interest_rate_debt: 0.082
+      interest_yield_cash: 0.060
+    Bull:
+      # Strong premiumization (Beauty & Wellbeing) + benign input costs
+      volume_growth: [0.060, 0.065, 0.065, 0.060, 0.060]
+      price_growth:  [0.025, 0.030, 0.030, 0.025, 0.025]
+      mix_growth:    [0.015, 0.015, 0.012, 0.012, 0.010]
+      gross_margin:  [0.505, 0.512, 0.518, 0.522, 0.525]
+      ap_pct:        [0.128, 0.126, 0.125, 0.124, 0.122]
+      other_sga_pct: [0.132, 0.130, 0.128, 0.126, 0.124]
+      da_pct:        [0.022, 0.022, 0.021, 0.021, 0.020]
+      capex_pct:     [0.021, 0.021, 0.020, 0.020, 0.020]
+      tax_rate:      0.252
+      dso:           18.0
+      dio:           48.0
+      dpo:           150.0
+      payout_ratio:  0.88
+      buyback_pct_ni: 0.00
+      net_borrowing: 0.0
+      share_change:  0.000
+      interest_rate_debt: 0.075
+      interest_yield_cash: 0.068
+
+corporate_events:
+  - date: "2024-04-24"
+    label: "FY2024 Annual Results (Modest Volume Growth)"
+  - date: "2025-04-24"
+    label: "FY2025 Annual Results & Ice Cream Demerger Update"
+  - date: "2026-04-24"
+    label: "FY2026 Annual Results (Turnover INR 63,763 Cr)"

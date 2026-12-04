@@ -1,0 +1,49 @@
+valuation:
+  valuation_date: "2026-11-20"
+  currency: "USD"
+  forecast_years: 5
+  terminal_growth: 0.025
+
+market:
+  share_price: 32.92
+  diluted_shares: 1480000000
+  beta: 0.70
+  risk_free_rate: 0.0494
+  equity_risk_premium: 0.0441
+  cost_of_debt: 0.055
+  tax_rate: 0.21
+  # Market capitalization is calculated from share_price * diluted_shares.
+  # Debt/cash are read from FY2026 SEC-normalized data.
+  # Cost of debt is a provisional modeling assumption, not a verified bond yield.
+
+forecast:
+  fiscal_years: [2027, 2028, 2029, 2030, 2031]
+  # FY2027: midpoint of management's high-single-digit decline guidance.
+  # FY2028: illustrative moderate decline; management has not quantified it.
+  # FY2029: illustrative market-level recovery; FY2030-31 accelerate.
+  revenue_growth: [-0.08, -0.016, 0.030, 0.040, 0.060]
+  # Normalized GAAP-like operating-margin path. FY2031 is anchored near
+  # the midpoint of management's 12%-14% adjusted operating-margin target.
+  operating_margin: [0.060, 0.065, 0.080, 0.105, 0.125]
+  da_as_revenue: 0.0161
+  capex_as_revenue: 0.0147
+  operating_nwc_as_revenue: null  # calculated from FY2026 AR + inventory - AP
+
+wacc_sensitivity:
+  values: [0.070, 0.075, 0.080, 0.085, 0.090]
+
+terminal_growth_sensitivity:
+  values: [0.015, 0.020, 0.025, 0.030]
+
+sources_and_notes:
+  share_price: "YCharts historical NKE close, 2026-11-20"
+  beta: "WallStreetNumbers reported beta, 2026-11-20; beta varies by provider/lookback"
+  risk_free_rate: "Damodaran November 2026 implied ERP page reports 4.94% US Treasury risk-free rate"
+  equity_risk_premium: "Damodaran implied US ERP, 2026-11-01: 4.41%"
+  management_guidance: "NIKE Investor Day, 2026-11: FY2027 high-single-digit revenue decline; FY2028 decline moderates; FY2029 return to market-level growth; FY2031 incremental revenue about $5bn vs FY2027 and adjusted operating margin 12%-14%"
+  important_limitations:
+    - "FY2028 revenue growth and FY2029-2031 annual growth rates are explicit analyst assumptions, not management-issued annual forecasts."
+    - "The FY2031 operating-margin target is adjusted; this model uses it as a normalized operating-margin anchor, not a GAAP reconciliation."
+    - "Cost of debt is provisional at 5.5%; replace with a market-implied borrowing yield when available."
+    - "Current debt, operating lease liabilities and short-term investments are not fully captured in the supplied normalized dataset; equity bridge currently uses long-term debt and cash only."
+    - "Diluted shares are an input estimate; replace with latest diluted weighted-average shares or current diluted share count from a reliable market source."

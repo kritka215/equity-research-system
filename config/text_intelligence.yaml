@@ -1,0 +1,115 @@
+# Phase 8 — NLP & Text Intelligence Engine Configuration
+# Isolated from frozen Phases 1-7 configurations.
+
+universe:
+  source_config: "config/forensic_universe.yaml"
+  # Representative multi-sector cohort across all 8 sectors in forensic_universe.yaml
+  # (Technology, Semiconductors, Retail/Discretionary, Staples, Healthcare, Industrials, Energy, Telecom)
+  tickers:
+    - MSFT
+    - AAPL
+    - NVDA
+    - INTC
+    - AMZN
+    - WMT
+    - NKE
+    - KO
+    - JNJ
+    - CAT
+    - XOM
+    - VZ
+
+sec_edgar:
+  user_agent: "EquityResearchSystem Kritika Bharadia kritikabharadia215@gmail.com"
+  rate_limit_seconds: 0.2
+  request_timeout_seconds: 30
+  raw_cache_dir: "data/raw/sec/filings"
+  forms:
+    - "10-K"
+    - "10-Q"
+  min_filing_date: "2021-01-01"
+  max_10k_per_company: 4
+  max_10q_per_company: 4
+
+parsing:
+  sections_10k:
+    - "Item 1"
+    - "Item 1A"
+    - "Item 7"
+    - "Item 7A"
+  sections_10q:
+    - "Part I Item 2"
+    - "Part II Item 1A"
+  min_paragraph_chars: 60
+  max_paragraph_chars: 8000
+
+sentiment:
+  loughran_mcdonald:
+    dictionary_path: "data/external/loughran_mcdonald/Loughran-McDonald_MasterDictionary_1993-2025.csv"
+    categories:
+      - "Negative"
+      - "Positive"
+      - "Uncertainty"
+      - "Litigious"
+      - "Strong_Modal"
+      - "Weak_Modal"
+      - "Constraining"
+    negation_window: 3
+  finbert:
+    model_name: "ProsusAI/finbert"
+    enabled: true
+    # Never fabricate model outputs when transformers/torch/weights are unavailable
+    unavailable_policy: "mark_unavailable"
+    max_tokens: 512
+
+guidance:
+  min_confidence: 0.45
+  metrics:
+    - "revenue"
+    - "gross_margin"
+    - "operating_margin"
+    - "operating_income"
+    - "eps"
+    - "capex"
+    - "free_cash_flow"
+    - "tax_rate"
+
+risk_factors:
+  similarity_threshold_unchanged: 0.92
+  similarity_threshold_materially_modified: 0.45
+  categories:
+    - "macroeconomic_rates"
+    - "competition_pricing"
+    - "supply_chain_manufacturing"
+    - "cybersecurity_privacy"
+    - "ai_technology_disruption"
+    - "regulatory_legal"
+    - "geopolitical_trade"
+    - "customer_concentration"
+    - "labor_talent"
+    - "financial_leverage_liquidity"
+
+management_claims:
+  claim_types:
+    - "margin_expansion"
+    - "revenue_growth"
+    - "capex_investment"
+    - "cost_efficiency"
+    - "working_capital_inventory"
+    - "demand_outlook"
+  validation_sources:
+    canonical_panel_path: "data/processed/forensics/universe/raw_canonical_panel.csv"
+    sec_provenance_path: "data/processed/forensics/data_quality/sec_source_provenance.csv"
+
+validation:
+  manual_sample_size: 100
+  random_seed: 42
+  strata_weights:
+    sentiment: 30
+    guidance: 25
+    risk_changes: 25
+    management_claims: 20
+
+outputs:
+  base_dir: "data/processed/text_intelligence"
+  reports_dir: "data/processed/text_intelligence/reports"

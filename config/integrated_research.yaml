@@ -1,0 +1,120 @@
+# Phase 10 — Integrated Investment Thesis & Automated Equity Research Reporting Engine
+# Consumes frozen Phase 1-9 outputs without modifying them.
+
+outputs:
+  base_dir: "data/processed/integrated_research"
+  preserve_history_versions: true
+  generate_pdf: true
+
+company_aliases:
+  NKE:
+    config_path: "config/NKE.yaml"
+    processed_dir: "data/processed/nke"
+    archetype: "consumer_retail"
+    company_name: "NIKE, Inc."
+    exchange: "NYSE"
+  MSFT:
+    config_path: "config/MSFT.yaml"
+    processed_dir: "data/processed/msft"
+    archetype: "technology_software"
+    company_name: "Microsoft Corporation"
+    exchange: "NASDAQ"
+  HINDUNILVR:
+    config_path: "config/HINDUNILVR.yaml"
+    processed_dir: "data/processed/hindunilvr"
+    archetype: "consumer_staples_fmcg"
+    company_name: "Hindustan Unilever Limited"
+    exchange: "NSE"
+  "HINDUNILVR.NS":
+    config_path: "config/HINDUNILVR.yaml"
+    processed_dir: "data/processed/hindunilvr"
+    archetype: "consumer_staples_fmcg"
+    company_name: "Hindustan Unilever Limited"
+    exchange: "NSE"
+  JPM:
+    config_path: "config/JPM.yaml"
+    processed_dir: "data/processed/jpm"
+    archetype: "banking"
+    company_name: "JPMorgan Chase & Co."
+    exchange: "NYSE"
+  ADS:
+    config_path: "config/ADS.yaml"
+    processed_dir: "data/processed/ads"
+    archetype: "consumer_retail"
+    company_name: "adidas AG"
+    exchange: "XETRA"
+  "ADS.DE":
+    config_path: "config/ADS.yaml"
+    processed_dir: "data/processed/ads"
+    archetype: "consumer_retail"
+    company_name: "adidas AG"
+    exchange: "XETRA"
+
+macro_drivers:
+  DGS10:
+    name: "US 10-Year Treasury Yield"
+    fred_prefix: "DGS10"
+    unit: "%"
+    applicable_archetypes: ["consumer_retail", "technology_software", "banking", "industrials_general"]
+    transmission_mechanism: "Changes equity discount rate (risk-free rate in WACC) and corporate borrowing costs; for banks affects net interest margin and securities portfolio duration."
+    operating_driver: "WACC / Cost of Equity & Interest Expense"
+    direction_note: "Higher yields increase WACC and lower DCF present value (judgment-based for NIM)."
+  CPIAUCSL:
+    name: "US Consumer Price Index (Headline)"
+    fred_prefix: "CPIAUCSL"
+    unit: "index"
+    applicable_archetypes: ["consumer_retail", "technology_software", "consumer_staples_fmcg", "industrials_general"]
+    transmission_mechanism: "Drives input-cost inflation (COGS/SG&A) and tests consumer pricing power."
+    operating_driver: "Gross Margin & Operating Expense Growth"
+    direction_note: "Persistent inflation compresses margins unless offset by pricing power."
+  RSAFS:
+    name: "US Retail & Food Services Sales"
+    fred_prefix: "RSAFS"
+    unit: "USD_M"
+    applicable_archetypes: ["consumer_retail"]
+    transmission_mechanism: "Reflects aggregate consumer discretionary spending demand."
+    operating_driver: "Revenue Growth"
+    direction_note: "Stronger retail sales support top-line volume and pricing."
+  DCOILWTICO:
+    name: "WTI Crude Oil Price"
+    fred_prefix: "DCOILWTICO"
+    unit: "USD/bbl"
+    applicable_archetypes: ["consumer_retail", "consumer_staples_fmcg", "industrials_general"]
+    transmission_mechanism: "Impacts freight, logistics, packaging, and petrochemical input costs."
+    operating_driver: "COGS & Gross Margin"
+    direction_note: "Higher crude prices create freight and raw-material margin headwinds."
+  DEXUSEU:
+    name: "USD / EUR Exchange Rate"
+    fred_prefix: "DEXUSEU"
+    unit: "USD per EUR"
+    applicable_archetypes: ["consumer_retail", "technology_software"]
+    transmission_mechanism: "Translates EUR-denominated revenues and costs into USD (or vice versa)."
+    operating_driver: "Reported Revenue Growth & Gross Margin"
+    direction_note: "USD strength creates translation headwind for US multinationals; EUR weakness aids EUR exporters."
+  INDIRLTLT01STM:
+    name: "India 10-Year Government Bond Yield"
+    fred_prefix: "INDIRLTLT01STM"
+    unit: "%"
+    applicable_archetypes: ["consumer_staples_fmcg"]
+    transmission_mechanism: "Sets local INR risk-free rate in WACC and reflects domestic monetary conditions."
+    operating_driver: "INR WACC & Discount Rate"
+    direction_note: "Higher local yields raise INR discount rate."
+  DEXINUS:
+    name: "INR / USD Exchange Rate"
+    fred_prefix: "DEXINUS"
+    unit: "INR per USD"
+    applicable_archetypes: ["consumer_staples_fmcg"]
+    transmission_mechanism: "Affects imported raw material costs (palm oil, packaging) in INR."
+    operating_driver: "Gross Margin (Input Cost)"
+    direction_note: "INR depreciation raises imported commodity costs."
+
+scenarios:
+  base:
+    label: "Base Case"
+    macro_stance: "Trend demand, moderate inflation, stable policy rates"
+  bull:
+    label: "Bull Case"
+    macro_stance: "Resilient demand, easing input inflation, lower discount-rate pressure"
+  bear:
+    label: "Bear Case"
+    macro_stance: "Demand slowdown, sticky input costs, elevated discount rates"

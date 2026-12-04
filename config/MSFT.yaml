@@ -1,0 +1,108 @@
+ticker: MSFT
+slug: msft
+company_name: "Microsoft Corporation"
+exchange: NASDAQ
+cik: "0000789019"
+currency: USD
+fy_end_month: 6
+fy_label_offset: 0
+accounting: us_gaap
+include_leases_in_debt: false
+business_model: technology_software
+benchmark: "^IXIC"
+secondary_benchmarks: ["^GSPC"]
+peers: [GOOGL, AMZN, ORCL, CRM, ADBE]
+as_of: "2026-11-20"
+valuation_date: "2026-11-20"
+history_start: "2014-01-01"
+
+market:
+  # FY2026 10-K Weighted Average Diluted Shares: 7,453.0M
+  shares_override_m: 7453.0
+  beta_start: "2021-01-01"
+  # FRED DGS10 (US 10Y Treasury Yield, 2026-11-20): 4.92%
+  risk_free_fallback: 0.0492
+  rf_series_fred: "DGS10"
+  # NASDAQ Close on 2026-11-20: USD 484.52
+  price: 484.52
+  price_date: "2026-11-20"
+  # Damodaran US Implied ERP (Nov 2026): 4.50%
+  equity_risk_premium: 0.045
+  # AAA-rated Microsoft USD senior unsecured borrowing yield approximation: 5.10%
+  pre_tax_cost_of_debt: 0.051
+
+forecast:
+  horizon: 5
+  long_run_growth: 0.045
+  terminal_growth: 0.030
+  ronic: 0.25
+  # Technology business-model drivers (FY2027E-FY2031E, USD)
+  scenarios:
+    Base:
+      # Sustained Azure/AI cloud demand moderating from 17.8% FY26 toward 10%
+      revenue_growth: [0.145, 0.130, 0.118, 0.108, 0.100]
+      gross_margin:   [0.675, 0.678, 0.682, 0.685, 0.688]
+      rd_pct:         [0.108, 0.106, 0.104, 0.102, 0.100]
+      sm_pct:         [0.078, 0.076, 0.074, 0.072, 0.070]
+      ga_pct:         [0.024, 0.023, 0.023, 0.022, 0.022]
+      da_pct:         [0.125, 0.132, 0.135, 0.132, 0.128]
+      capex_pct:      [0.320, 0.280, 0.240, 0.200, 0.175]
+      sbc_pct:        [0.037, 0.036, 0.035, 0.034, 0.033]
+      tax_rate:       0.195
+      dso:            85.0
+      dio:            4.5
+      dpo:            135.0
+      payout_ratio:   0.20
+      buyback_pct_ni: 0.18
+      net_borrowing:  0.0
+      share_change:   -0.003
+      interest_rate_debt: 0.045
+      interest_yield_cash: 0.042
+    Bear:
+      # AI CapEx digestion + enterprise seat optimization slowdown
+      revenue_growth: [0.095, 0.085, 0.080, 0.075, 0.070]
+      gross_margin:   [0.655, 0.652, 0.650, 0.650, 0.652]
+      rd_pct:         [0.112, 0.112, 0.110, 0.108, 0.108]
+      sm_pct:         [0.082, 0.082, 0.080, 0.080, 0.078]
+      ga_pct:         [0.025, 0.025, 0.025, 0.024, 0.024]
+      da_pct:         [0.135, 0.145, 0.148, 0.145, 0.140]
+      capex_pct:      [0.330, 0.290, 0.250, 0.220, 0.195]
+      sbc_pct:        [0.040, 0.040, 0.039, 0.038, 0.038]
+      tax_rate:       0.205
+      dso:            90.0
+      dio:            5.0
+      dpo:            125.0
+      payout_ratio:   0.22
+      buyback_pct_ni: 0.12
+      net_borrowing:  0.0
+      share_change:   0.000
+      interest_rate_debt: 0.050
+      interest_yield_cash: 0.038
+    Bull:
+      # Accelerated Copilot + Azure AI monetization with faster margin & CapEx leverage
+      revenue_growth: [0.180, 0.165, 0.150, 0.135, 0.120]
+      gross_margin:   [0.688, 0.695, 0.702, 0.708, 0.712]
+      rd_pct:         [0.104, 0.100, 0.098, 0.095, 0.092]
+      sm_pct:         [0.074, 0.071, 0.068, 0.066, 0.064]
+      ga_pct:         [0.022, 0.021, 0.020, 0.020, 0.019]
+      da_pct:         [0.120, 0.125, 0.125, 0.120, 0.115]
+      capex_pct:      [0.300, 0.255, 0.215, 0.180, 0.155]
+      sbc_pct:        [0.035, 0.033, 0.031, 0.030, 0.029]
+      tax_rate:       0.185
+      dso:            80.0
+      dio:            4.0
+      dpo:            140.0
+      payout_ratio:   0.18
+      buyback_pct_ni: 0.24
+      net_borrowing:  0.0
+      share_change:   -0.006
+      interest_rate_debt: 0.042
+      interest_yield_cash: 0.045
+
+corporate_events:
+  - date: "2024-07-30"
+    label: "FY2024 10-K / Q4 Azure & AI CapEx Expansion"
+  - date: "2025-07-30"
+    label: "FY2025 10-K / Cloud & AI Acceleration"
+  - date: "2026-07-29"
+    label: "FY2026 10-K / Record $684B RPO & $116B CapEx"

@@ -1,0 +1,62 @@
+# Phase 9 — Market Efficiency & Backtesting Engine Configuration
+# Strictly isolated from frozen Phases 1-8.
+
+universe:
+  source_config: "config/forensic_universe.yaml"
+  label: "conditional_on_2026_survivors"
+  # Empty list = all 37 companies in forensic_universe.yaml
+  tickers: []
+
+market_data:
+  prices_dir: "data/raw/prices"
+  splits_dir: "data/raw/splits"
+  macro_dir: "data/raw/macro"
+  primary_benchmark: "_GSPC"
+  secondary_benchmark: "_IXIC"
+  risk_free_series: "DTB3"
+  price_field: "Adj Close"
+  start_date: "2018-01-02"
+  end_date: "2026-11-24"
+  max_gap_trading_days: 5
+
+fundamentals:
+  canonical_panel_path: "data/processed/forensics/universe/raw_canonical_panel.csv"
+  forensic_panel_path: "data/processed/forensics/universe/forensic_panel.csv"
+  provenance_path: "data/processed/forensics/data_quality/sec_source_provenance.csv"
+  availability_lag_trading_days: 1
+
+nlp_signals:
+  enabled: true
+  exploratory_only: true
+  sentiment_timeline_path: "data/processed/text_intelligence/sentiment_company_timeline.csv"
+  guidance_timeline_path: "data/processed/text_intelligence/guidance_timeline.csv"
+  risk_changes_path: "data/processed/text_intelligence/risk_factor_changes.csv"
+
+execution:
+  signal_to_execution_lag_days: 1
+  base_cost_bps: 10.0
+  cost_sensitivity_bps:
+    - 0.0
+    - 10.0
+    - 25.0
+    - 50.0
+  short_borrow_annual_bps: 100.0
+  max_position_weight: 0.25
+
+backtest:
+  in_sample_start: "2019-01-01"
+  in_sample_end: "2022-12-31"
+  out_of_sample_start: "2023-01-01"
+  out_of_sample_end: "2026-11-24"
+  price_rebalance_freq: "ME"
+  fundamental_rebalance_freq: "YE"
+  sort_buckets: 3
+  min_eligible_securities: 9
+
+efficiency:
+  lags: [1, 2, 5, 10]
+  variance_ratio_periods: [2, 5, 10, 20]
+  fdr_alpha: 0.05
+
+outputs:
+  base_dir: "data/processed/backtesting"

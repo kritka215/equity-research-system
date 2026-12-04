@@ -1,0 +1,159 @@
+ticker: NKE
+cik: "0000320187"
+currency: USD
+fy_end_month: 5
+fy_label_offset: 0
+accounting: us_gaap
+include_leases_in_debt: false
+benchmark: "^GSPC"
+secondary_benchmarks: [XLY, XRT]
+peers: [LULU, DECK, COLM, UAA, VFC]
+peers_cik:
+  LULU: "0001397187"
+  DECK: "0000910521"
+  COLM: "0001050797"
+  UAA: "0001336917"
+  VFC: "0000103379"
+as_of: "2026-11-20"
+valuation_date: "2026-11-20"
+history_start: "2014-01-01"
+market:
+  # Verified against FY2026 10-K cover page and WeightedAverageNumberOfDilutedSharesOutstanding
+  shares_override_m: 1481.0
+  beta_start: "2021-01-01"
+  risk_free_fallback: 0.0504
+  price: 32.92
+  price_date: "2026-11-20"
+  # Damodaran implied US ERP (November 2026): 4.41%
+  equity_risk_premium: 0.0441
+  # Nike marginal borrowing yield / bond YTM: 5.50%
+  pre_tax_cost_of_debt: 0.055
+forecast:
+  horizon: 5
+  long_run_growth: 0.03
+  terminal_growth: 0.025
+  ronic: 0.15
+scenario_probabilities:
+  bear: 0.25
+  base: 0.50
+  bull: 0.25
+
+# Phase 3 Market Intelligence — Nike-specific dates & macro config
+macro_series:
+  DGS10:       {name: "10Y Treasury Yield", transform: "diff", pub_lag_months: 0}
+  DGS2:        {name: "2Y Treasury Yield", transform: "diff", pub_lag_months: 0}
+  T10Y2Y:      {name: "10Y-2Y Yield Curve Spread", transform: "diff", pub_lag_months: 0}
+  DTB3:        {name: "3M T-Bill Secondary Rate", transform: "diff", pub_lag_months: 0}
+  FEDFUNDS:    {name: "Effective Federal Funds Rate", transform: "diff", pub_lag_months: 1}
+  CPIAUCSL:    {name: "US CPI All Urban", transform: "pct_change", pub_lag_months: 1}
+  CPILFESL:    {name: "US Core CPI ex Food & Energy", transform: "pct_change", pub_lag_months: 1}
+  PCE:         {name: "Personal Consumption Expenditures", transform: "pct_change", pub_lag_months: 1}
+  RSAFS:       {name: "Advance Retail & Food Services Sales", transform: "pct_change", pub_lag_months: 1}
+  RSCCAS:      {name: "Retail Sales: Clothing & Accessories", transform: "pct_change", pub_lag_months: 1}
+  UMCSENT:     {name: "Univ. of Michigan Consumer Sentiment", transform: "diff", pub_lag_months: 0}
+  DTWEXBGS:    {name: "Trade-Weighted Broad USD Index", transform: "pct_change", pub_lag_months: 0}
+  DEXCHUS:     {name: "China/US FX Rate (CNY per USD)", transform: "pct_change", pub_lag_months: 0}
+  DCOILWTICO:  {name: "WTI Crude Oil Price", transform: "pct_change", pub_lag_months: 0}
+  PCOTTINDUSDM: {name: "Global Cotton Price (Monthly)", transform: "pct_change", pub_lag_months: 1}
+
+# Hand-coded guidance-change coding for Nike earnings events (raised / maintained / lowered / withdrawn)
+guidance_events:
+  - event_date: "2023-12-22"
+    fiscal_quarter: "FY24 Q2"
+    guidance_action: "lowered"
+    notes: "Cut FY24 revenue growth outlook to ~1% citing softer macro in Greater China and EMEA"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018723000054/"
+  - event_date: "2024-03-22"
+    fiscal_quarter: "FY24 Q3"
+    guidance_action: "lowered"
+    notes: "Guided 1H FY25 revenue down low-single-digits due to franchise lifecycle transition"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018724000013/"
+  - event_date: "2024-06-28"
+    fiscal_quarter: "FY24 Q4"
+    guidance_action: "lowered"
+    notes: "Guided FY25 revenue down mid-single-digits (Q1 down ~10%); steepest post-COVID reset"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018724000028/"
+  - event_date: "2024-10-02"
+    fiscal_quarter: "FY25 Q1"
+    guidance_action: "lowered"
+    notes: "Withdrew full-year FY25 guidance ahead of CEO Elliott Hill transition; postponed Investor Day"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018724000062/"
+  - event_date: "2024-12-20"
+    fiscal_quarter: "FY25 Q2"
+    guidance_action: "lowered"
+    notes: "Q3 FY25 revenue guided down low-double-digits under Win Now reset"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018724000069/"
+  - event_date: "2025-03-21"
+    fiscal_quarter: "FY25 Q3"
+    guidance_action: "lowered"
+    notes: "Q4 FY25 revenue guided down mid-teens with gross margin compression from inventory clearance"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018725000011/"
+  - event_date: "2025-06-27"
+    fiscal_quarter: "FY25 Q4"
+    guidance_action: "maintained"
+    notes: "Q1 FY26 revenue guided down mid-single-digits; signalled FY25 Q4 as trough of reset"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018725000034/"
+  - event_date: "2025-10-01"
+    fiscal_quarter: "FY26 Q1"
+    guidance_action: "maintained"
+    notes: "Wholesale growth offset Nike Direct reset; maintained sequential stabilization path"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018725000091/"
+  - event_date: "2025-12-19"
+    fiscal_quarter: "FY26 Q2"
+    guidance_action: "maintained"
+    notes: "Reiterated North America wholesale recovery while China remained soft"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018725000138/"
+  - event_date: "2026-04-01"
+    fiscal_quarter: "FY26 Q3"
+    guidance_action: "maintained"
+    notes: "Maintained FY26 stabilization commentary; tariff headwinds noted"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018726000026/"
+  - event_date: "2026-07-01"
+    fiscal_quarter: "FY26 Q4"
+    guidance_action: "lowered"
+    notes: "Guided FY27 classic-franchise pruning and DTC promotional pullback"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018726000076/"
+  - event_date: "2026-10-02"
+    fiscal_quarter: "FY27 Q1"
+    guidance_action: "maintained"
+    notes: "Reiterated FY27 transition year revenue contraction and Win Now execution"
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/"
+
+# Non-earnings corporate & macro/policy announcement dates (ANNOUNCEMENT dates, not effective dates)
+non_earnings_events:
+  - event_date: "2024-09-20"
+    announcement_date: "2024-09-19"
+    event_name: "CEO Transition: Elliott Hill Appointed President & CEO (8-K Item 5.02, after close)"
+    category: "Corporate / Management"
+    confounding_note: "Form 8-K filed 2024-09-19 16:16 ET; Day 0 = 2024-09-20 (also quarterly options expiration)."
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018724000053/"
+  - event_date: "2024-04-11"
+    announcement_date: "2024-04-11"
+    event_name: "Nike On Air Paris Innovation Event"
+    category: "Product / Strategic"
+    confounding_note: "Concurrent US PPI release on 2024-04-11; multi-day media coverage."
+    source_url: "https://about.nike.com/en/newsroom/releases/nike-on-air-paris-innovation-2024"
+  - event_date: "2025-02-03"
+    announcement_date: "2025-02-01"
+    event_name: "US Broad Tariff Announcement (10% China / 25% Mexico & Canada EO)"
+    category: "Tariff / Trade Policy"
+    confounding_note: "Saturday 2025-02-01 announcement -> Day 0 = Monday 2025-02-03; market-wide tariff shock."
+    source_url: "https://www.whitehouse.gov/presidential-actions/2025/02/imposing-duties-to-address-the-synthetic-opioid-supply-chain-in-the-peoples-republic-of-china/"
+  - event_date: "2025-04-03"
+    announcement_date: "2025-04-02"
+    event_name: "US Reciprocal Tariff Announcement (Vietnam 46% / Indonesia / China)"
+    category: "Tariff / Trade Policy"
+    confounding_note: "Announced 2025-04-02 16:00 ET (Liberation Day) -> Day 0 = 2025-04-03; severe market-wide selloff."
+    source_url: "https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/"
+  - event_date: "2025-04-09"
+    announcement_date: "2025-04-09"
+    event_name: "US 90-Day Reciprocal Tariff Pause Announcement (ex-China)"
+    category: "Tariff / Trade Policy"
+    confounding_note: "Intraday announcement ~13:18 ET on 2025-04-09; historic market-wide relief rally."
+    source_url: "https://www.whitehouse.gov/presidential-actions/2025/04/modifying-reciprocal-tariff-rates-to-reflect-trading-partner-retaliation-and-alignment/"
+  - event_date: "2026-11-20"
+    announcement_date: "2026-11-19"
+    event_name: "Leadership / 8-K Item 5.02 Filing (after close)"
+    category: "Corporate / Management"
+    confounding_note: "Filed 2026-11-19 16:18 ET -> Day 0 = 2026-11-20 (as_of date; post-event window truncated)."
+    source_url: "https://www.sec.gov/Archives/edgar/data/320187/000032018726000211/"

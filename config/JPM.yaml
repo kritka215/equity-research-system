@@ -1,0 +1,33 @@
+ticker: JPM
+slug: jpm
+company_name: "JPMorgan Chase & Co."
+exchange: NYSE
+cik: "0000019617"
+currency: USD
+fy_end_month: 12
+accounting: us_gaap_bank
+business_model: banking
+benchmark: "^GSPC"
+as_of: "2026-11-20"
+valuation_date: "2026-11-20"
+history_start: "2014-01-01"
+
+market:
+  beta_start: "2021-01-01"
+  # FRED DGS10 (US 10Y Treasury Yield, 2026-11-20): 4.92%
+  risk_free_fallback: 0.0492
+  rf_series_fred: "DGS10"
+  # NYSE Close on 2026-11-20: USD 310.53
+  price: 310.53
+  price_date: "2026-11-20"
+  # Damodaran US Implied ERP (Nov 2026): 4.50%
+  equity_risk_premium: 0.045
+
+banking_valuation:
+  horizon: 5
+  # Explicit analyst ROE path normalizing from 16.5% toward 15.0% steady-state
+  forecast_roe: [0.165, 0.160, 0.155, 0.152, 0.150]
+  # Total capital distribution ratio (dividends + buybacks as share of common NI)
+  payout_ratio: 0.45
+  terminal_roe: 0.145
+  terminal_growth: 0.035

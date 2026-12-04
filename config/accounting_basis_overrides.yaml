@@ -1,0 +1,48 @@
+events:
+  - event_id: NKE_ASU_2016_09_FY2017_CFO
+    ticker: NKE
+    metric: operating_cash_flow
+    fiscal_year: 2017
+    accounting_standard: ASU_2016-09
+    change_type: retrospective_reclassification
+
+    basis_overrides:
+      - accession_number: "0000320187-16-000381"
+        basis_id: original
+        period_end: "2016-08-31"
+        description: Original FY2017 first-quarter observation
+
+      - accession_number: "0000320187-17-000003"
+        basis_id: original
+        period_end: "2016-11-30"
+        description: Original FY2017 six-month comparative
+
+      - accession_number: "0000320187-17-000031"
+        basis_id: original
+        period_end: "2017-02-28"
+        description: Original FY2017 nine-month comparative
+
+      - accession_number: "0000320187-17-000090"
+        basis_id: original
+        period_end: "2017-05-31"
+        description: Original FY2017 annual observation
+
+      - accession_number: "0000320187-17-000184"
+        basis_id: recast_asu_2016_09
+        period_end: "2016-08-31"
+        description: Recast FY2017 first-quarter comparative
+
+      - accession_number: "0000320187-18-000007"
+        basis_id: recast_asu_2016_09
+        period_end: "2016-11-30"
+        description: Recast FY2017 six-month comparative
+
+      - accession_number: "0000320187-18-000041"
+        basis_id: recast_asu_2016_09
+        period_end: "2017-02-28"
+        description: Recast FY2017 nine-month comparative
+
+      - accession_number: "0000320187-18-000142"
+        basis_id: recast_asu_2016_09
+        period_end: "2017-05-31"
+        description: Recast FY2017 annual comparative

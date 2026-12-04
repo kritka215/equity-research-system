@@ -1,0 +1,126 @@
+ticker: ADS.DE
+slug: ads
+company_name: "adidas AG"
+exchange: XETRA
+isin: DE000A1EWWW0
+currency: EUR
+fy_end_month: 12
+fy_label_offset: 0
+accounting: ifrs_16
+include_leases_in_debt: true
+benchmark: "^GDAXI"
+secondary_benchmarks: ["^GSPC"]
+peers: [NKE, PUM.DE, ONON, DECK, LULU, UAA, VFC, COLM]
+as_of: "2026-11-20"
+valuation_date: "2026-11-20"
+history_start: "2014-01-01"
+
+market:
+  # Verified against FY2025 adidas Annual Report (178.57M diluted shares)
+  shares_override_m: 178.57
+  beta_start: "2021-01-01"
+  # FRED IRLTLT01DEM156N (German 10Y Bund yield, Oct 2026): 3.416%
+  risk_free_fallback: 0.03416
+  rf_series_fred: "IRLTLT01DEM156N"
+  rf_short_series_fred: "IR3TIB01EZM156N"
+  # XETRA Close on 2026-11-20: EUR 165.00
+  price: 165.00
+  price_date: "2026-11-20"
+  # Damodaran Germany / Western Europe Implied ERP (Nov 2026): 4.75% (provisional)
+  equity_risk_premium: 0.0475
+  # Adidas EUR senior corporate borrowing yield approximation: 4.20%
+  pre_tax_cost_of_debt: 0.042
+
+forecast:
+  horizon: 5
+  long_run_growth: 0.04
+  terminal_growth: 0.025
+  ronic: 0.14
+  # Adidas-specific Base / Bear / Bull operating drivers (FY2026E-FY2030E, EUR)
+  scenarios:
+    Base:
+      # Post-Yeezy clean growth normalization; Samba/Gazelle/Campus + Running/Football
+      revenue_growth: [0.065, 0.060, 0.055, 0.050, 0.045]
+      gross_margin:   [0.518, 0.522, 0.525, 0.528, 0.530]
+      sga_pct:        [0.425, 0.418, 0.412, 0.408, 0.405]
+      da_pct:         0.045
+      capex_pct:      0.022
+      tax_rate:       0.250
+      dso:            38.0
+      dio:            165.0
+      dpo:            88.0
+      payout_ratio:   0.35
+      buyback_pct_ni: 0.15
+      sbc_pct:        0.000
+      net_borrowing:  0.0
+      share_change:   -0.005
+      interest_rate_debt: 0.042
+      interest_yield_cash: 0.025
+    Bear:
+      # Terrace trend fades faster + China/US tariff headwinds
+      revenue_growth: [0.015, 0.020, 0.025, 0.030, 0.030]
+      gross_margin:   [0.495, 0.498, 0.500, 0.502, 0.505]
+      sga_pct:        [0.440, 0.436, 0.432, 0.428, 0.425]
+      da_pct:         0.046
+      capex_pct:      0.020
+      tax_rate:       0.265
+      dso:            41.0
+      dio:            180.0
+      dpo:            82.0
+      payout_ratio:   0.35
+      buyback_pct_ni: 0.00
+      sbc_pct:        0.000
+      net_borrowing:  0.0
+      share_change:   0.000
+      interest_rate_debt: 0.045
+      interest_yield_cash: 0.020
+    Bull:
+      # Broad-based brand heat + operating leverage toward 12%+ EBIT margin
+      revenue_growth: [0.095, 0.085, 0.075, 0.065, 0.055]
+      gross_margin:   [0.528, 0.534, 0.540, 0.544, 0.548]
+      sga_pct:        [0.412, 0.405, 0.398, 0.392, 0.388]
+      da_pct:         0.043
+      capex_pct:      0.024
+      tax_rate:       0.240
+      dso:            35.0
+      dio:            150.0
+      dpo:            92.0
+      payout_ratio:   0.35
+      buyback_pct_ni: 0.30
+      sbc_pct:        0.000
+      net_borrowing:  0.0
+      share_change:   -0.010
+      interest_rate_debt: 0.040
+      interest_yield_cash: 0.030
+
+scenario_probabilities:
+  bear: 0.25
+  base: 0.50
+  bull: 0.25
+
+# Adidas-specific corporate & trade events (descriptive event study)
+corporate_events:
+  - event_date: "2022-10-25"
+    announcement_date: "2022-10-25"
+    event_name: "adidas Terminates Yeezy Partnership Immediately"
+    category: "Corporate / Brand"
+    confounding_note: "Company press release; major earnings guidance cut accompanied announcement."
+    source_url: "https://www.adidas-group.com/en/media/press-releases/"
+  - event_date: "2022-11-08"
+    announcement_date: "2022-11-08"
+    event_name: "Bjorn Gulden Appointed CEO Effective Jan 2023"
+    category: "Corporate / Management"
+    confounding_note: "Supervisory Board announcement; overlaps with Q3 2022 earnings cycle."
+    source_url: "https://www.adidas-group.com/en/media/press-releases/"
+  - event_date: "2024-04-17"
+    announcement_date: "2024-04-16"
+    event_name: "adidas Raises FY2024 Guidance on Q1 Preliminary Beat (Terrace Momentum)"
+    category: "Guidance / Earnings"
+    confounding_note: "Ad-hoc announcement after European market close on 2024-04-16."
+    source_url: "https://www.adidas-group.com/en/investors/ad-hoc-announcements/"
+  - event_date: "2025-04-03"
+    announcement_date: "2025-04-02"
+    event_name: "US Reciprocal Tariff Announcement (Vietnam 46% / Indonesia)"
+    category: "Tariff / Trade Policy"
+    confounding_note: "Global market-wide selloff; affects European peers with Asian sourcing."
+    source_url: "https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/"

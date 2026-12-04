@@ -1,0 +1,83 @@
+universe_name: "US Non-Financial Forensic Universe (Phase 7)"
+inclusion_date: "2026-12-04"
+min_fiscal_year: 2019
+max_fiscal_year: 2026
+
+exclusions:
+  - ticker: JPM
+    reason: "Banking / Financial Institution — excluded from industrial Beneish, Sloan, and Altman formulations; preserved in erp_core/banking/."
+  - ticker: ADS.DE
+    reason: "Non-US (German IFRS) issuer — Phase 7 initial panel covers US SEC EDGAR filers."
+  - ticker: HINDUNILVR.NS
+    reason: "Non-US (Indian Ind AS) issuer — Phase 7 initial panel covers US SEC EDGAR filers."
+
+thresholds:
+  ar_vs_rev_growth_spread: 0.10
+  dso_increase_days: 10.0
+  inv_vs_cogs_growth_spread: 0.12
+  dio_increase_days: 12.0
+  min_cash_conversion: 0.70
+  margin_up_min: 0.01
+  cash_conv_drop_min: -0.15
+  ccc_increase_days: 15.0
+  asset_vs_rev_growth_spread: 0.15
+  gw_intang_growth_max: 0.25
+  debt_growth_high: 0.25
+  min_interest_coverage: 2.5
+  max_sbc_pct_rev: 0.05
+  max_share_dilution: 0.03
+  max_etr_swing: 0.10
+
+companies:
+  # Technology & Software (8)
+  - {ticker: MSFT, name: "Microsoft Corporation", cik: "0000789019", sector: "Technology & Software", altman_type: "non_manufacturing", altman_rationale: "Asset-light enterprise software and cloud platform."}
+  - {ticker: AAPL, name: "Apple Inc.", cik: "0000320193", sector: "Technology & Software", altman_type: "non_manufacturing", altman_rationale: "Outsourced contract assembly (Foxconn/Pegatron) + high-margin Services ecosystem; Z'' avoids distortion from negative buyback retained earnings & low PP&E."}
+  - {ticker: GOOGL, name: "Alphabet Inc.", cik: "0001652044", sector: "Technology & Software", altman_type: "non_manufacturing", altman_rationale: "Digital advertising and cloud services."}
+  - {ticker: META, name: "Meta Platforms, Inc.", cik: "0001326801", sector: "Technology & Software", altman_type: "non_manufacturing", altman_rationale: "Digital social/advertising platform."}
+  - {ticker: ORCL, name: "Oracle Corporation", cik: "0001341439", sector: "Technology & Software", altman_type: "non_manufacturing", altman_rationale: "Enterprise database and cloud software."}
+  - {ticker: CRM, name: "Salesforce, Inc.", cik: "0001108524", sector: "Technology & Software", altman_type: "non_manufacturing", altman_rationale: "Enterprise SaaS."}
+  - {ticker: ADBE, name: "Adobe Inc.", cik: "0000796343", sector: "Technology & Software", altman_type: "non_manufacturing", altman_rationale: "Creative & digital experience SaaS."}
+  - {ticker: CSCO, name: "Cisco Systems, Inc.", cik: "0000858877", sector: "Technology & Software", altman_type: "non_manufacturing", altman_rationale: "Outsourced hardware assembly + software/subscription networking model; Z'' more appropriate than traditional manufacturing Z."}
+
+  # Semiconductors (5)
+  - {ticker: NVDA, name: "NVIDIA Corporation", cik: "0001045810", sector: "Semiconductors", altman_type: "non_manufacturing", altman_rationale: "Fabless GPU/AI systems designer (TSMC manufactures wafers) + CUDA software moat; Z'' appropriate for asset-light fabless model."}
+  - {ticker: AMD, name: "Advanced Micro Devices, Inc.", cik: "0000002488", sector: "Semiconductors", altman_type: "non_manufacturing", altman_rationale: "Fabless CPU/GPU designer (outsourced wafer fabrication)."}
+  - {ticker: INTC, name: "Intel Corporation", cik: "0000050863", sector: "Semiconductors", altman_type: "public_manufacturing", altman_rationale: "Integrated Device Manufacturer (IDM) operating capital-intensive wafer fabs."}
+  - {ticker: QCOM, name: "QUALCOMM Incorporated", cik: "0000804328", sector: "Semiconductors", altman_type: "non_manufacturing", altman_rationale: "Fabless SoC designer + IP licensing."}
+  - {ticker: AVGO, name: "Broadcom Inc.", cik: "0001730168", sector: "Semiconductors", altman_type: "non_manufacturing", altman_rationale: "Fabless semiconductor designer + enterprise infrastructure software."}
+
+  # Consumer Discretionary & Retail (7)
+  - {ticker: AMZN, name: "Amazon.com, Inc.", cik: "0001018724", sector: "Consumer Discretionary & Retail", altman_type: "non_manufacturing", altman_rationale: "E-commerce retail + AWS cloud services."}
+  - {ticker: TSLA, name: "Tesla, Inc.", cik: "0001318605", sector: "Consumer Discretionary & Retail", altman_type: "public_manufacturing", altman_rationale: "Vertically integrated automotive and battery manufacturer."}
+  - {ticker: COST, name: "Costco Wholesale Corporation", cik: "0000909832", sector: "Consumer Discretionary & Retail", altman_type: "non_manufacturing", altman_rationale: "Membership warehouse retail."}
+  - {ticker: WMT, name: "Walmart Inc.", cik: "0000104169", sector: "Consumer Discretionary & Retail", altman_type: "non_manufacturing", altman_rationale: "Mass-merchandise retail."}
+  - {ticker: HD, name: "The Home Depot, Inc.", cik: "0000354950", sector: "Consumer Discretionary & Retail", altman_type: "non_manufacturing", altman_rationale: "Home-improvement retail."}
+  - {ticker: MCD, name: "McDonald's Corporation", cik: "0000063908", sector: "Consumer Discretionary & Retail", altman_type: "non_manufacturing", altman_rationale: "Franchised quick-service restaurant operator."}
+  - {ticker: NKE, name: "NIKE, Inc.", cik: "0000320187", sector: "Consumer Discretionary & Retail", altman_type: "non_manufacturing", altman_rationale: "Asset-light brand marketer & wholesaler outsourcing 100% of footwear/apparel manufacturing."}
+
+  # Consumer Staples (3)
+  - {ticker: KO, name: "The Coca-Cola Company", cik: "0000021344", sector: "Consumer Staples", altman_type: "public_manufacturing"}
+  - {ticker: PEP, name: "PepsiCo, Inc.", cik: "0000077476", sector: "Consumer Staples", altman_type: "public_manufacturing"}
+  - {ticker: PG, name: "The Procter & Gamble Company", cik: "0000080424", sector: "Consumer Staples", altman_type: "public_manufacturing"}
+
+  # Healthcare (4)
+  - {ticker: JNJ, name: "Johnson & Johnson", cik: "0000200406", sector: "Healthcare", altman_type: "public_manufacturing"}
+  - {ticker: MRK, name: "Merck & Co., Inc.", cik: "0000310158", sector: "Healthcare", altman_type: "public_manufacturing"}
+  - {ticker: PFE, name: "Pfizer Inc.", cik: "0000078003", sector: "Healthcare", altman_type: "public_manufacturing"}
+  - {ticker: ABT, name: "Abbott Laboratories", cik: "0000001800", sector: "Healthcare", altman_type: "public_manufacturing"}
+
+  # Industrials (5)
+  - {ticker: CAT, name: "Caterpillar Inc.", cik: "0000018230", sector: "Industrials", altman_type: "public_manufacturing"}
+  - {ticker: HON, name: "Honeywell International Inc.", cik: "0000773840", sector: "Industrials", altman_type: "public_manufacturing"}
+  - {ticker: DE, name: "Deere & Company", cik: "0000315189", sector: "Industrials", altman_type: "public_manufacturing"}
+  - {ticker: FDX, name: "FedEx Corporation", cik: "0001048911", sector: "Industrials", altman_type: "non_manufacturing"}
+  - {ticker: UPS, name: "United Parcel Service, Inc.", cik: "0001090727", sector: "Industrials", altman_type: "non_manufacturing"}
+
+  # Energy & Materials (3)
+  - {ticker: XOM, name: "Exxon Mobil Corporation", cik: "0000034088", sector: "Energy & Materials", altman_type: "public_manufacturing"}
+  - {ticker: CVX, name: "Chevron Corporation", cik: "0000093410", sector: "Energy & Materials", altman_type: "public_manufacturing"}
+  - {ticker: FCX, name: "Freeport-McMoRan Inc.", cik: "0000831259", sector: "Energy & Materials", altman_type: "public_manufacturing"}
+
+  # Telecommunications (2)
+  - {ticker: VZ, name: "Verizon Communications Inc.", cik: "0000732712", sector: "Telecommunications", altman_type: "non_manufacturing"}
+  - {ticker: TMUS, name: "T-Mobile US, Inc.", cik: "0001283699", sector: "Telecommunications", altman_type: "non_manufacturing"}

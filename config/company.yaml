@@ -1,0 +1,20 @@
+
+company:
+  name: Nike, Inc.
+  ticker: NKE
+  cik: "0000320187"
+  exchange: NYSE
+  currency: USD
+  fiscal_year_end: May
+
+peers:
+  - LULU
+  - DECK
+  - COLM
+  - UAA
+  - VFC
+
+data:
+  source: SEC_EDGAR
+  historical_years: 10
+

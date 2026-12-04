@@ -1,0 +1,239 @@
+
+company:
+  ticker: NKE
+  taxonomy: us-gaap
+  currency: USD
+
+income_statement:
+  revenue:
+    label: Revenue
+    tags:
+      - SalesRevenueNet
+      - RevenueFromContractWithCustomerExcludingAssessedTax
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  cost_of_revenue:
+    label: Cost of Revenue
+    tags:
+      - CostOfGoodsSold
+      - CostOfGoodsAndServicesSold
+      - CostOfRevenue
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  gross_profit:
+    label: Gross Profit
+    tags:
+      - GrossProfit
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  research_and_development:
+    label: Research and Development Expense
+    tags: []
+    measurement: duration
+    status: not_separately_disclosed
+
+  selling_general_and_administrative:
+    label: Selling, General and Administrative Expense
+    tags:
+      - SellingGeneralAndAdministrativeExpense
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  operating_income:
+    label: Operating Income
+    tags: []
+    measurement: duration
+    status: derived
+
+  interest_income_expense_net:
+    label: Net Non-operating Interest Income (Expense)
+    tags:
+      - InterestIncomeExpenseNonoperatingNet
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  income_before_tax:
+    label: Income Before Tax
+    tags:
+      - IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments
+      - IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  income_tax:
+    label: Income Tax Expense
+    tags:
+      - IncomeTaxExpenseBenefit
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  net_income:
+    label: Net Income
+    tags:
+      - NetIncomeLoss
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  eps_basic:
+    label: Basic Earnings Per Share
+    tags:
+      - EarningsPerShareBasic
+    measurement: duration
+    status: reported
+    calculation_note: Do not derive quarterly EPS by subtracting cumulative EPS.
+
+  eps_diluted:
+    label: Diluted Earnings Per Share
+    tags:
+      - EarningsPerShareDiluted
+    measurement: duration
+    status: reported
+    calculation_note: Do not derive quarterly EPS by subtracting cumulative EPS.
+
+balance_sheet:
+  cash_and_equivalents:
+    label: Cash and Cash Equivalents
+    tags:
+      - CashAndCashEquivalentsAtCarryingValue
+    measurement: instant
+    quarterly_method: period_end_value
+    status: reported
+
+  total_liabilities_and_equity:
+    label: Total Liabilities and Shareholders' Equity
+    tags:
+      - LiabilitiesAndStockholdersEquity
+    measurement: instant
+    quarterly_method: period_end_value
+    status: reported
+    
+  accounts_receivable:
+    label: Accounts Receivable
+    tags:
+      - AccountsReceivableNetCurrent
+    measurement: instant
+    quarterly_method: period_end_value
+    status: reported
+
+  inventory:
+    label: Inventory
+    tags:
+      - InventoryNet
+      - InventoryFinishedGoodsNetOfReserves
+    measurement: instant
+    quarterly_method: period_end_value
+    status: reported
+
+  current_assets:
+    label: Total Current Assets
+    tags:
+      - AssetsCurrent
+    measurement: instant
+    quarterly_method: period_end_value
+    status: reported
+
+  total_assets:
+    label: Total Assets
+    tags:
+      - Assets
+    measurement: instant
+    quarterly_method: period_end_value
+    status: reported
+
+  accounts_payable:
+    label: Accounts Payable
+    tags:
+      - AccountsPayableCurrent
+    measurement: instant
+    quarterly_method: period_end_value
+    status: reported
+
+  current_liabilities:
+    label: Total Current Liabilities
+    tags:
+      - LiabilitiesCurrent
+    measurement: instant
+    quarterly_method: period_end_value
+    status: reported
+
+  total_liabilities:
+    label: Total Liabilities
+    tags: []
+    measurement: instant
+    status: derived
+
+  long_term_debt:
+    label: Long-Term Debt
+    tags:
+      - LongTermDebtNoncurrent
+    measurement: instant
+    quarterly_method: period_end_value
+    status: reported
+
+  shareholders_equity:
+    label: Shareholders' Equity
+    tags:
+      - StockholdersEquity
+    measurement: instant
+    quarterly_method: period_end_value
+    status: reported
+
+cash_flow:
+  operating_cash_flow:
+    label: Cash Flow from Operations
+    tags:
+      - NetCashProvidedByUsedInOperatingActivities
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  capital_expenditure:
+    label: Capital Expenditure
+    tags:
+      - PaymentsToAcquirePropertyPlantAndEquipment
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  depreciation_amortization:
+    label: Depreciation and Amortization
+    tags:
+      - Depreciation
+      - DepreciationDepletionAndAmortization
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+  stock_based_compensation:
+    label: Stock-Based Compensation
+    tags:
+      - ShareBasedCompensation
+    measurement: duration
+    quarterly_method: cumulative_difference
+    status: reported
+
+derived_metrics:
+  operating_income:
+    label: Operating Income
+    section: income_statement
+    formula: gross_profit - selling_general_and_administrative
+    measurement: duration
+    validation_required: true
+
+  total_liabilities:
+    label: Total Liabilities
+    section: balance_sheet
+    formula: total_assets - shareholders_equity
+    measurement: instant
+    validation_required: true
