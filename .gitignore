@@ -2,8 +2,17 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+*.tsbuildinfo
+coverage/
 .ipynb_checkpoints/
 .env
+.env.local
+.env.*.local
+*.log
 *.backup
 *.bak
 *.orig

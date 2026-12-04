@@ -1,0 +1,35 @@
+# Phase 11 — Product & Analytical Audit (`PHASE_11_PRODUCT_AUDIT.md`)
+
+**Date:** 2026-12-04  
+**Branch:** `frontend` (Frozen `master` backend untouched)  
+**Scope:** End-to-end audit of frozen Phases 1–10 backend outputs, `src/api/server.py` API adapter, and the existing frontend workstation across `NKE`, `MSFT`, `HINDUNILVR.NS`, `JPM`, and `ADS.DE`.
+
+---
+
+## 1. Capability Matrix
+
+| Capability | Backend Exists | Data Available | Correctness Verified | API Available | UI Quality (Before Reset) | Required Action |
+|---|---|---|---|---|---|---|
+| **Company Overview & Synthesis** | Yes (Phase 10) | Yes (all 5) | Yes | Yes | Poor — disconnected KPI strip, no business summary/strengths/weaknesses/risks/provisional caveats | Rebuild as executive analyst briefing with real strengths/weaknesses, risks, recent filings, and valuation caveats |
+| **Income Statement, Balance Sheet, Cash Flow** | Yes (Phases 1–6) | Yes (`NKE` 20y, `MSFT` 7y, `HUL` 4y, `ADS` 4y, `JPM` 4y banking) | Yes | Partial (flat summary table only) | Inadequate — single collapsed table, no 3-statement structure, no common-size, no YoY, no reconciliation checks | Build full 3-statement renderer + common-size (%) + YoY + automated 3-statement reconciliation checks |
+| **Financial Analysis & Automatic Insights** | Partial (ratios CSVs) | Yes (all 5) | Yes | Yes | Inadequate — raw tables + 2–4 generic blurbs | Build deterministic multi-factor Insight Engine (growth, margins, expense structure, working capital, cash quality, DuPont 3/5-step) |
+| **DuPont Analysis** | Yes | Yes (non-banks: 20y/7y/4y) | Yes (`recon_error_3step ~ 1e-17`) | Yes | Broken — `roe_3step`, `roe_5step`, `tax_burden`, `interest_burden` formatted as `$M` currency | Fix metric registry (`%` for ROE/margins, `x` for multipliers/burdens/turnover) and render 3-step & 5-step decomposition |
+| **Visual Analytics** | N/A (Frontend) | Yes | N/A | Yes | Weak — small charts without analytical context, missing margin/cash/working-capital/leverage views | Add purposeful analytical charts (growth, margins, CFO vs NI, debt vs cash, CCC components, valuation bridge) with captions |
+| **Industry & Peer Analysis** | Yes (Phase 3/5/6) | Rich for `NKE` (30 tables); summary for `MSFT`/`HUL`/`ADS`/`JPM` | Yes | Yes | Weak — raw CSV dumps without peer comparability explanation | Structure peer benchmarking, highlight banking vs industrial differences, explain comparability |
+| **Forecasting & Financial Modelling** | Yes (Phases 2/5/6) | `NKE` (Base/Bull/Bear + FCFF); `MSFT`/`HUL`/`ADS` (IS/BS/CF bundled scenarios); `JPM` (Residual Income) | Yes | Partial — BS/CF bundled 18/15 rows not split by scenario | Incomplete — missing scenario split for BS/CF, no assumption-to-model linkage | Split `forecast_balance_sheet` & `forecast_cash_flow` by `scenario` in `server.py`; present full 3-statement forecast + drivers |
+| **Assumption Register** | Yes (Phase 10) | Yes (all 5: 10–12 records) | Partial — `valuation_incorporated` field absent in JSON | Yes (missing derived flag) | Misleading — UI checked `r.valuation_incorporated` which was `undefined`, displaying `NO` for WACC & Revenue Growth | Derive `valuation_incorporated` & `affected_model_fields` programmatically in `server.py` from `model_variable` & `valuation_impact` |
+| **Filings & NLP Intelligence** | Yes (Phase 8) | `NKE`, `MSFT` (8 filings, risk changes, guidance, claim validation); `HUL`/`JPM`/`ADS` not in 12-co subset | Yes (with explicit caveats: no FinBERT) | Yes | Raw tables, unclear limitations | Present management commentary, guidance vs outcomes, newly introduced risks, and honest coverage disclosure |
+| **Forensic Accounting & Risk** | Yes (Phase 7) | `NKE`, `MSFT` (8y); `JPM` (N/A banking); `HUL`/`ADS` missing | Yes | Yes | Raw table without score formulas/thresholds/limitations | Explain Beneish M, Sloan Accruals, Piotroski F, Altman Z thresholds, triggers, and archetype applicability |
+| **Valuation Laboratory** | Yes (Phases 1/5/6/10) | `NKE` (DCF + Comps); `MSFT`/`HUL`/`ADS` (DCF scenarios + `PROVISIONAL_UNADJUSTED_IFRS16` for ADS); `JPM` (RI) | Yes | Yes | Partial — missing provisional IFRS 16 banner and full DCF/RI decomposition | Surface DCF/RI bridge, Comps, Sensitivities, and prominent provisional valuation caveats (`ADS.DE` IFRS 16) |
+| **Investment Thesis & Report** | Yes (Phase 10) | Yes (all 5) | Yes | Yes | Acceptable reader, needs tighter epistemic & caveat integration | Structure full institutional thesis + printable/PDF research report with caveats & evidence links |
+
+---
+
+## 2. Mandatory Quality-Control Audit Findings
+
+1. **Issue 1 — DuPont Currency Formatting:** Confirmed. `performance_dupont` stores `roe_3step`, `roe_5step`, `roe_direct`, `ebit_margin`, `net_margin` as decimals (`0.2214` = `22.1%`), `asset_turnover`, `equity_multiplier`, `tax_burden`, `interest_burden` as multiples/ratios (`2.67x`, `0.80x`), and `recon_error_3step` as floating-point residual (`2.77e-17`). Because `inferMetricUnit()` lacked explicit entries for `roe_3step`, `roe_5step`, `roe_direct`, `tax_burden`, `interest_burden`, `recon_error_3step`, `formatMetricByKey()` fell back to `formatMillions()` (`$0.22M`).
+2. **Issue 2 — Adidas (`ADS.DE`) Forecast Consistency:** Confirmed. `data/processed/ads/forecasting/forecast_income_statement.csv`, `forecast_balance_sheet.csv`, and `forecast_cash_flow.csv` contain full 5-year Base/Bull/Bear forecasts (`2026–2030`, `€26,423.7M` Base 2026 revenue, `6.5%` growth, `9.3%` EBIT margin) that directly feed `ads/valuation/dcf_summary.csv` (`PV(FCFF) €10,537.7M`). Phase 10's frozen `data_quality_gate.financial_forecasts` flagged `missing` only because Phase 10 looked for flat `forecast_base_income.csv` rather than `forecasting/forecast_income_statement.csv`. Furthermore, `server.py` previously left `forecast_balance_sheet.csv` (18 rows) and `forecast_cash_flow.csv` (15 rows) unsplit across scenarios.
+3. **Issue 3 — Assumption Register Reconciliation:** Confirmed. Frozen Phase 10 `assumption_register` JSON omits a `valuation_incorporated` boolean field (it has `model_variable`, `assumption_category`, and `valuation_impact`). The frontend previously tested `r.valuation_incorporated ? "YES" : "NO"`, causing `WACC`, `Forecast Revenue Growth`, and `Latest Historical Revenue` to falsely display `NO`.
+4. **Issue 4 — Valuation Confidence (`ADS.DE` IFRS 16 Caveat):** Confirmed. `ads/valuation/dcf_summary.csv` explicitly tags rows with `status: "PROVISIONAL_UNADJUSTED_IFRS16"` (`€301.46/sh` Gordon Growth vs. `€231.62/sh` Method A Diagnostic `CapEx+Lease=D&A`), and `research_report.metadata.data_quality_gate.valuation_outputs` carries `'status': 'available_with_caveats', 'note': 'Provisional DCF pending full lease-note disclosures.'`. This caveat must be surfaced prominently across Overview, Valuation, Thesis, and Research Report.
+5. **Issue 5 — Generic Commentary:** Confirmed. Previous commentary restated 1–2 numbers without decomposition, hypotheses, or analyst next steps.
+6. **Issue 6 — Unit & Metric Correctness:** Audited across all 5 companies; fixes documented in `PHASE_11_ANALYTICAL_REMEDIATION.md`.
