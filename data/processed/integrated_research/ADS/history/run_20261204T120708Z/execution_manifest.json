@@ -1,0 +1,9 @@
+{
+  "ticker": "ADS.DE",
+  "slug": "ADS",
+  "run_id": "run_20261204T120708Z",
+  "history_dir": "data/processed/integrated_research/ADS/history/run_20261204T120708Z",
+  "latest_dir": "data/processed/integrated_research/ADS",
+  "conclusion": "Potentially attractive but requiring further evidence",
+  "validation_status": "PASS"
+}

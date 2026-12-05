@@ -1,0 +1,6 @@
+risk_id,category,risk_name,transmission_channel,likelihood,impact,evidence_ref
+RISK-01,Competitive / Share,Specialist Running & Athleisure Share Erosion,Revenue Growth & Mix,High,High,EV-01
+RISK-02,Trade / Supply Chain,US Reciprocal / Section 301 Tariffs on Vietnam & China,COGS & Gross Margin,Medium-High,High,EV-02
+RISK-03,Pricing / Inventory,Promotional Clearance Drag vs Full-Price Specialists,Gross Margin & DIO,Medium,Medium-High,EV-03
+RISK-04,Geography / Macro,Greater China Demand Softness & Local Competition,Regional Revenue & EBIT,Medium-High,High,EV-04
+RISK-05,Channel Transition,DTC Reset & Wholesale Shelf-Space Rebuilding Lag,SG&A Leverage & Revenue,Medium,Medium,EV-05

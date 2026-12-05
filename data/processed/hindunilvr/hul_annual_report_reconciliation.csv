@@ -1,0 +1,45 @@
+fiscal_year,metric_name,official_value_inr_m,normalized_yfinance_inr_m,difference_inr_m,verification_status,source_report,page_or_section,source_url
+2023,revenue,591440.0,595490.0,4050.0,discrepancy_documented,HUL Integrated Annual Report FY2022-23,Consolidated Statement of Profit & Loss (Revenue from operations),https://www.hul.co.in/investors/results-and-presentations/annual-reports/
+2023,cost_of_revenue,,327190.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2023,operating_income,,130100.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2023,net_income,99620.0,101430.0,1810.0,discrepancy_documented,HUL Integrated Annual Report FY2022-23,Consolidated Statement of Profit & Loss (Profit for the year),https://www.hul.co.in/investors/results-and-presentations/annual-reports/
+2023,total_net_income_reported,,101200.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2023,discontinued_operations_net_income,,-10.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2023,total_assets,,730870.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2023,lease_liabilities,,11210.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2023,equity,,503040.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2023,cfo,,99910.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2023,capex,,11920.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2024,revenue,604690.0,609660.0,4970.0,discrepancy_documented,HUL Integrated Annual Report FY2023-24,Consolidated Statement of Profit & Loss (Revenue from operations),https://www.hul.co.in/investors/results-and-presentations/annual-reports/
+2024,cost_of_revenue,,308920.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2024,operating_income,,134470.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2024,net_income,101140.0,102820.0,1680.0,discrepancy_documented,HUL Integrated Annual Report FY2023-24,Consolidated Statement of Profit & Loss (Profit for the year),https://www.hul.co.in/investors/results-and-presentations/annual-reports/
+2024,total_net_income_reported,,102770.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2024,discontinued_operations_net_income,,,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2024,total_assets,,784990.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2024,lease_liabilities,,14710.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2024,equity,,512180.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2024,cfo,,154690.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2024,capex,,14770.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2025,revenue,614690.0,605730.0,-8960.0,discrepancy_documented,HUL Integrated Annual Report FY2024-25,Consolidated Statement of Profit & Loss (Revenue from operations - pre-demerger restatement),https://www.hul.co.in/investors/results-and-presentations/annual-reports/
+2025,cost_of_revenue,,309650.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2025,operating_income,,134530.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2025,net_income,106440.0,106800.0,360.0,discrepancy_documented,HUL Integrated Annual Report FY2024-25,Consolidated Statement of Profit & Loss (Profit for the year),https://www.hul.co.in/investors/results-and-presentations/annual-reports/
+2025,total_net_income_reported,,106490.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2025,discontinued_operations_net_income,,-90.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2025,total_assets,,798800.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2025,lease_liabilities,,16470.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2025,equity,,494020.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2025,cfo,,118860.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2025,capex,,12750.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2026,revenue,637630.0,637630.0,0.0,verified_match,HUL FY2025-26 Consolidated Financial Results / Annual Report,Consolidated Statement of Profit & Loss (Revenue from continuing operations),https://www.hul.co.in/investors/results-and-presentations/annual-reports/
+2026,cost_of_revenue,,328360.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2026,operating_income,,137210.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2026,net_income,,106520.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2026,total_net_income_reported,,150400.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2026,discontinued_operations_net_income,,44070.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2026,total_assets,,797520.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2026,lease_liabilities,,14780.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2026,equity,,487380.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2026,cfo,,109990.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,
+2026,capex,,13610.0,,unverified_official_pdf_unavailable,N/A,Full PDF line-item extraction pending,

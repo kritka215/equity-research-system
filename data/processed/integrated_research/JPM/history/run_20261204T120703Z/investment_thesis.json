@@ -1,0 +1,11 @@
+{
+  "ticker": "JPM",
+  "company_name": "JPMorgan Chase & Co.",
+  "valuation_method": "residual_income_banking",
+  "conclusion": "Fairly valued",
+  "conclusion_rationale": "Base intrinsic value is within \u00b115% of market price (-14.9%).",
+  "supporting_evidence_count": 2,
+  "contradicting_evidence_count": 0,
+  "generated_at_utc": "2026-12-04T12:07:03Z",
+  "confidence_methodology": "Qualitative evidence-quality rubric (not a calibrated probability of investment success)."
+}

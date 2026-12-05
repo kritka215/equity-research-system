@@ -1,0 +1,33 @@
+{
+  "ticker": "HINDUNILVR.NS",
+  "slug": "hindunilvr",
+  "company_name": "Hindustan Unilever Limited",
+  "exchange": "NSE",
+  "reporting_currency": "INR",
+  "accounting_standard": "ind_as_116",
+  "archetype": "consumer_staples_fmcg",
+  "sector": "consumer_staples_fmcg",
+  "valuation_method": "dcf_fcff_and_comps",
+  "valuation_date": "2026-11-20",
+  "market_price": 2052.5,
+  "market_price_date": "2026-11-20",
+  "market_price_source": "HINDUNILVR.NS_20261204.csv",
+  "peers": [
+    "NESTLEIND.NS",
+    "BRITANNIA.NS",
+    "ITC.NS",
+    "GODREJCP.NS",
+    "PG",
+    "CL",
+    "NESN.SW"
+  ],
+  "generated_at_utc": "2026-12-04T12:06:57Z",
+  "data_quality_summary": {
+    "historical_financials": "available_validated",
+    "financial_forecasts": "missing",
+    "valuation_outputs": "available_with_caveats",
+    "forensic_accounting": "missing",
+    "nlp_filing_intelligence": "missing",
+    "market_efficiency_backtest": "missing"
+  }
+}

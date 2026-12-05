@@ -1,0 +1,8 @@
+metric,value,unit,type,interpretation
+Market Price (as_of 2026-11-20),32.92,USD/share,FACT,NYSE closing price on as_of date; matches Phase 1
+Phase 1 Bear DCF Value,16.5,USD/share,ESTIMATE,"-49.9% vs market; adverse 9.50% WACC, 1.5% g"
+Phase 1 Base DCF Value,44.33,USD/share,ESTIMATE,"+34.7% vs market; 8.79% WACC, 2.5% g, Win Now recovery"
+Phase 1 Bull DCF Value,69.32,USD/share,ESTIMATE,"+110.6% vs market; 8.50% WACC, 3.0% g"
+Reverse-DCF Implied Terminal Growth (g*),-0.38,%,ESTIMATE,Market prices perpetual nominal contraction (-1.18%/yr) at 8.79% WACC
+Realized Annualized Volatility (2014-2026),30.76,%,FACT,Elevated equity volatility reflects earnings reset & tariff uncertainty
+Realized Maximum Drawdown (2014-2026),-79.67,%,FACT,Severe multi-year drawdown from Nov 2021 peak still unrecovered

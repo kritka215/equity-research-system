@@ -1,0 +1,9 @@
+{
+  "ticker": "NKE",
+  "slug": "NKE",
+  "run_id": "run_20261204T120248Z",
+  "history_dir": "data/processed/integrated_research/NKE/history/run_20261204T120248Z",
+  "latest_dir": "data/processed/integrated_research/NKE",
+  "conclusion": "Potentially attractive but requiring further evidence",
+  "validation_status": "PASS"
+}

@@ -1,0 +1,58 @@
+ratio,ratio_label,period_type,status,observations,first_period,last_period,annualization_factor
+asset_turnover,Asset Turnover,annual,calculated,17,2010-05-31,2026-05-31,1
+asset_turnover,Asset Turnover,annual,not_calculated_missing_or_zero_input,0,2008-05-31,2009-05-31,1
+asset_turnover,Asset Turnover,quarterly,calculated,34,2009-11-30,2026-02-28,4
+asset_turnover,Asset Turnover,quarterly,not_calculated_missing_or_zero_input,0,2008-08-31,2026-08-31,4
+capex_to_cfo,Capital Expenditure / Operating Cash Flow,annual,calculated,19,2008-05-31,2026-05-31,1
+capex_to_cfo,Capital Expenditure / Operating Cash Flow,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2007-05-31,1
+capex_to_cfo,Capital Expenditure / Operating Cash Flow,quarterly,calculated,73,2008-08-31,2026-08-31,1
+cash_ratio,Cash Ratio,annual,calculated,18,2009-05-31,2026-05-31,1
+cash_ratio,Cash Ratio,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2008-05-31,1
+cash_ratio,Cash Ratio,quarterly,calculated,52,2009-08-31,2026-08-31,1
+cash_ratio,Cash Ratio,quarterly,not_calculated_missing_or_zero_input,0,2008-08-31,2026-05-31,1
+cfo_to_net_income,Operating Cash Flow / Net Income,annual,calculated,19,2008-05-31,2026-05-31,1
+cfo_to_net_income,Operating Cash Flow / Net Income,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2007-05-31,1
+cfo_to_net_income,Operating Cash Flow / Net Income,quarterly,calculated,73,2008-08-31,2026-08-31,1
+current_ratio,Current Ratio,annual,calculated,18,2009-05-31,2026-05-31,1
+current_ratio,Current Ratio,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2008-05-31,1
+current_ratio,Current Ratio,quarterly,calculated,52,2009-08-31,2026-08-31,1
+current_ratio,Current Ratio,quarterly,not_calculated_missing_or_zero_input,0,2008-08-31,2026-05-31,1
+fcf_margin,Free Cash Flow Margin,annual,calculated,19,2008-05-31,2026-05-31,1
+fcf_margin,Free Cash Flow Margin,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2007-05-31,1
+fcf_margin,Free Cash Flow Margin,quarterly,calculated,73,2008-08-31,2026-08-31,1
+gross_margin,Gross Margin,annual,calculated,19,2008-05-31,2026-05-31,1
+gross_margin,Gross Margin,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2007-05-31,1
+gross_margin,Gross Margin,quarterly,calculated,73,2008-08-31,2026-08-31,1
+inventory_turnover,Inventory Turnover,annual,calculated,17,2010-05-31,2026-05-31,1
+inventory_turnover,Inventory Turnover,annual,not_calculated_missing_or_zero_input,0,2008-05-31,2009-05-31,1
+inventory_turnover,Inventory Turnover,quarterly,calculated,34,2009-11-30,2026-02-28,4
+inventory_turnover,Inventory Turnover,quarterly,not_calculated_missing_or_zero_input,0,2008-08-31,2026-08-31,4
+liabilities_to_assets,Total Liabilities / Assets,annual,calculated,18,2009-05-31,2026-05-31,1
+liabilities_to_assets,Total Liabilities / Assets,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2008-05-31,1
+liabilities_to_assets,Total Liabilities / Assets,quarterly,calculated,52,2009-08-31,2026-08-31,1
+liabilities_to_assets,Total Liabilities / Assets,quarterly,not_calculated_missing_or_zero_input,0,2008-08-31,2026-05-31,1
+long_term_debt_to_equity,Long-Term Debt / Equity,annual,calculated,18,2009-05-31,2026-05-31,1
+long_term_debt_to_equity,Long-Term Debt / Equity,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2008-05-31,1
+long_term_debt_to_equity,Long-Term Debt / Equity,quarterly,calculated,52,2009-08-31,2026-08-31,1
+long_term_debt_to_equity,Long-Term Debt / Equity,quarterly,not_calculated_missing_or_zero_input,0,2008-08-31,2026-05-31,1
+net_profit_margin,Net Profit Margin,annual,calculated,19,2008-05-31,2026-05-31,1
+net_profit_margin,Net Profit Margin,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2007-05-31,1
+net_profit_margin,Net Profit Margin,quarterly,calculated,73,2008-08-31,2026-08-31,1
+operating_margin,Derived Operating Margin,annual,calculated,19,2008-05-31,2026-05-31,1
+operating_margin,Derived Operating Margin,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2007-05-31,1
+operating_margin,Derived Operating Margin,quarterly,calculated,73,2008-08-31,2026-08-31,1
+quick_ratio,Quick Ratio,annual,calculated,18,2009-05-31,2026-05-31,1
+quick_ratio,Quick Ratio,annual,not_calculated_missing_or_zero_input,0,2007-05-31,2008-05-31,1
+quick_ratio,Quick Ratio,quarterly,calculated,52,2009-08-31,2026-08-31,1
+quick_ratio,Quick Ratio,quarterly,not_calculated_missing_or_zero_input,0,2008-08-31,2026-05-31,1
+receivables_turnover,Receivables Turnover,annual,calculated,17,2010-05-31,2026-05-31,1
+receivables_turnover,Receivables Turnover,annual,not_calculated_missing_or_zero_input,0,2008-05-31,2009-05-31,1
+receivables_turnover,Receivables Turnover,quarterly,calculated,34,2009-11-30,2026-02-28,4
+receivables_turnover,Receivables Turnover,quarterly,not_calculated_missing_or_zero_input,0,2008-08-31,2026-08-31,4
+return_on_assets,Return on Average Assets,annual,calculated,17,2010-05-31,2026-05-31,1
+return_on_assets,Return on Average Assets,annual,not_calculated_missing_or_zero_input,0,2008-05-31,2009-05-31,1
+return_on_assets,Return on Average Assets,quarterly,calculated,34,2009-11-30,2026-02-28,4
+return_on_assets,Return on Average Assets,quarterly,not_calculated_missing_or_zero_input,0,2008-08-31,2026-08-31,4
+return_on_equity,Return on Average Equity,annual,calculated,19,2008-05-31,2026-05-31,1
+return_on_equity,Return on Average Equity,quarterly,calculated,34,2009-11-30,2026-02-28,4
+return_on_equity,Return on Average Equity,quarterly,not_calculated_missing_or_zero_input,0,2008-08-31,2026-08-31,4

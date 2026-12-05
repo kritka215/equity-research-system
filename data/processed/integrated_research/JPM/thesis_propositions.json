@@ -1,0 +1,116 @@
+[
+  {
+    "proposition_id": "TH-QUALITY",
+    "category": "Business Quality",
+    "claim": "JPMorgan Chase & Co. (JPM) operates a banking model under us_gaap_bank.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-84abe6051789",
+      "ASM-f8ed34c07dea",
+      "ASM-d58aa8412d0a",
+      "ASM-56705bb24698"
+    ],
+    "valuation_impact": "residual_income_banking",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:07:03Z"
+  },
+  {
+    "proposition_id": "TH-GROWTH",
+    "category": "Growth",
+    "claim": "Revenue trajectory reflects banking demand and reinvestment.",
+    "supporting_evidence": [
+      "[FACT] YoY Net Interest Income growth = +3.09%"
+    ],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-84abe6051789",
+      "ASM-f8ed34c07dea",
+      "ASM-d58aa8412d0a",
+      "ASM-56705bb24698"
+    ],
+    "valuation_impact": "residual_income_banking",
+    "confidence_level": "Medium-High",
+    "status": "supported_by_available_evidence",
+    "last_updated": "2026-12-04T12:07:03Z"
+  },
+  {
+    "proposition_id": "TH-PROFITABILITY",
+    "category": "Profitability",
+    "claim": "Operating margins depend on pricing power, mix, and cost discipline.",
+    "supporting_evidence": [
+      "[FACT] Banking ROE = 16.26%"
+    ],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-84abe6051789",
+      "ASM-f8ed34c07dea",
+      "ASM-d58aa8412d0a",
+      "ASM-56705bb24698"
+    ],
+    "valuation_impact": "residual_income_banking",
+    "confidence_level": "Medium-High",
+    "status": "supported_by_available_evidence",
+    "last_updated": "2026-12-04T12:07:03Z"
+  },
+  {
+    "proposition_id": "TH-HEALTH",
+    "category": "Financial Health",
+    "claim": "Capital adequacy, NIM, and ROE anchor banking financial health.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-84abe6051789",
+      "ASM-f8ed34c07dea",
+      "ASM-d58aa8412d0a",
+      "ASM-56705bb24698"
+    ],
+    "valuation_impact": "residual_income_banking",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:07:03Z"
+  },
+  {
+    "proposition_id": "TH-VALUATION",
+    "category": "Valuation",
+    "claim": "Intrinsic value assessed via residual_income_banking relative to market price.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [
+      "[MODEL ESTIMATE] Base intrinsic value is within -14.9% of market price."
+    ],
+    "related_assumptions": [
+      "ASM-84abe6051789",
+      "ASM-f8ed34c07dea",
+      "ASM-d58aa8412d0a",
+      "ASM-56705bb24698"
+    ],
+    "valuation_impact": "residual_income_banking",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:07:03Z"
+  },
+  {
+    "proposition_id": "TH-RISK",
+    "category": "Risk",
+    "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-84abe6051789",
+      "ASM-f8ed34c07dea",
+      "ASM-d58aa8412d0a",
+      "ASM-56705bb24698"
+    ],
+    "valuation_impact": "residual_income_banking",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:07:03Z"
+  }
+]

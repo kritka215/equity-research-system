@@ -1,0 +1,10 @@
+ticker,peer_group,primary_category,price_positioning,channel_model,accounting_basis,fy25_revenue_usd_m,fy25_gross_margin,fy25_ebit_margin
+NKE,Subject (Global Scale),Footwear & Apparel,Premium / Mass-Performance,Wholesale + NIKE Direct,US_GAAP_ASC842,46309.0,0.4273,0.0799
+ADS.DE,direct_global,Footwear & Apparel,Premium / Lifestyle,Wholesale + Own Retail/E-com,IFRS_16,28051.9,0.5161,0.0829
+PUM.DE,direct_global,Footwear & Apparel,Mid-Market / Value-Perf,Wholesale-led + DTC,IFRS_16,8249.2,0.4495,-0.049
+ONON,specialist_premium,Footwear-led,Ultra-Premium Performance,Wholesale + High-Margin DTC,IFRS_16,3638.1,0.6283,0.1251
+DECK,specialist_premium,Footwear-led,Premium (HOKA / UGG),Balanced Wholesale + DTC,US_GAAP_ASC842,4985.6,0.5788,0.2365
+LULU,specialist_premium,Apparel-led,Premium Technical Athleisure,DTC-dominant,US_GAAP_ASC842,10588.1,0.5922,0.2367
+UAA,athletic_sportswear,Apparel & Footwear,Mid-Tier Athletic,Wholesale-led + Outlet/DTC,US_GAAP_ASC842,5164.3,0.4792,-0.0359
+VFC,adjacent_outdoor,Outdoor / Lifestyle,Multi-Brand (TNF/Vans/Timb),Wholesale + Own Retail,US_GAAP_ASC842,9504.7,0.5349,0.032
+COLM,adjacent_outdoor,Outdoor Apparel/Footwear,Mid-Tier Outdoor,Wholesale-led + DTC,US_GAAP_ASC842,3397.4,0.5053,0.0609

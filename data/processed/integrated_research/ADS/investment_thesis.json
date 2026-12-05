@@ -1,0 +1,11 @@
+{
+  "ticker": "ADS.DE",
+  "company_name": "adidas AG",
+  "valuation_method": "dcf_fcff_and_comps",
+  "conclusion": "Potentially attractive but requiring further evidence",
+  "conclusion_rationale": "Base dcf_fcff_and_comps implies +82.7% vs market price, but valuation is provisional (Provisional DCF pending full lease-note disclosures.).",
+  "supporting_evidence_count": 3,
+  "contradicting_evidence_count": 0,
+  "generated_at_utc": "2026-12-04T12:07:08Z",
+  "confidence_methodology": "Qualitative evidence-quality rubric (not a calibrated probability of investment success)."
+}

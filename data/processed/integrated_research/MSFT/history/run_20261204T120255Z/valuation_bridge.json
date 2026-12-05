@@ -1,0 +1,32 @@
+{
+  "ticker": "MSFT",
+  "currency": "USD",
+  "valuation_method": "dcf_fcff_and_comps",
+  "market_price": 484.5199890136719,
+  "base_implied_value": 371.02,
+  "bull_implied_value": 541.2319987039962,
+  "bear_implied_value": 231.15,
+  "base_vs_market_upside_pct": -0.23425243867589784,
+  "comps_reconciliation": [],
+  "reconciliation_note": "DCF / Residual Income and Comparable Multiples are reported separately without mechanical averaging.",
+  "bridge_chain": [
+    {
+      "stage": "1_Macro_Drivers",
+      "count": 3
+    },
+    {
+      "stage": "2_Operating_Assumptions",
+      "count": 9
+    },
+    {
+      "stage": "3_Valuation_Model",
+      "method": "dcf_fcff_and_comps",
+      "base_value": 371.02
+    },
+    {
+      "stage": "4_Market_Comparison",
+      "market_price": 484.5199890136719,
+      "implied_upside": -0.23425243867589784
+    }
+  ]
+}

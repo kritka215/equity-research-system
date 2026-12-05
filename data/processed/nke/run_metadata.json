@@ -1,0 +1,57 @@
+{
+  "ticker": "NKE",
+  "valuation_date": "2026-11-20",
+  "market_snapshot": {
+    "ticker": "NKE",
+    "price": 32.91999816894531,
+    "shares_m": 1481.0,
+    "market_cap_m": 48754.51728820801,
+    "retrieved_at": "2026-11-21T23:06:44.510276",
+    "source": "yfinance",
+    "shares_source": "override"
+  },
+  "market_inputs": {
+    "beta": 1.0130509482205865,
+    "beta_stats": {
+      "beta_raw": 1.019479027194905,
+      "beta_blume": 1.0130509482205865,
+      "alpha_per_period": -0.006574624608772643,
+      "se_beta": 0.11386410722284698,
+      "r_squared": 0.23705804272277764,
+      "n_obs": 260,
+      "ci95": [
+        0.796305377038125,
+        1.242652677351685
+      ]
+    },
+    "risk_free": 0.0504,
+    "erp": 0.0441,
+    "pre_tax_cost_of_debt": 0.055
+  },
+  "wacc": {
+    "cost_of_equity": 0.09507554681652786,
+    "after_tax_cost_of_debt": 0.04539774752610573,
+    "weight_equity": 0.8599208491126877,
+    "weight_debt": 0.1400791508873123,
+    "wacc": 0.08811672287397519
+  },
+  "net_debt_usd_m": -1085.0,
+  "terminal_growth": 0.025,
+  "terminal_method": "gordon",
+  "implied_value_per_share": 46.63394831104843,
+  "market_price": 32.91999816894531,
+  "reverse_dcf_implied_terminal_growth": -0.011821884581087022,
+  "forecast_warnings": {
+    "bear": [],
+    "base": [],
+    "bull": []
+  },
+  "methodology_flags": [
+    "yfinance market snapshot is unofficial; verify price and diluted share count",
+    "ERP and pre-tax cost of debt are config inputs; record and refresh their sources",
+    "forecast drivers are mechanical defaults until replaced by company guidance and analyst research",
+    "scenario shifts are package defaults and require written narratives",
+    "peer comps only run when peer_fundamentals.csv is supplied from consistent fundamentals",
+    "US GAAP operating leases excluded from net debt unless config explicitly includes them"
+  ]
+}

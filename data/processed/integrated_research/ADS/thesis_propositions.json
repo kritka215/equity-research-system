@@ -1,0 +1,122 @@
+[
+  {
+    "proposition_id": "TH-QUALITY",
+    "category": "Business Quality",
+    "claim": "adidas AG (ADS.DE) operates a consumer_retail model under ifrs_16.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-32284be1692d",
+      "ASM-447c830f7055",
+      "ASM-72605fb8329c",
+      "ASM-9b76d555b5ee",
+      "ASM-f88bfa9ace20"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:07:08Z"
+  },
+  {
+    "proposition_id": "TH-GROWTH",
+    "category": "Growth",
+    "claim": "Revenue trajectory reflects General demand and reinvestment.",
+    "supporting_evidence": [
+      "[FACT] YoY Revenue growth = +4.76%"
+    ],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-32284be1692d",
+      "ASM-447c830f7055",
+      "ASM-72605fb8329c",
+      "ASM-9b76d555b5ee",
+      "ASM-f88bfa9ace20"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium-High",
+    "status": "supported_by_available_evidence",
+    "last_updated": "2026-12-04T12:07:08Z"
+  },
+  {
+    "proposition_id": "TH-PROFITABILITY",
+    "category": "Profitability",
+    "claim": "Operating margins depend on pricing power, mix, and cost discipline.",
+    "supporting_evidence": [
+      "[FACT] Operating margin delta = +2.64%"
+    ],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-32284be1692d",
+      "ASM-447c830f7055",
+      "ASM-72605fb8329c",
+      "ASM-9b76d555b5ee",
+      "ASM-f88bfa9ace20"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium-High",
+    "status": "supported_by_available_evidence",
+    "last_updated": "2026-12-04T12:07:08Z"
+  },
+  {
+    "proposition_id": "TH-HEALTH",
+    "category": "Financial Health",
+    "claim": "Balance sheet, cash conversion, and forensic quality indicators remain intact.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-32284be1692d",
+      "ASM-447c830f7055",
+      "ASM-72605fb8329c",
+      "ASM-9b76d555b5ee",
+      "ASM-f88bfa9ace20"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Insufficient Evidence",
+    "status": "inconclusive_missing_data",
+    "last_updated": "2026-12-04T12:07:08Z"
+  },
+  {
+    "proposition_id": "TH-VALUATION",
+    "category": "Valuation",
+    "claim": "Intrinsic value assessed via dcf_fcff_and_comps relative to market price.",
+    "supporting_evidence": [
+      "[MODEL ESTIMATE] Base intrinsic value implies +82.7% upside vs market price."
+    ],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-32284be1692d",
+      "ASM-447c830f7055",
+      "ASM-72605fb8329c",
+      "ASM-9b76d555b5ee",
+      "ASM-f88bfa9ace20"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium-High",
+    "status": "supported_by_available_evidence",
+    "last_updated": "2026-12-04T12:07:08Z"
+  },
+  {
+    "proposition_id": "TH-RISK",
+    "category": "Risk",
+    "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-32284be1692d",
+      "ASM-447c830f7055",
+      "ASM-72605fb8329c",
+      "ASM-9b76d555b5ee",
+      "ASM-f88bfa9ace20"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:07:08Z"
+  }
+]

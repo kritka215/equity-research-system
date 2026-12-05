@@ -1,0 +1,31 @@
+{
+  "ticker": "MSFT",
+  "slug": "msft",
+  "company_name": "Microsoft Corporation",
+  "exchange": "NASDAQ",
+  "reporting_currency": "USD",
+  "accounting_standard": "us_gaap",
+  "archetype": "technology_software",
+  "sector": "Technology & Software",
+  "valuation_method": "dcf_fcff_and_comps",
+  "valuation_date": "2026-11-20",
+  "market_price": 484.5199890136719,
+  "market_price_date": "2026-11-20",
+  "market_price_source": "MSFT_20261204.csv",
+  "peers": [
+    "GOOGL",
+    "AMZN",
+    "ORCL",
+    "CRM",
+    "ADBE"
+  ],
+  "generated_at_utc": "2026-12-04T12:02:55Z",
+  "data_quality_summary": {
+    "historical_financials": "available_validated",
+    "financial_forecasts": "missing",
+    "valuation_outputs": "available_validated",
+    "forensic_accounting": "available_validated",
+    "nlp_filing_intelligence": "available_with_caveats",
+    "market_efficiency_backtest": "available_with_caveats"
+  }
+}

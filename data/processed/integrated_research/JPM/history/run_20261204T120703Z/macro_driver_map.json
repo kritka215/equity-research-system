@@ -1,0 +1,25 @@
+{
+  "ticker": "JPM",
+  "archetype": "banking",
+  "currency": "USD",
+  "driver_count": 1,
+  "drivers": [
+    {
+      "macro_code": "DGS10",
+      "macro_variable": "US 10-Year Treasury Yield",
+      "latest_value": 4.92,
+      "unit": "%",
+      "observation_date": "2026-11-20",
+      "source_file": "DGS10_20261125.csv",
+      "observation_epistemic_label": "FACT",
+      "transmission_mechanism": "Changes equity discount rate (risk-free rate in WACC) and corporate borrowing costs; for banks affects net interest margin and securities portfolio duration.",
+      "industry_impact": "Impacts banking demand/cost/discount structure.",
+      "company_exposure": "JPM (USD, us_gaap_bank) \u2014 qualitative exposure assessment.",
+      "exposure_epistemic_label": "ANALYST JUDGMENT",
+      "operating_driver": "WACC / Cost of Equity & Interest Expense",
+      "forecast_input": "WACC / Cost of Equity & Interest Expense",
+      "valuation_impact": "Residual Income cost of equity / NIM",
+      "direction_rationale": "Higher yields increase WACC and lower DCF present value (judgment-based for NIM)."
+    }
+  ]
+}

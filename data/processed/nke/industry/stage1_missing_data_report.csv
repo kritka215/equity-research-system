@@ -1,0 +1,24 @@
+gap_id,area,severity,reason,resolution_plan
+GAP-01,"Non-SEC Peers (ADS.DE, PUM.DE)",HIGH,German IFRS filers do not file with SEC EDGAR; no CompanyFacts JSON.,Curate audited FY2019-FY2025 Annual Report metrics into data/external/industry/ifrs_peers.csv translated via DEXUSEU.
+GAP-02,ONON History Length & Currency,MEDIUM,On Holding IPO'd Sept 2021 and reports in CHF under IFRS 16.,Use available FY2021-FY2025 20-F history translated via DEXSZUS; flag shorter sample & IFRS 16 basis.
+GAP-03,NKE Dimensional Segment Revenue & EBIT,HIGH,"SEC CompanyFacts JSON omits XBRL dimensional breakdowns (Product, Geography, Channel).",Extract Nike 10-K Note 17 (Segment Information) directly from SEC 10-K filings for Product/Geo/Channel + Geo EBIT.
+GAP-04,Global Industry TAM & Market Share,MEDIUM,"Euromonitor, Circana/NPD, and Statista are paid databases.",Compute Tracked-Universe Share + USITC/UN Comtrade trade share; label any third-party TAM strictly THIRD_PARTY_ESTIMATE or omit.
+GAP-05,Tariff Rates & Customs Exposure,MEDIUM,"10-K Item 1 discloses manufacturing country %, not unit FOB customs value or HTS breakdown.",Record verified USITC HTS rates + effective dates; explicitly separate disclosed sourcing % from hypothetical margin sensitivity.
+SEC-NKE-operating_income,NKE (operating_income),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-NKE-da,NKE (da),LOW,"CompanyFacts status=PARTIAL (n=2, tag=DepreciationDepletionAndAmortization)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-NKE-inventory,NKE (inventory),LOW,"CompanyFacts status=PARTIAL (n=2, tag=InventoryNet)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-LULU-receivables,LULU (receivables),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-LULU-long_term_debt,LULU (long_term_debt),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-DECK-accounts_payable,DECK (accounts_payable),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-DECK-long_term_debt,DECK (long_term_debt),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-COLM-long_term_debt,COLM (long_term_debt),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-COLM-current_debt,COLM (current_debt),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-VFC-gross_profit,VFC (gross_profit),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-VFC-capex,VFC (capex),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-ONON-revenue,ONON (revenue),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-ONON-da,ONON (da),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-ONON-receivables,ONON (receivables),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-ONON-accounts_payable,ONON (accounts_payable),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-ONON-long_term_debt,ONON (long_term_debt),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-ONON-current_debt,ONON (current_debt),MEDIUM,"CompanyFacts status=MISSING (n=0, tag=MISSING)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.
+SEC-ONON-lease_liabilities,ONON (lease_liabilities),LOW,"CompanyFacts status=PARTIAL (n=2, tag=LeaseLiabilities)",Verify against peer 10-K/20-F or tag alias before Stage 2 normalization.

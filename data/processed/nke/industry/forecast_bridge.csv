@@ -1,0 +1,4 @@
+bridge_id,finding_id,target_scenario,driver_name,fiscal_years,phase2_baseline_value,proposed_adjustment,proposed_new_value,uncertainty_low,uncertainty_high,confidence,rationale,approval_status
+BR-01,EV-02,Base,gross_margin,2027,0.428,-0.0075,0.4205,-0.015,0.0,Medium,Modelled -78 bps GM sensitivity for +10% Vietnam footwear tariff shock before mitigation.,PENDING_ANALYST_REVIEW
+BR-02,EV-01,Base,revenue_growth,2027,-0.08,-0.01,-0.09,-0.025,0.005,Medium,"Specialist running/athleisure peers (ONON, DECK, LULU) maintain 12-24% EBIT margins while NKE resets franchises.",PENDING_ANALYST_REVIEW
+BR-03,EV-03,Base,dio_days,2029,103.3,-8.3,95.0,-13.0,0.0,Medium,"If Win Now inventory cleanup succeeds, DIO could normalize toward pre-COVID 95d (DECK benchmark 86d).",PENDING_ANALYST_REVIEW

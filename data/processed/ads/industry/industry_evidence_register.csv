@@ -1,0 +1,2 @@
+finding_id,source_id,source_url,source_name,publication_date,retrieval_date,observation_date,evidence_type,evidence_tier,confidence,methodology,limitations,financial_transmission_channel,relevant_forecast_driver
+ADS-EV-01,ADS_AR_2025,https://www.adidas-group.com/en/investors/financial-reports/,"adidas Annual Report 2025 (EUR 24,811M rev, EUR 2,056M EBIT)",2026-03-05,2026-12-04,2025-12-31,FACT,Tier 1 (Audited Annual Report),High,Direct IFRS disclosure,Terrace footwear cycle maturity could moderate FY27+ growth,Revenue Growth & Gross Margin,revenue_growth

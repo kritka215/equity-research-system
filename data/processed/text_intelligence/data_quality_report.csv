@@ -1,0 +1,5 @@
+check_name,metric_value,status,notes
+filing_parse_coverage,93/93,PASS,SEC 10-K/10-Q filings with at least one extracted analytical section
+finbert_execution_status,unavailable_dependency,INFO,Explicitly marked unavailable when torch/transformers/weights are absent; never fabricated
+filing_date_ge_period_end,True,PASS,Verifies SEC filing_date is on or after fiscal period_end
+claim_outcome_point_in_time,True,PASS,Ensures claim validation only uses outcome periods strictly after claim period_end

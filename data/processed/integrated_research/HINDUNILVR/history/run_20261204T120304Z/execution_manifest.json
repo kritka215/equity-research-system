@@ -1,0 +1,9 @@
+{
+  "ticker": "HINDUNILVR.NS",
+  "slug": "HINDUNILVR",
+  "run_id": "run_20261204T120304Z",
+  "history_dir": "data/processed/integrated_research/HINDUNILVR/history/run_20261204T120304Z",
+  "latest_dir": "data/processed/integrated_research/HINDUNILVR",
+  "conclusion": "Insufficient evidence",
+  "validation_status": "PASS"
+}

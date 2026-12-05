@@ -1,0 +1,27 @@
+{
+  "ticker": "JPM",
+  "currency": "USD",
+  "valuation_method": "residual_income_banking",
+  "market_price": 310.5299987792969,
+  "scenarios": {
+    "base": {
+      "label": "Base Case",
+      "implied_value_per_share": 264.25,
+      "source": "jpm/valuation (Phase 1/5/6)",
+      "epistemic_label": "MODEL ESTIMATE"
+    },
+    "bull": {
+      "label": "Bull Case",
+      "implied_value_per_share": 373.97,
+      "source": "Phase 2/5/6 scenario or sensitivity upper bound",
+      "epistemic_label": "MODEL ESTIMATE"
+    },
+    "bear": {
+      "label": "Bear Case",
+      "implied_value_per_share": 0.0849,
+      "source": "Phase 2/5/6 scenario or sensitivity lower bound",
+      "epistemic_label": "MODEL ESTIMATE"
+    }
+  },
+  "macro_driver_count": 1
+}

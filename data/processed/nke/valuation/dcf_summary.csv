@@ -1,0 +1,7 @@
+methodology,wacc,terminal_parameter,pv_explicit_cf,pv_terminal_value,enterprise_value,net_debt,equity_value,shares_diluted_m,value_per_share,terminal_value_share,market_price,upside_downside
+Gordon Growth (Base),0.0878,g = 2.5%,14052.2,50521.3,64573.5,-1085.0,65658.5,1481.0,44.33,0.7824,33.474998474121094,0.3244
+Value Driver (RONIC 15%),0.0878,"g = 2.5%, RONIC = 15%",14052.2,46574.1,60626.3,-1085.0,61711.3,1481.0,41.67,0.7682,33.474998474121094,0.2448
+Exit Multiple (Normalized 9.00x),0.0878,EV/EBITDA = 9.00x,14052.2,43449.7,57501.9,-1085.0,58586.9,1481.0,39.56,0.7556,33.474998474121094,0.1817
+"Bear Case (Adverse 9.50% WACC, 1.5% g)",0.095,g = 1.5%,6833.2,16514.4,23347.6,-1085.0,24432.6,1481.0,16.5,0.7073,33.474998474121094,-0.5072
+"Bull Case (8.50% WACC, 3.0% g)",0.085,g = 3.0%,18895.4,82683.0,101578.4,-1085.0,102663.4,1481.0,69.32,0.814,33.474998474121094,1.0708
+Gordon Growth (Cash-Only Net Debt),0.0878,g = 2.5%,14052.2,50521.3,64573.5,379.0,64194.5,1481.0,43.35,0.7824,33.474998474121094,0.2949

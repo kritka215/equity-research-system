@@ -1,0 +1,32 @@
+{
+  "ticker": "HINDUNILVR.NS",
+  "currency": "INR",
+  "valuation_method": "dcf_fcff_and_comps",
+  "market_price": 2052.5,
+  "base_implied_value": 946.8,
+  "bull_implied_value": 1259.7336505984902,
+  "bear_implied_value": 613.81,
+  "base_vs_market_upside_pct": -0.5387088915956151,
+  "comps_reconciliation": [],
+  "reconciliation_note": "DCF / Residual Income and Comparable Multiples are reported separately without mechanical averaging.",
+  "bridge_chain": [
+    {
+      "stage": "1_Macro_Drivers",
+      "count": 4
+    },
+    {
+      "stage": "2_Operating_Assumptions",
+      "count": 7
+    },
+    {
+      "stage": "3_Valuation_Model",
+      "method": "dcf_fcff_and_comps",
+      "base_value": 946.8
+    },
+    {
+      "stage": "4_Market_Comparison",
+      "market_price": 2052.5,
+      "implied_upside": -0.5387088915956151
+    }
+  ]
+}

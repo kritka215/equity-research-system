@@ -1,0 +1,108 @@
+{
+  "ticker": "HINDUNILVR.NS",
+  "generated_at_utc": "2026-12-04T12:03:04Z",
+  "node_count": 7,
+  "edge_count": 20,
+  "edges": [
+    {
+      "from": "ASM-3114cce12287",
+      "to": "base_revenue",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "base_revenue",
+      "to": "Forecast Starting Revenue",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "CPIAUCSL",
+      "to": "ASM-42a2b2ef39f8",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-42a2b2ef39f8",
+      "to": "revenue_growth",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "revenue_growth",
+      "to": "Forecast Revenue & FCFF",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "INDIRLTLT01STM",
+      "to": "ASM-90476300236d",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-90476300236d",
+      "to": "wacc",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "wacc",
+      "to": "DCF / Residual Income Equity Value",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "CPIAUCSL",
+      "to": "ASM-0500977b90b7",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-0500977b90b7",
+      "to": "Gross Margin & Operating Expense Growth",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "Gross Margin & Operating Expense Growth",
+      "to": "FCFF and/or WACC discount rate",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "DCOILWTICO",
+      "to": "ASM-5af8abdda0b8",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-5af8abdda0b8",
+      "to": "COGS & Gross Margin",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "COGS & Gross Margin",
+      "to": "FCFF and/or WACC discount rate",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "INDIRLTLT01STM",
+      "to": "ASM-e8b1eeab9461",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-e8b1eeab9461",
+      "to": "INR WACC & Discount Rate",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "INR WACC & Discount Rate",
+      "to": "FCFF and/or WACC discount rate",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "DEXINUS",
+      "to": "ASM-990e8fce56e9",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-990e8fce56e9",
+      "to": "Gross Margin (Input Cost)",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "Gross Margin (Input Cost)",
+      "to": "FCFF and/or WACC discount rate",
+      "relation": "model_to_valuation"
+    }
+  ]
+}

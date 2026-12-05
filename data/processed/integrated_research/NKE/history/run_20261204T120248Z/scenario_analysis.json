@@ -1,0 +1,27 @@
+{
+  "ticker": "NKE",
+  "currency": "USD",
+  "valuation_method": "dcf_fcff_and_comps",
+  "market_price": 32.91999816894531,
+  "scenarios": {
+    "base": {
+      "label": "Base Case",
+      "implied_value_per_share": 46.63394831104843,
+      "source": "nke/valuation (Phase 1/5/6)",
+      "epistemic_label": "MODEL ESTIMATE"
+    },
+    "bull": {
+      "label": "Bull Case",
+      "implied_value_per_share": 54.84589382855459,
+      "source": "Phase 2/5/6 scenario or sensitivity upper bound",
+      "epistemic_label": "MODEL ESTIMATE"
+    },
+    "bear": {
+      "label": "Bear Case",
+      "implied_value_per_share": 37.266506485019704,
+      "source": "Phase 2/5/6 scenario or sensitivity lower bound",
+      "epistemic_label": "MODEL ESTIMATE"
+    }
+  },
+  "macro_driver_count": 5
+}

@@ -1,0 +1,11 @@
+{
+  "ticker": "NKE",
+  "company_name": "NIKE, Inc.",
+  "valuation_method": "dcf_fcff_and_comps",
+  "conclusion": "Potentially attractive but requiring further evidence",
+  "conclusion_rationale": "Base valuation implies +41.7% upside, but 2 contradicting evidence items require resolution.",
+  "supporting_evidence_count": 1,
+  "contradicting_evidence_count": 2,
+  "generated_at_utc": "2026-12-04T12:06:44Z",
+  "confidence_methodology": "Qualitative evidence-quality rubric (not a calibrated probability of investment success)."
+}

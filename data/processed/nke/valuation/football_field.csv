@@ -1,0 +1,10 @@
+methodology,low,mid,high,notes
+DCF - Gordon Growth (Base),35.81,44.33,68.56,"Base WACC 8.79%, g 1.5%-3.0%"
+DCF - Value Driver (Base),35.42,41.67,47.92,"RONIC 15%, ties reinvestment to growth"
+DCF - Exit Multiple (Normalized 9.0x),33.63,39.56,45.49,Peer normalized median EV/EBITDA 9.00x
+DCF - Scenario Range (Bear-Base-Bull),16.5,43.62,69.32,Bear ($17.01) / Base ($46.79) / Bull ($57.65)
+Comps - EV/EBITDA (Normalized),20.02,28.34,37.83,Peer quartiles 6.29x - 9.00x - 12.09x (excl. UAA)
+Comps - EV/EBITDA (Unadjusted),21.32,35.35,45.26,All peers 6.71x - 11.28x - 14.51x (incl. UAA)
+Comps - EV/Sales,37.13,39.29,44.76,Peer quartiles 1.15x - 1.23x - 1.41x
+Comps - P/E,19.85,26.9,35.68,Peer quartiles 9.46x - 12.82x - 17.00x
+52-Week Market Range,32.89,33.474998474121094,79.8,LTM High/Low trading range on NYSE

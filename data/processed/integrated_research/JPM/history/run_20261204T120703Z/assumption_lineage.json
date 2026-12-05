@@ -1,0 +1,68 @@
+{
+  "ticker": "JPM",
+  "generated_at_utc": "2026-12-04T12:07:03Z",
+  "node_count": 4,
+  "edge_count": 12,
+  "edges": [
+    {
+      "from": "DGS10",
+      "to": "ASM-84abe6051789",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-84abe6051789",
+      "to": "base_net_interest_income",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "base_net_interest_income",
+      "to": "Residual Income / Forecast Starting Revenue",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "DGS10",
+      "to": "ASM-f8ed34c07dea",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-f8ed34c07dea",
+      "to": "bv_0",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "bv_0",
+      "to": "Residual Income Equity Value",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "DGS10",
+      "to": "ASM-d58aa8412d0a",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-d58aa8412d0a",
+      "to": "cost_of_equity",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "cost_of_equity",
+      "to": "DCF / Residual Income Equity Value",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "DGS10",
+      "to": "ASM-56705bb24698",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-56705bb24698",
+      "to": "WACC / Cost of Equity & Interest Expense",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "WACC / Cost of Equity & Interest Expense",
+      "to": "Residual Income cost of equity / NIM",
+      "relation": "model_to_valuation"
+    }
+  ]
+}

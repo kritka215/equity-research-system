@@ -1,0 +1,11 @@
+{
+  "ticker": "HINDUNILVR.NS",
+  "company_name": "Hindustan Unilever Limited",
+  "valuation_method": "dcf_fcff_and_comps",
+  "conclusion": "Insufficient evidence",
+  "conclusion_rationale": "Base dcf_fcff_and_comps implies -53.9% vs market price, but valuation is provisional (Provisional DCF pending full lease-note disclosures.).",
+  "supporting_evidence_count": 1,
+  "contradicting_evidence_count": 2,
+  "generated_at_utc": "2026-12-04T12:06:57Z",
+  "confidence_methodology": "Qualitative evidence-quality rubric (not a calibrated probability of investment success)."
+}

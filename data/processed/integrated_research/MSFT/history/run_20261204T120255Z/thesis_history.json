@@ -1,0 +1,15 @@
+[
+  {
+    "version": 1,
+    "timestamp_utc": "2026-12-04T12:02:55Z",
+    "ticker": "MSFT",
+    "conclusion": "Unattractive",
+    "evidence_counts": {
+      "supporting": 3,
+      "contradicting": 4,
+      "neutral": 0,
+      "uncertain_requires_review": 8
+    },
+    "delta_from_prior": "initial_baseline"
+  }
+]

@@ -1,0 +1,129 @@
+[
+  {
+    "proposition_id": "TH-QUALITY",
+    "category": "Business Quality",
+    "claim": "Microsoft Corporation (MSFT) operates a technology_software model under us_gaap.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-9a722df47455",
+      "ASM-79824bd5a869",
+      "ASM-282692f251d2",
+      "ASM-775ad67c3ea7",
+      "ASM-94af214d8013"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:02:55Z"
+  },
+  {
+    "proposition_id": "TH-GROWTH",
+    "category": "Growth",
+    "claim": "Revenue trajectory reflects Technology & Software demand and reinvestment.",
+    "supporting_evidence": [
+      "[FACT] YoY revenue growth = +17.79%"
+    ],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-9a722df47455",
+      "ASM-79824bd5a869",
+      "ASM-282692f251d2",
+      "ASM-775ad67c3ea7",
+      "ASM-94af214d8013"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium-High",
+    "status": "supported_by_available_evidence",
+    "last_updated": "2026-12-04T12:02:55Z"
+  },
+  {
+    "proposition_id": "TH-PROFITABILITY",
+    "category": "Profitability",
+    "claim": "Operating margins depend on pricing power, mix, and cost discipline.",
+    "supporting_evidence": [
+      "[FACT] Operating margin delta = +1.16%"
+    ],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-9a722df47455",
+      "ASM-79824bd5a869",
+      "ASM-282692f251d2",
+      "ASM-775ad67c3ea7",
+      "ASM-94af214d8013"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium-High",
+    "status": "supported_by_available_evidence",
+    "last_updated": "2026-12-04T12:02:55Z"
+  },
+  {
+    "proposition_id": "TH-HEALTH",
+    "category": "Financial Health",
+    "claim": "Balance sheet, cash conversion, and forensic quality indicators remain intact.",
+    "supporting_evidence": [
+      "[MODEL ESTIMATE] Piotroski F-Score 6/9"
+    ],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-9a722df47455",
+      "ASM-79824bd5a869",
+      "ASM-282692f251d2",
+      "ASM-775ad67c3ea7",
+      "ASM-94af214d8013"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium-High",
+    "status": "supported_by_available_evidence",
+    "last_updated": "2026-12-04T12:02:55Z"
+  },
+  {
+    "proposition_id": "TH-VALUATION",
+    "category": "Valuation",
+    "claim": "Intrinsic value assessed via dcf_fcff_and_comps relative to market price.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [
+      "[MODEL ESTIMATE] Base intrinsic value implies -23.4% downside vs market price."
+    ],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-9a722df47455",
+      "ASM-79824bd5a869",
+      "ASM-282692f251d2",
+      "ASM-775ad67c3ea7",
+      "ASM-94af214d8013"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium",
+    "status": "challenged_by_available_evidence",
+    "last_updated": "2026-12-04T12:02:55Z"
+  },
+  {
+    "proposition_id": "TH-RISK",
+    "category": "Risk",
+    "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [
+      "[FACT] New YoY risk in regulatory_legal",
+      "[FACT] New YoY risk in macroeconomic_rates",
+      "[FACT] New YoY risk in cybersecurity_privacy",
+      "[FACT] New YoY risk in cybersecurity_privacy"
+    ],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-9a722df47455",
+      "ASM-79824bd5a869",
+      "ASM-282692f251d2",
+      "ASM-775ad67c3ea7",
+      "ASM-94af214d8013"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium",
+    "status": "challenged_by_available_evidence",
+    "last_updated": "2026-12-04T12:02:55Z"
+  }
+]

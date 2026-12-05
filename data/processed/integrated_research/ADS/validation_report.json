@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": {
+    "ticker_present_in_markdown": true,
+    "currency_present_in_markdown": true,
+    "epistemic_labels_present": true,
+    "assumption_validation_status": "PASS",
+    "valuation_bridge_matches_json": true
+  }
+}

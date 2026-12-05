@@ -1,0 +1,27 @@
+{
+  "ticker": "MSFT",
+  "currency": "USD",
+  "valuation_method": "dcf_fcff_and_comps",
+  "market_price": 484.5199890136719,
+  "scenarios": {
+    "base": {
+      "label": "Base Case",
+      "implied_value_per_share": 371.02,
+      "source": "msft/valuation (Phase 1/5/6)",
+      "epistemic_label": "MODEL ESTIMATE"
+    },
+    "bull": {
+      "label": "Bull Case",
+      "implied_value_per_share": 541.2319987039962,
+      "source": "Phase 2/5/6 scenario or sensitivity upper bound",
+      "epistemic_label": "MODEL ESTIMATE"
+    },
+    "bear": {
+      "label": "Bear Case",
+      "implied_value_per_share": 231.15,
+      "source": "Phase 2/5/6 scenario or sensitivity lower bound",
+      "epistemic_label": "MODEL ESTIMATE"
+    }
+  },
+  "macro_driver_count": 3
+}

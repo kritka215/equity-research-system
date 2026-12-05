@@ -1,0 +1,3 @@
+disclosure_item,status,limitation,mitigation
+Historical Volume / Price / Mix (VPM) Split,unavailable,Standardized Ind AS statements do not disclose exact product-level volume vs price vs mix splits.,Historical VPM is marked unavailable; forward FY2027E-FY2031E scenarios use explicit analyst VPM assumptions in config/HINDUNILVR.yaml.
+Employee Benefits Expense Breakdown,unavailable_in_standardized_extract,Bundled inside Total Expenses / Other Operating Expenses in yfinance Ind AS extract; requires HUL Annual Report P&L Note extraction.,"Selling & Marketing (A&P) is reported separately (INR 84,630M in FY2026); residual opex is grouped under other_sga_pct."

@@ -1,0 +1,9 @@
+{
+  "ticker": "MSFT",
+  "slug": "MSFT",
+  "run_id": "run_20261204T120650Z",
+  "history_dir": "data/processed/integrated_research/MSFT/history/run_20261204T120650Z",
+  "latest_dir": "data/processed/integrated_research/MSFT",
+  "conclusion": "Unattractive",
+  "validation_status": "PASS"
+}

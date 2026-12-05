@@ -1,0 +1,2 @@
+bridge_id,finding_id,target_scenario,driver_name,fiscal_years,phase2_baseline_value,proposed_adjustment,proposed_new_value,uncertainty_low,uncertainty_high,confidence,rationale,approval_status
+ADS-BR-01,ADS-EV-01,Base,revenue_growth,2026,0.065,-0.01,0.055,-0.02,0.01,Medium,Post-Terrace cycle normalization sensitivity vs US specialist running competition.,PENDING_ANALYST_REVIEW

@@ -1,0 +1,11 @@
+multiple,peer_q1,peer_median,peer_q3,implied_value_q1,implied_value_median,implied_value_q3,methodology_note
+"ev_ebitda (Normalized, excl. UAA)",6.29,9.0,12.09,20.02,28.34,37.83,Excludes UAA distorted earnings (EBITDA margin 1.6%)
+"ev_ebitda (All Peers, Unadjusted)",6.71,11.28,14.51,21.32,35.35,45.26,Includes all 5 peers (UAA 37.22x distorts EV/EBITDA)
+"ev_sales (Normalized, excl. UAA)",1.16,1.23,1.41,37.13,39.29,44.76,Excludes UAA distorted earnings (EBITDA margin 1.6%)
+"ev_sales (All Peers, Unadjusted)",1.14,1.17,1.29,36.42,37.36,41.22,Includes all 5 peers (UAA 37.22x distorts EV/EBITDA)
+"ev_ebit (Normalized, excl. UAA)",6.89,10.22,15.32,18.41,26.95,40.02,Excludes UAA distorted earnings (EBITDA margin 1.6%)
+"ev_ebit (All Peers, Unadjusted)",6.89,10.22,15.32,18.41,26.95,40.02,Includes all 5 peers (UAA 37.22x distorts EV/EBITDA)
+"pe (Normalized, excl. UAA)",9.46,12.82,17.0,19.85,26.9,35.68,Excludes UAA distorted earnings (EBITDA margin 1.6%)
+"pe (All Peers, Unadjusted)",9.46,12.82,17.0,19.85,26.9,35.68,Includes all 5 peers (UAA 37.22x distorts EV/EBITDA)
+"pb (Normalized, excl. UAA)",2.44,3.11,3.92,24.48,31.2,39.37,Excludes UAA distorted earnings (EBITDA margin 1.6%)
+"pb (All Peers, Unadjusted)",2.31,2.48,3.74,23.23,24.9,37.5,Includes all 5 peers (UAA 37.22x distorts EV/EBITDA)

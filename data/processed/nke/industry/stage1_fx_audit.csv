@@ -1,0 +1,3 @@
+series_id,pair,conversion_direction,target_peers,source_url,start_date,end_date,n_obs_total,missing_weekdays_2014_2026,status
+DEXUSEU,USD per 1 EUR,multiply EUR by DEXUSEU to get USD,"ADS.DE, PUM.DE",https://fred.stlouisfed.org/series/DEXUSEU,1999-01-04,2026-11-23,6994,142,downloaded
+DEXSZUS,CHF per 1 USD,divide CHF by DEXSZUS to get USD,ONON,https://fred.stlouisfed.org/series/DEXSZUS,1971-01-04,2026-11-23,14015,142,downloaded

@@ -1,0 +1,130 @@
+[
+  {
+    "proposition_id": "TH-QUALITY",
+    "category": "Business Quality",
+    "claim": "NIKE, Inc. (NKE) operates a consumer_retail model under us_gaap.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-f7a0f14e9c46",
+      "ASM-1cb76a3959a5",
+      "ASM-4c312dacc90b",
+      "ASM-966e10ea60e6",
+      "ASM-8d31205b95b3"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:02:48Z"
+  },
+  {
+    "proposition_id": "TH-GROWTH",
+    "category": "Growth",
+    "claim": "Revenue trajectory reflects Consumer Discretionary & Retail demand and reinvestment.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [
+      "[FACT] YoY revenue growth = +0.19%"
+    ],
+    "related_assumptions": [
+      "ASM-f7a0f14e9c46",
+      "ASM-1cb76a3959a5",
+      "ASM-4c312dacc90b",
+      "ASM-966e10ea60e6",
+      "ASM-8d31205b95b3"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:02:48Z"
+  },
+  {
+    "proposition_id": "TH-PROFITABILITY",
+    "category": "Profitability",
+    "claim": "Operating margins depend on pricing power, mix, and cost discipline.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [
+      "[FACT] Operating margin delta = +0.19%",
+      "[MANAGEMENT GUIDANCE] margin_expansion (neutral) -> neutral"
+    ],
+    "related_assumptions": [
+      "ASM-f7a0f14e9c46",
+      "ASM-1cb76a3959a5",
+      "ASM-4c312dacc90b",
+      "ASM-966e10ea60e6",
+      "ASM-8d31205b95b3"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:02:48Z"
+  },
+  {
+    "proposition_id": "TH-HEALTH",
+    "category": "Financial Health",
+    "claim": "Balance sheet, cash conversion, and forensic quality indicators remain intact.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [
+      "[MODEL ESTIMATE] Piotroski F-Score 5/9"
+    ],
+    "related_assumptions": [
+      "ASM-f7a0f14e9c46",
+      "ASM-1cb76a3959a5",
+      "ASM-4c312dacc90b",
+      "ASM-966e10ea60e6",
+      "ASM-8d31205b95b3"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:02:48Z"
+  },
+  {
+    "proposition_id": "TH-VALUATION",
+    "category": "Valuation",
+    "claim": "Intrinsic value assessed via dcf_fcff_and_comps relative to market price.",
+    "supporting_evidence": [
+      "[MODEL ESTIMATE] Base intrinsic value implies +41.7% upside vs market price."
+    ],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-f7a0f14e9c46",
+      "ASM-1cb76a3959a5",
+      "ASM-4c312dacc90b",
+      "ASM-966e10ea60e6",
+      "ASM-8d31205b95b3"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium-High",
+    "status": "supported_by_available_evidence",
+    "last_updated": "2026-12-04T12:02:48Z"
+  },
+  {
+    "proposition_id": "TH-RISK",
+    "category": "Risk",
+    "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [
+      "[FACT] New YoY risk in supply_chain_manufacturing",
+      "[FACT] New YoY risk in geopolitical_trade",
+      "[FACT] New YoY risk in supply_chain_manufacturing",
+      "[FACT] New YoY risk in supply_chain_manufacturing"
+    ],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-f7a0f14e9c46",
+      "ASM-1cb76a3959a5",
+      "ASM-4c312dacc90b",
+      "ASM-966e10ea60e6",
+      "ASM-8d31205b95b3"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium",
+    "status": "challenged_by_available_evidence",
+    "last_updated": "2026-12-04T12:02:48Z"
+  }
+]

@@ -1,0 +1,349 @@
+ticker,fiscal_year,rule_id,rule_name,metric_value,threshold,deviation,severity,explanation,data_quality_status,company_name,sector
+AAPL,2020,RC-H2,Material Diluted Share Expansion,2.7704,0.03,2.7404,MEDIUM,Diluted shares grew +277.0% YoY.,valid,Apple Inc.,Technology & Software
+AAPL,2021,RC-A1,Receivables Growth Exceeds Revenue Growth,0.2976,0.1,0.1976,HIGH,AR grew 63.0% vs Revenue 33.3% (spread +29.8%).,valid,Apple Inc.,Technology & Software
+AAPL,2021,RC-B1,Inventory Growth Exceeds COGS Growth,0.3642,0.12,0.2442,HIGH,Inventory grew 62.0% vs COGS 25.6% (spread +36.4%).,valid,Apple Inc.,Technology & Software
+AAPL,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.3064,-0.15,-0.1564,HIGH,Margins expanded while CFO/NI fell by -0.31x.,valid,Apple Inc.,Technology & Software
+AAPL,2023,RC-B1,Inventory Growth Exceeds COGS Growth,0.3221,0.12,0.2021,HIGH,Inventory grew 28.0% vs COGS -4.2% (spread +32.2%).,valid,Apple Inc.,Technology & Software
+AAPL,2024,RC-A1,Receivables Growth Exceeds Revenue Growth,0.112,0.1,0.012,MEDIUM,AR grew 13.2% vs Revenue 2.0% (spread +11.2%).,valid,Apple Inc.,Technology & Software
+AAPL,2024,RC-B1,Inventory Growth Exceeds COGS Growth,0.1685,0.12,0.0485,MEDIUM,Inventory grew 15.1% vs COGS -1.8% (spread +16.9%).,valid,Apple Inc.,Technology & Software
+AAPL,2025,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1263,0.1,0.0263,MEDIUM,AR grew 19.1% vs Revenue 6.4% (spread +12.6%).,valid,Apple Inc.,Technology & Software
+AAPL,2026,RC-B1,Inventory Growth Exceeds COGS Growth,1.4332,0.12,1.3132,HIGH,Inventory grew 154.3% vs COGS 11.0% (spread +143.3%).,valid,Apple Inc.,Technology & Software
+AAPL,2026,RC-B2,DIO Expansion,12.1972,12.0,0.1972,MEDIUM,DIO increased by +12.2 days YoY.,valid,Apple Inc.,Technology & Software
+ABT,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.2681,-0.15,-0.1181,HIGH,Margins expanded while CFO/NI fell by -0.27x.,valid,Abbott Laboratories,Healthcare
+ABT,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.1644,0.12,0.0444,MEDIUM,Inventory grew 19.7% vs COGS 3.3% (spread +16.4%).,valid,Abbott Laboratories,Healthcare
+ABT,2022,RC-B2,DIO Expansion,16.1637,12.0,4.1637,MEDIUM,DIO increased by +16.2 days YoY.,valid,Abbott Laboratories,Healthcare
+ABT,2023,RC-A1,Receivables Growth Exceeds Revenue Growth,0.137,0.1,0.037,MEDIUM,AR grew 5.6% vs Revenue -8.1% (spread +13.7%).,valid,Abbott Laboratories,Healthcare
+ABT,2023,RC-B1,Inventory Growth Exceeds COGS Growth,0.1253,0.12,0.0053,MEDIUM,Inventory grew 6.4% vs COGS -6.1% (spread +12.5%).,valid,Abbott Laboratories,Healthcare
+ABT,2023,RC-B2,DIO Expansion,15.7034,12.0,3.7034,MEDIUM,DIO increased by +15.7 days YoY.,valid,Abbott Laboratories,Healthcare
+ABT,2024,RC-C1,Weak Cash Conversion (CFO / Continuing NI),0.6386,0.7,-0.0614,MEDIUM,CFO/NI_cont = 0.64x (below 0.70x threshold).,valid,Abbott Laboratories,Healthcare
+ABT,2024,RC-I1,Effective Tax Rate Volatility,1.0522,0.1,0.9522,LOW,ETR shifted from 14.1% to -91.1%.,valid,Abbott Laboratories,Healthcare
+ABT,2025,RC-I1,Effective Tax Rate Volatility,1.1404,0.1,1.0404,LOW,ETR shifted from -91.1% to 22.9%.,valid,Abbott Laboratories,Healthcare
+ADBE,2020,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.4094,-0.15,-0.2594,HIGH,Margins expanded while CFO/NI fell by -0.41x.,valid,Adobe Inc.,Technology & Software
+ADBE,2020,RC-H1,Elevated SBC Intensity,0.0706,0.05,0.0206,LOW,SBC = 7.1% of revenue.,valid,Adobe Inc.,Technology & Software
+ADBE,2020,RC-I1,Effective Tax Rate Volatility,0.3386,0.1,0.2386,LOW,ETR shifted from 7.9% to -26.0%.,valid,Adobe Inc.,Technology & Software
+ADBE,2021,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1167,0.1,0.0167,MEDIUM,AR grew 34.3% vs Revenue 22.7% (spread +11.7%).,valid,Adobe Inc.,Technology & Software
+ADBE,2021,RC-H1,Elevated SBC Intensity,0.0677,0.05,0.0177,LOW,SBC = 6.8% of revenue.,valid,Adobe Inc.,Technology & Software
+ADBE,2021,RC-I1,Effective Tax Rate Volatility,0.4144,0.1,0.3144,LOW,ETR shifted from -26.0% to 15.5%.,valid,Adobe Inc.,Technology & Software
+ADBE,2022,RC-H1,Elevated SBC Intensity,0.0818,0.05,0.0318,LOW,SBC = 8.2% of revenue.,valid,Adobe Inc.,Technology & Software
+ADBE,2023,RC-H1,Elevated SBC Intensity,0.0885,0.05,0.0385,LOW,SBC = 8.9% of revenue.,valid,Adobe Inc.,Technology & Software
+ADBE,2024,RC-H1,Elevated SBC Intensity,0.0852,0.05,0.0352,LOW,SBC = 8.5% of revenue.,valid,Adobe Inc.,Technology & Software
+ADBE,2025,RC-H1,Elevated SBC Intensity,0.0817,0.05,0.0317,LOW,SBC = 8.2% of revenue.,valid,Adobe Inc.,Technology & Software
+AMD,2020,RC-C1,Weak Cash Conversion (CFO / Continuing NI),0.4301,0.7,-0.2699,HIGH,CFO/NI_cont = 0.43x (below 0.70x threshold).,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2020,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-1.0156,-0.15,-0.8656,HIGH,Margins expanded while CFO/NI fell by -1.02x.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2020,RC-E1,Cash Conversion Cycle Deterioration,39.7418,15.0,24.7418,MEDIUM,CCC lengthened by +39.7 days YoY.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2020,RC-H2,Material Diluted Share Expansion,0.0777,0.03,0.0477,MEDIUM,Diluted shares grew +7.8% YoY.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2020,RC-I1,Effective Tax Rate Volatility,1.0286,0.1,0.9286,LOW,ETR shifted from 8.3% to -94.5%.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2021,RC-I1,Effective Tax Rate Volatility,1.0849,0.1,0.9849,LOW,ETR shifted from -94.5% to 14.0%.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.4006,0.12,0.2806,HIGH,Inventory grew 92.9% vs COGS 52.8% (spread +40.1%).,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2022,RC-B2,DIO Expansion,21.9937,12.0,9.9937,MEDIUM,DIO increased by +22.0 days YoY.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2022,RC-F1,Asset Growth Outpaces Revenue Growth,4.0056,0.15,3.8556,LOW,Total assets grew 444.2% vs Revenue 43.6%.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2022,RC-H2,Material Diluted Share Expansion,0.2783,0.03,0.2483,MEDIUM,Diluted shares grew +27.8% YoY.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2022,RC-I1,Effective Tax Rate Volatility,0.2414,0.1,0.1414,LOW,ETR shifted from 14.0% to -10.2%.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2023,RC-A1,Receivables Growth Exceeds Revenue Growth,0.342,0.1,0.242,HIGH,AR grew 30.3% vs Revenue -3.9% (spread +34.2%).,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2023,RC-A2,DSO Expansion,22.7081,10.0,12.7081,MEDIUM,DSO increased by +22.7 days YoY.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2023,RC-B1,Inventory Growth Exceeds COGS Growth,0.2137,0.12,0.0937,MEDIUM,Inventory grew 15.4% vs COGS -6.0% (spread +21.4%).,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2023,RC-B2,DIO Expansion,24.0659,12.0,12.0659,MEDIUM,DIO increased by +24.1 days YoY.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2023,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.7488,-0.15,-0.5988,HIGH,Margins expanded while CFO/NI fell by -0.75x.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2023,RC-E1,Cash Conversion Cycle Deterioration,55.3996,15.0,40.3996,MEDIUM,CCC lengthened by +55.4 days YoY.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2023,RC-H1,Elevated SBC Intensity,0.061,0.05,0.011,LOW,SBC = 6.1% of revenue.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2023,RC-H2,Material Diluted Share Expansion,0.0344,0.03,0.0044,MEDIUM,Diluted shares grew +3.4% YoY.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2023,RC-I1,Effective Tax Rate Volatility,0.5793,0.1,0.4793,LOW,ETR shifted from -10.2% to -68.1%.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2024,RC-B1,Inventory Growth Exceeds COGS Growth,0.2491,0.12,0.1291,MEDIUM,Inventory grew 31.8% vs COGS 6.9% (spread +24.9%).,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2024,RC-B2,DIO Expansion,30.2931,12.0,18.2931,MEDIUM,DIO increased by +30.3 days YoY.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2024,RC-E1,Cash Conversion Cycle Deterioration,37.1901,15.0,22.1901,MEDIUM,CCC lengthened by +37.2 days YoY.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2024,RC-H1,Elevated SBC Intensity,0.0546,0.05,0.0046,LOW,SBC = 5.5% of revenue.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2024,RC-I1,Effective Tax Rate Volatility,0.8695,0.1,0.7695,LOW,ETR shifted from -68.1% to 18.8%.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMD,2025,RC-I1,Effective Tax Rate Volatility,0.2132,0.1,0.1132,LOW,ETR shifted from 18.8% to -2.5%.,valid,"Advanced Micro Devices, Inc.",Semiconductors
+AMZN,2021,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1232,0.1,0.0232,MEDIUM,AR grew 34.0% vs Revenue 21.7% (spread +12.3%).,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AMZN,2021,RC-B1,Inventory Growth Exceeds COGS Growth,0.2044,0.12,0.0844,MEDIUM,Inventory grew 37.2% vs COGS 16.7% (spread +20.4%).,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AMZN,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-1.7086,-0.15,-1.5586,HIGH,Margins expanded while CFO/NI fell by -1.71x.,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AMZN,2021,RC-E1,Cash Conversion Cycle Deterioration,16.9257,15.0,1.9257,MEDIUM,CCC lengthened by +16.9 days YoY.,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AMZN,2022,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1939,0.1,0.0939,MEDIUM,AR grew 28.8% vs Revenue 9.4% (spread +19.4%).,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AMZN,2022,RC-F2,Goodwill & Intangibles Surge,0.3056,0.25,0.0556,MEDIUM,Goodwill+Intangibles rose 30.6% YoY (M&A / capitalization review).,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AMZN,2022,RC-H2,Material Diluted Share Expansion,18.7845,0.03,18.7545,MEDIUM,Diluted shares grew +1878.4% YoY.,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AMZN,2023,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1153,0.1,0.0153,MEDIUM,AR grew 23.4% vs Revenue 11.8% (spread +11.5%).,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AMZN,2024,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.8362,-0.15,-0.6862,HIGH,Margins expanded while CFO/NI fell by -0.84x.,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AMZN,2025,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.1596,-0.15,-0.0096,HIGH,Margins expanded while CFO/NI fell by -0.16x.,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AMZN,2025,RC-F1,Asset Growth Outpaces Revenue Growth,0.1853,0.15,0.0353,LOW,Total assets grew 30.9% vs Revenue 12.4%.,valid,"Amazon.com, Inc.",Consumer Discretionary & Retail
+AVGO,2020,RC-B1,Inventory Growth Exceeds COGS Growth,0.1221,0.12,0.0021,MEDIUM,Inventory grew 14.8% vs COGS 2.6% (spread +12.2%).,valid,Broadcom Inc.,Semiconductors
+AVGO,2020,RC-G1,Low Interest Coverage,2.2589,2.5,-0.2411,HIGH,EBIT / Interest Expense = 2.26x (< 2.5x).,valid,Broadcom Inc.,Semiconductors
+AVGO,2020,RC-G2,Rapid Debt Expansion with Moderate Coverage,0.252,0.25,0.002,MEDIUM,Gross debt rose 25.2% with 2.3x coverage.,valid,Broadcom Inc.,Semiconductors
+AVGO,2020,RC-H1,Elevated SBC Intensity,0.0827,0.05,0.0327,LOW,SBC = 8.3% of revenue.,valid,Broadcom Inc.,Semiconductors
+AVGO,2021,RC-B1,Inventory Growth Exceeds COGS Growth,0.2706,0.12,0.1506,HIGH,Inventory grew 29.3% vs COGS 2.3% (spread +27.1%).,valid,Broadcom Inc.,Semiconductors
+AVGO,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-2.0313,-0.15,-1.8813,HIGH,Margins expanded while CFO/NI fell by -2.03x.,valid,Broadcom Inc.,Semiconductors
+AVGO,2021,RC-H1,Elevated SBC Intensity,0.0621,0.05,0.0121,LOW,SBC = 6.2% of revenue.,valid,Broadcom Inc.,Semiconductors
+AVGO,2021,RC-I1,Effective Tax Rate Volatility,0.2163,0.1,0.1163,LOW,ETR shifted from -21.2% to 0.4%.,valid,Broadcom Inc.,Semiconductors
+AVGO,2022,RC-A1,Receivables Growth Exceeds Revenue Growth,0.2187,0.1,0.1187,MEDIUM,AR grew 42.8% vs Revenue 21.0% (spread +21.9%).,valid,Broadcom Inc.,Semiconductors
+AVGO,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.4369,0.12,0.3169,HIGH,Inventory grew 48.4% vs COGS 4.7% (spread +43.7%).,valid,Broadcom Inc.,Semiconductors
+AVGO,2022,RC-B2,DIO Expansion,18.6184,12.0,6.6184,MEDIUM,DIO increased by +18.6 days YoY.,valid,Broadcom Inc.,Semiconductors
+AVGO,2022,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.5874,-0.15,-0.4374,HIGH,Margins expanded while CFO/NI fell by -0.59x.,valid,Broadcom Inc.,Semiconductors
+AVGO,2022,RC-E1,Cash Conversion Cycle Deterioration,28.1784,15.0,13.1784,MEDIUM,CCC lengthened by +28.2 days YoY.,valid,Broadcom Inc.,Semiconductors
+AVGO,2023,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.1717,-0.15,-0.0217,HIGH,Margins expanded while CFO/NI fell by -0.17x.,valid,Broadcom Inc.,Semiconductors
+AVGO,2023,RC-H1,Elevated SBC Intensity,0.0606,0.05,0.0106,LOW,SBC = 6.1% of revenue.,valid,Broadcom Inc.,Semiconductors
+AVGO,2024,RC-F1,Asset Growth Outpaces Revenue Growth,0.8336,0.15,0.6836,LOW,Total assets grew 127.3% vs Revenue 44.0%.,valid,Broadcom Inc.,Semiconductors
+AVGO,2024,RC-F2,Goodwill & Intangibles Surge,1.865,0.25,1.615,MEDIUM,Goodwill+Intangibles rose 186.5% YoY (M&A / capitalization review).,valid,Broadcom Inc.,Semiconductors
+AVGO,2024,RC-H1,Elevated SBC Intensity,0.1113,0.05,0.0613,LOW,SBC = 11.1% of revenue.,valid,Broadcom Inc.,Semiconductors
+AVGO,2024,RC-H2,Material Diluted Share Expansion,10.1897,0.03,10.1597,MEDIUM,Diluted shares grew +1019.0% YoY.,valid,Broadcom Inc.,Semiconductors
+AVGO,2024,RC-I1,Effective Tax Rate Volatility,0.3107,0.1,0.2107,LOW,ETR shifted from 6.7% to 37.8%.,valid,Broadcom Inc.,Semiconductors
+AVGO,2025,RC-A1,Receivables Growth Exceeds Revenue Growth,0.3792,0.1,0.2792,HIGH,AR grew 61.8% vs Revenue 23.9% (spread +37.9%).,valid,Broadcom Inc.,Semiconductors
+AVGO,2025,RC-B1,Inventory Growth Exceeds COGS Growth,0.2096,0.12,0.0896,MEDIUM,Inventory grew 29.0% vs COGS 8.0% (spread +21.0%).,valid,Broadcom Inc.,Semiconductors
+AVGO,2025,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-2.1955,-0.15,-2.0455,HIGH,Margins expanded while CFO/NI fell by -2.20x.,valid,Broadcom Inc.,Semiconductors
+AVGO,2025,RC-E1,Cash Conversion Cycle Deterioration,20.2761,15.0,5.2761,MEDIUM,CCC lengthened by +20.3 days YoY.,valid,Broadcom Inc.,Semiconductors
+AVGO,2025,RC-H1,Elevated SBC Intensity,0.1185,0.05,0.0685,LOW,SBC = 11.8% of revenue.,valid,Broadcom Inc.,Semiconductors
+AVGO,2025,RC-I1,Effective Tax Rate Volatility,0.3954,0.1,0.2954,LOW,ETR shifted from 37.8% to -1.7%.,valid,Broadcom Inc.,Semiconductors
+CAT,2020,RC-B1,Inventory Growth Exceeds COGS Growth,0.2181,0.12,0.0981,MEDIUM,Inventory grew 1.2% vs COGS -20.6% (spread +21.8%).,valid,Caterpillar Inc.,Industrials
+CAT,2020,RC-B2,DIO Expansion,30.8431,12.0,18.8431,MEDIUM,DIO increased by +30.8 days YoY.,valid,Caterpillar Inc.,Industrials
+CAT,2020,RC-E1,Cash Conversion Cycle Deterioration,19.1343,15.0,4.1343,MEDIUM,CCC lengthened by +19.1 days YoY.,valid,Caterpillar Inc.,Industrials
+CAT,2020,RC-F1,Asset Growth Outpaces Revenue Growth,0.2224,0.15,0.0724,LOW,Total assets grew -0.2% vs Revenue -22.4%.,valid,Caterpillar Inc.,Industrials
+CAT,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.9983,-0.15,-0.8483,HIGH,Margins expanded while CFO/NI fell by -1.00x.,valid,Caterpillar Inc.,Industrials
+CAT,2025,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1336,0.1,0.0336,MEDIUM,AR grew 17.6% vs Revenue 4.3% (spread +13.4%).,valid,Caterpillar Inc.,Industrials
+COST,2024,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1406,0.1,0.0406,MEDIUM,AR grew 19.1% vs Revenue 5.0% (spread +14.1%).,valid,Costco Wholesale Corporation,Consumer Discretionary & Retail
+COST,2026,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1346,0.1,0.0346,MEDIUM,AR grew 23.6% vs Revenue 10.1% (spread +13.5%).,valid,Costco Wholesale Corporation,Consumer Discretionary & Retail
+CRM,2020,RC-F1,Asset Growth Outpaces Revenue Growth,0.5062,0.15,0.3562,LOW,Total assets grew 79.3% vs Revenue 28.7%.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2020,RC-F2,Goodwill & Intangibles Surge,1.021,0.25,0.771,MEDIUM,Goodwill+Intangibles rose 102.1% YoY (M&A / capitalization review).,valid,"Salesforce, Inc.",Technology & Software
+CRM,2020,RC-H1,Elevated SBC Intensity,0.1044,0.05,0.0544,LOW,SBC = 10.4% of revenue.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2020,RC-H2,Material Diluted Share Expansion,0.0968,0.03,0.0668,MEDIUM,Diluted shares grew +9.7% YoY.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2021,RC-H1,Elevated SBC Intensity,0.103,0.05,0.053,LOW,SBC = 10.3% of revenue.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2021,RC-H2,Material Diluted Share Expansion,0.0941,0.03,0.0641,MEDIUM,Diluted shares grew +9.4% YoY.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2021,RC-I1,Effective Tax Rate Volatility,1.4115,0.1,1.3115,LOW,ETR shifted from 82.2% to -59.0%.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2022,RC-F1,Asset Growth Outpaces Revenue Growth,0.1894,0.15,0.0394,LOW,Total assets grew 43.6% vs Revenue 24.7%.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2022,RC-F2,Goodwill & Intangibles Surge,0.8702,0.25,0.6202,MEDIUM,Goodwill+Intangibles rose 87.0% YoY (M&A / capitalization review).,valid,"Salesforce, Inc.",Technology & Software
+CRM,2022,RC-H1,Elevated SBC Intensity,0.1049,0.05,0.0549,LOW,SBC = 10.5% of revenue.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2022,RC-H2,Material Diluted Share Expansion,0.0473,0.03,0.0173,MEDIUM,Diluted shares grew +4.7% YoY.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2022,RC-I1,Effective Tax Rate Volatility,0.6474,0.1,0.5474,LOW,ETR shifted from -59.0% to 5.7%.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2023,RC-H1,Elevated SBC Intensity,0.1046,0.05,0.0546,LOW,SBC = 10.5% of revenue.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2023,RC-I1,Effective Tax Rate Volatility,0.6274,0.1,0.5274,LOW,ETR shifted from 5.7% to 68.5%.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2024,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-31.7131,-0.15,-31.5631,HIGH,Margins expanded while CFO/NI fell by -31.71x.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2024,RC-H1,Elevated SBC Intensity,0.08,0.05,0.03,LOW,SBC = 8.0% of revenue.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2024,RC-I1,Effective Tax Rate Volatility,0.5204,0.1,0.4204,LOW,ETR shifted from 68.5% to 16.4%.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2025,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.3617,-0.15,-0.2117,HIGH,Margins expanded while CFO/NI fell by -0.36x.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2025,RC-H1,Elevated SBC Intensity,0.084,0.05,0.034,LOW,SBC = 8.4% of revenue.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2026,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1046,0.1,0.0046,MEDIUM,AR grew 20.0% vs Revenue 9.6% (spread +10.5%).,valid,"Salesforce, Inc.",Technology & Software
+CRM,2026,RC-A2,DSO Expansion,10.9854,10.0,0.9854,MEDIUM,DSO increased by +11.0 days YoY.,valid,"Salesforce, Inc.",Technology & Software
+CRM,2026,RC-H1,Elevated SBC Intensity,0.0845,0.05,0.0345,LOW,SBC = 8.5% of revenue.,valid,"Salesforce, Inc.",Technology & Software
+CSCO,2021,RC-B1,Inventory Growth Exceeds COGS Growth,0.1987,0.12,0.0787,MEDIUM,Inventory grew 21.6% vs COGS 1.7% (spread +19.9%).,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2022,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1135,0.1,0.0135,MEDIUM,AR grew 14.8% vs Revenue 3.5% (spread +11.4%).,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.5699,0.12,0.4499,HIGH,Inventory grew 64.7% vs COGS 7.7% (spread +57.0%).,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2022,RC-B2,DIO Expansion,16.7961,12.0,4.7961,MEDIUM,DIO increased by +16.8 days YoY.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2022,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.3395,-0.15,-0.1895,HIGH,Margins expanded while CFO/NI fell by -0.34x.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2022,RC-E1,Cash Conversion Cycle Deterioration,26.4124,15.0,11.4124,MEDIUM,CCC lengthened by +26.4 days YoY.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2023,RC-B1,Inventory Growth Exceeds COGS Growth,0.3187,0.12,0.1987,HIGH,Inventory grew 41.9% vs COGS 10.0% (spread +31.9%).,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2023,RC-B2,DIO Expansion,14.0626,12.0,2.0626,MEDIUM,DIO increased by +14.1 days YoY.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2024,RC-A1,Receivables Growth Exceeds Revenue Growth,0.198,0.1,0.098,MEDIUM,AR grew 14.2% vs Revenue -5.6% (spread +19.8%).,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2024,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.5224,-0.15,-0.3724,HIGH,Margins expanded while CFO/NI fell by -0.52x.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2024,RC-F1,Asset Growth Outpaces Revenue Growth,0.2776,0.15,0.1276,LOW,Total assets grew 22.2% vs Revenue -5.6%.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2024,RC-F2,Goodwill & Intangibles Surge,0.7384,0.25,0.4884,MEDIUM,Goodwill+Intangibles rose 73.8% YoY (M&A / capitalization review).,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2024,RC-H1,Elevated SBC Intensity,0.0571,0.05,0.0071,LOW,SBC = 5.7% of revenue.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2025,RC-H1,Elevated SBC Intensity,0.0643,0.05,0.0143,LOW,SBC = 6.4% of revenue.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2026,RC-B1,Inventory Growth Exceeds COGS Growth,0.6687,0.12,0.5487,HIGH,Inventory grew 80.0% vs COGS 13.1% (spread +66.9%).,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2026,RC-B2,DIO Expansion,34.3749,12.0,22.3749,MEDIUM,DIO increased by +34.4 days YoY.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2026,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.3256,-0.15,-0.1756,HIGH,Margins expanded while CFO/NI fell by -0.33x.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2026,RC-E1,Cash Conversion Cycle Deterioration,26.0222,15.0,11.0222,MEDIUM,CCC lengthened by +26.0 days YoY.,valid,"Cisco Systems, Inc.",Technology & Software
+CSCO,2026,RC-H1,Elevated SBC Intensity,0.0605,0.05,0.0105,LOW,SBC = 6.0% of revenue.,valid,"Cisco Systems, Inc.",Technology & Software
+CVX,2020,RC-B1,Inventory Growth Exceeds COGS Growth,0.3404,0.12,0.2204,HIGH,Inventory grew -2.9% vs COGS -37.0% (spread +34.0%).,valid,Chevron Corporation,Energy & Materials
+CVX,2020,RC-B2,DIO Expansion,14.3904,12.0,2.3904,MEDIUM,DIO increased by +14.4 days YoY.,valid,Chevron Corporation,Energy & Materials
+CVX,2020,RC-F1,Asset Growth Outpaces Revenue Growth,0.3345,0.15,0.1845,LOW,Total assets grew 1.0% vs Revenue -32.5%.,valid,Chevron Corporation,Energy & Materials
+CVX,2023,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1339,0.1,0.0339,MEDIUM,AR grew -3.1% vs Revenue -16.5% (spread +13.4%).,valid,Chevron Corporation,Energy & Materials
+CVX,2023,RC-B1,Inventory Growth Exceeds COGS Growth,0.2246,0.12,0.1046,MEDIUM,Inventory grew 4.4% vs COGS -18.0% (spread +22.5%).,valid,Chevron Corporation,Energy & Materials
+CVX,2023,RC-F1,Asset Growth Outpaces Revenue Growth,0.1798,0.15,0.0298,LOW,Total assets grew 1.5% vs Revenue -16.5%.,valid,Chevron Corporation,Energy & Materials
+CVX,2025,RC-B1,Inventory Growth Exceeds COGS Growth,0.1624,0.12,0.0424,MEDIUM,Inventory grew 7.0% vs COGS -9.2% (spread +16.2%).,valid,Chevron Corporation,Energy & Materials
+CVX,2025,RC-F1,Asset Growth Outpaces Revenue Growth,0.3075,0.15,0.1575,LOW,Total assets grew 26.1% vs Revenue -4.6%.,valid,Chevron Corporation,Energy & Materials
+DE,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-1.4229,-0.15,-1.2729,HIGH,Margins expanded while CFO/NI fell by -1.42x.,valid,Deere & Company,Industrials
+DE,2022,RC-C1,Weak Cash Conversion (CFO / Continuing NI),0.659,0.7,-0.041,MEDIUM,CFO/NI_cont = 0.66x (below 0.70x threshold).,valid,Deere & Company,Industrials
+DE,2024,RC-F1,Asset Growth Outpaces Revenue Growth,0.1867,0.15,0.0367,LOW,Total assets grew 3.1% vs Revenue -15.6%.,valid,Deere & Company,Industrials
+FCX,2020,RC-A1,Receivables Growth Exceeds Revenue Growth,0.2354,0.1,0.1354,MEDIUM,AR grew 20.4% vs Revenue -3.2% (spread +23.5%).,valid,Freeport-McMoRan Inc.,Energy & Materials
+FCX,2020,RC-I1,Effective Tax Rate Volatility,1.1413,0.1,1.0413,LOW,ETR shifted from 166.7% to 52.5%.,valid,Freeport-McMoRan Inc.,Energy & Materials
+FCX,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-3.2675,-0.15,-3.1175,HIGH,Margins expanded while CFO/NI fell by -3.27x.,valid,Freeport-McMoRan Inc.,Energy & Materials
+FCX,2021,RC-I1,Effective Tax Rate Volatility,0.2252,0.1,0.1252,LOW,ETR shifted from 52.5% to 30.0%.,valid,Freeport-McMoRan Inc.,Energy & Materials
+FCX,2022,RC-A1,Receivables Growth Exceeds Revenue Growth,0.106,0.1,0.006,MEDIUM,AR grew 14.4% vs Revenue 3.8% (spread +10.6%).,valid,Freeport-McMoRan Inc.,Energy & Materials
+FCX,2025,RC-A1,Receivables Growth Exceeds Revenue Growth,0.6896,0.1,0.5896,HIGH,AR grew 69.0% vs Revenue 0.1% (spread +69.0%).,valid,Freeport-McMoRan Inc.,Energy & Materials
+FDX,2020,RC-A1,Receivables Growth Exceeds Revenue Growth,0.115,0.1,0.015,MEDIUM,AR grew 10.8% vs Revenue -0.7% (spread +11.5%).,valid,FedEx Corporation,Industrials
+FDX,2020,RC-F1,Asset Growth Outpaces Revenue Growth,0.3585,0.15,0.2085,LOW,Total assets grew 35.2% vs Revenue -0.7%.,valid,FedEx Corporation,Industrials
+FDX,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-2.026,-0.15,-1.876,HIGH,Margins expanded while CFO/NI fell by -2.03x.,valid,FedEx Corporation,Industrials
+FDX,2025,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1243,0.1,0.0243,MEDIUM,AR grew 12.7% vs Revenue 0.3% (spread +12.4%).,valid,FedEx Corporation,Industrials
+GOOGL,2020,RC-H1,Elevated SBC Intensity,0.0712,0.05,0.0212,LOW,SBC = 7.1% of revenue.,valid,Alphabet Inc.,Technology & Software
+GOOGL,2021,RC-B1,Inventory Growth Exceeds COGS Growth,0.2979,0.12,0.1779,HIGH,Inventory grew 60.7% vs COGS 30.9% (spread +29.8%).,valid,Alphabet Inc.,Technology & Software
+GOOGL,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.4118,-0.15,-0.2618,HIGH,Margins expanded while CFO/NI fell by -0.41x.,valid,Alphabet Inc.,Technology & Software
+GOOGL,2021,RC-H1,Elevated SBC Intensity,0.0597,0.05,0.0097,LOW,SBC = 6.0% of revenue.,valid,Alphabet Inc.,Technology & Software
+GOOGL,2022,RC-B1,Inventory Growth Exceeds COGS Growth,1.1445,0.12,1.0245,HIGH,Inventory grew 128.2% vs COGS 13.8% (spread +114.4%).,valid,Alphabet Inc.,Technology & Software
+GOOGL,2022,RC-F2,Goodwill & Intangibles Surge,0.2711,0.25,0.0211,MEDIUM,Goodwill+Intangibles rose 27.1% YoY (M&A / capitalization review).,valid,Alphabet Inc.,Technology & Software
+GOOGL,2022,RC-H1,Elevated SBC Intensity,0.0685,0.05,0.0185,LOW,SBC = 6.8% of revenue.,valid,Alphabet Inc.,Technology & Software
+GOOGL,2023,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1046,0.1,0.0046,MEDIUM,AR grew 19.1% vs Revenue 8.7% (spread +10.5%).,valid,Alphabet Inc.,Technology & Software
+GOOGL,2023,RC-H1,Elevated SBC Intensity,0.0731,0.05,0.0231,LOW,SBC = 7.3% of revenue.,valid,Alphabet Inc.,Technology & Software
+GOOGL,2024,RC-H1,Elevated SBC Intensity,0.0651,0.05,0.0151,LOW,SBC = 6.5% of revenue.,valid,Alphabet Inc.,Technology & Software
+HD,2021,RC-A1,Receivables Growth Exceeds Revenue Growth,0.2222,0.1,0.1222,MEDIUM,AR grew 42.1% vs Revenue 19.9% (spread +22.2%).,valid,"The Home Depot, Inc.",Consumer Discretionary & Retail
+HD,2021,RC-F1,Asset Growth Outpaces Revenue Growth,0.179,0.15,0.029,LOW,Total assets grew 37.8% vs Revenue 19.9%.,valid,"The Home Depot, Inc.",Consumer Discretionary & Retail
+HD,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.1775,0.12,0.0575,MEDIUM,Inventory grew 32.7% vs COGS 15.0% (spread +17.7%).,valid,"The Home Depot, Inc.",Consumer Discretionary & Retail
+HD,2022,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.4558,-0.15,-0.3058,HIGH,Margins expanded while CFO/NI fell by -0.46x.,valid,"The Home Depot, Inc.",Consumer Discretionary & Retail
+HD,2023,RC-E1,Cash Conversion Cycle Deterioration,15.0067,15.0,0.0067,MEDIUM,CCC lengthened by +15.0 days YoY.,valid,"The Home Depot, Inc.",Consumer Discretionary & Retail
+HD,2025,RC-A1,Receivables Growth Exceeds Revenue Growth,0.4284,0.1,0.3284,HIGH,AR grew 47.3% vs Revenue 4.5% (spread +42.8%).,valid,"The Home Depot, Inc.",Consumer Discretionary & Retail
+HD,2025,RC-F1,Asset Growth Outpaces Revenue Growth,0.2111,0.15,0.0611,LOW,Total assets grew 25.6% vs Revenue 4.5%.,valid,"The Home Depot, Inc.",Consumer Discretionary & Retail
+HD,2025,RC-F2,Goodwill & Intangibles Surge,1.4368,0.25,1.1868,MEDIUM,Goodwill+Intangibles rose 143.7% YoY (M&A / capitalization review).,valid,"The Home Depot, Inc.",Consumer Discretionary & Retail
+HD,2026,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1091,0.1,0.0091,MEDIUM,AR grew 14.2% vs Revenue 3.2% (spread +10.9%).,valid,"The Home Depot, Inc.",Consumer Discretionary & Retail
+HON,2020,RC-F1,Asset Growth Outpaces Revenue Growth,0.2116,0.15,0.0616,LOW,Total assets grew 10.1% vs Revenue -11.1%.,valid,Honeywell International Inc.,Industrials
+HON,2023,RC-B1,Inventory Growth Exceeds COGS Growth,0.1504,0.12,0.0304,MEDIUM,Inventory grew 11.6% vs COGS -3.5% (spread +15.0%).,valid,Honeywell International Inc.,Industrials
+HON,2023,RC-B2,DIO Expansion,13.2211,12.0,1.2211,MEDIUM,DIO increased by +13.2 days YoY.,valid,Honeywell International Inc.,Industrials
+HON,2024,RC-F1,Asset Growth Outpaces Revenue Growth,0.1721,0.15,0.0221,LOW,Total assets grew 22.2% vs Revenue 5.0%.,valid,Honeywell International Inc.,Industrials
+HON,2024,RC-F2,Goodwill & Intangibles Surge,0.3808,0.25,0.1308,MEDIUM,Goodwill+Intangibles rose 38.1% YoY (M&A / capitalization review).,valid,Honeywell International Inc.,Industrials
+INTC,2021,RC-A1,Receivables Growth Exceeds Revenue Growth,0.3796,0.1,0.2796,HIGH,AR grew 39.4% vs Revenue 1.5% (spread +38.0%).,valid,Intel Corporation,Semiconductors
+INTC,2021,RC-A2,DSO Expansion,11.89,10.0,1.89,MEDIUM,DSO increased by +11.9 days YoY.,valid,Intel Corporation,Semiconductors
+INTC,2021,RC-B1,Inventory Growth Exceeds COGS Growth,0.2509,0.12,0.1309,HIGH,Inventory grew 27.9% vs COGS 2.8% (spread +25.1%).,valid,Intel Corporation,Semiconductors
+INTC,2021,RC-B2,DIO Expansion,21.9183,12.0,9.9183,MEDIUM,DIO increased by +21.9 days YoY.,valid,Intel Corporation,Semiconductors
+INTC,2021,RC-E1,Cash Conversion Cycle Deterioration,33.6987,15.0,18.6987,MEDIUM,CCC lengthened by +33.7 days YoY.,valid,Intel Corporation,Semiconductors
+INTC,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.1994,0.12,0.0794,MEDIUM,Inventory grew 22.7% vs COGS 2.8% (spread +19.9%).,valid,Intel Corporation,Semiconductors
+INTC,2022,RC-B2,DIO Expansion,21.6689,12.0,9.6689,MEDIUM,DIO increased by +21.7 days YoY.,valid,Intel Corporation,Semiconductors
+INTC,2022,RC-F1,Asset Growth Outpaces Revenue Growth,0.2834,0.15,0.1334,LOW,Total assets grew 8.1% vs Revenue -20.2%.,valid,Intel Corporation,Semiconductors
+INTC,2022,RC-I1,Effective Tax Rate Volatility,0.1166,0.1,0.0166,LOW,ETR shifted from 8.5% to -3.2%.,valid,Intel Corporation,Semiconductors
+INTC,2023,RC-F1,Asset Growth Outpaces Revenue Growth,0.192,0.15,0.042,LOW,Total assets grew 5.2% vs Revenue -14.0%.,valid,Intel Corporation,Semiconductors
+INTC,2023,RC-G1,Low Interest Coverage,0.1059,2.5,-2.3941,HIGH,EBIT / Interest Expense = 0.11x (< 2.5x).,valid,Intel Corporation,Semiconductors
+INTC,2023,RC-G2,Rapid Debt Expansion with Moderate Coverage,0.2928,0.25,0.0428,MEDIUM,Gross debt rose 29.3% with 0.1x coverage.,valid,Intel Corporation,Semiconductors
+INTC,2023,RC-H1,Elevated SBC Intensity,0.0595,0.05,0.0095,LOW,SBC = 6.0% of revenue.,valid,Intel Corporation,Semiconductors
+INTC,2023,RC-I1,Effective Tax Rate Volatility,1.1661,0.1,1.0661,LOW,ETR shifted from -3.2% to -119.8%.,valid,Intel Corporation,Semiconductors
+INTC,2024,RC-H1,Elevated SBC Intensity,0.0642,0.05,0.0142,LOW,SBC = 6.4% of revenue.,valid,Intel Corporation,Semiconductors
+INTC,2025,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1085,0.1,0.0085,MEDIUM,AR grew 10.4% vs Revenue -0.5% (spread +10.8%).,valid,Intel Corporation,Semiconductors
+INTC,2025,RC-E1,Cash Conversion Cycle Deterioration,24.6378,15.0,9.6378,MEDIUM,CCC lengthened by +24.6 days YoY.,valid,Intel Corporation,Semiconductors
+INTC,2025,RC-H2,Material Diluted Share Expansion,0.0584,0.03,0.0284,MEDIUM,Diluted shares grew +5.8% YoY.,valid,Intel Corporation,Semiconductors
+JNJ,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.2845,-0.15,-0.1345,HIGH,Margins expanded while CFO/NI fell by -0.28x.,valid,Johnson & Johnson,Healthcare
+JNJ,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.1605,0.12,0.0405,MEDIUM,Inventory grew 20.2% vs COGS 4.1% (spread +16.0%).,valid,Johnson & Johnson,Healthcare
+JNJ,2022,RC-B2,DIO Expansion,19.5676,12.0,7.5676,MEDIUM,DIO increased by +19.6 days YoY.,valid,Johnson & Johnson,Healthcare
+JNJ,2022,RC-E1,Cash Conversion Cycle Deterioration,19.9641,15.0,4.9641,MEDIUM,CCC lengthened by +20.0 days YoY.,valid,Johnson & Johnson,Healthcare
+KO,2024,RC-C1,Weak Cash Conversion (CFO / Continuing NI),0.639,0.7,-0.061,MEDIUM,CFO/NI_cont = 0.64x (below 0.70x threshold).,valid,The Coca-Cola Company,Consumer Staples
+KO,2024,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.4447,-0.15,-0.2947,HIGH,Margins expanded while CFO/NI fell by -0.44x.,valid,The Coca-Cola Company,Consumer Staples
+KO,2025,RC-C1,Weak Cash Conversion (CFO / Continuing NI),0.5639,0.7,-0.1361,MEDIUM,CFO/NI_cont = 0.56x (below 0.70x threshold).,valid,The Coca-Cola Company,Consumer Staples
+MCD,2020,RC-F1,Asset Growth Outpaces Revenue Growth,0.1963,0.15,0.0463,LOW,Total assets grew 10.8% vs Revenue -8.9%.,valid,McDonald's Corporation,Consumer Discretionary & Retail
+MCD,2022,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1313,0.1,0.0313,MEDIUM,AR grew 13.0% vs Revenue -0.2% (spread +13.1%).,valid,McDonald's Corporation,Consumer Discretionary & Retail
+META,2020,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.6351,-0.15,-0.4851,HIGH,Margins expanded while CFO/NI fell by -0.64x.,valid,"Meta Platforms, Inc.",Technology & Software
+META,2020,RC-H1,Elevated SBC Intensity,0.076,0.05,0.026,LOW,SBC = 7.6% of revenue.,valid,"Meta Platforms, Inc.",Technology & Software
+META,2020,RC-I1,Effective Tax Rate Volatility,0.1334,0.1,0.0334,LOW,ETR shifted from 25.5% to 12.2%.,valid,"Meta Platforms, Inc.",Technology & Software
+META,2021,RC-H1,Elevated SBC Intensity,0.0777,0.05,0.0277,LOW,SBC = 7.8% of revenue.,valid,"Meta Platforms, Inc.",Technology & Software
+META,2022,RC-H1,Elevated SBC Intensity,0.1028,0.05,0.0528,LOW,SBC = 10.3% of revenue.,valid,"Meta Platforms, Inc.",Technology & Software
+META,2023,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.3568,-0.15,-0.2068,HIGH,Margins expanded while CFO/NI fell by -0.36x.,valid,"Meta Platforms, Inc.",Technology & Software
+META,2023,RC-H1,Elevated SBC Intensity,0.104,0.05,0.054,LOW,SBC = 10.4% of revenue.,valid,"Meta Platforms, Inc.",Technology & Software
+META,2024,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.3543,-0.15,-0.2043,HIGH,Margins expanded while CFO/NI fell by -0.35x.,valid,"Meta Platforms, Inc.",Technology & Software
+META,2024,RC-H1,Elevated SBC Intensity,0.1015,0.05,0.0515,LOW,SBC = 10.1% of revenue.,valid,"Meta Platforms, Inc.",Technology & Software
+META,2025,RC-F2,Goodwill & Intangibles Surge,0.3162,0.25,0.0662,MEDIUM,Goodwill+Intangibles rose 31.6% YoY (M&A / capitalization review).,valid,"Meta Platforms, Inc.",Technology & Software
+META,2025,RC-H1,Elevated SBC Intensity,0.1016,0.05,0.0516,LOW,SBC = 10.2% of revenue.,valid,"Meta Platforms, Inc.",Technology & Software
+META,2025,RC-I1,Effective Tax Rate Volatility,0.1789,0.1,0.0789,LOW,ETR shifted from 11.8% to 29.6%.,valid,"Meta Platforms, Inc.",Technology & Software
+MRK,2020,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1337,0.1,0.0337,MEDIUM,AR grew 15.8% vs Revenue 2.5% (spread +13.4%).,valid,"Merck & Co., Inc.",Healthcare
+MRK,2021,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1609,0.1,0.0609,MEDIUM,AR grew 17.6% vs Revenue 1.5% (spread +16.1%).,valid,"Merck & Co., Inc.",Healthcare
+MRK,2021,RC-F2,Goodwill & Intangibles Surge,0.2685,0.25,0.0185,MEDIUM,Goodwill+Intangibles rose 26.8% YoY (M&A / capitalization review).,valid,"Merck & Co., Inc.",Healthcare
+MRK,2023,RC-B1,Inventory Growth Exceeds COGS Growth,0.1494,0.12,0.0294,MEDIUM,Inventory grew 7.6% vs COGS -7.4% (spread +14.9%).,valid,"Merck & Co., Inc.",Healthcare
+MRK,2023,RC-B2,DIO Expansion,19.9918,12.0,7.9918,MEDIUM,DIO increased by +20.0 days YoY.,valid,"Merck & Co., Inc.",Healthcare
+MRK,2023,RC-E1,Cash Conversion Cycle Deterioration,25.2629,15.0,10.2629,MEDIUM,CCC lengthened by +25.3 days YoY.,valid,"Merck & Co., Inc.",Healthcare
+MRK,2023,RC-I1,Effective Tax Rate Volatility,0.6838,0.1,0.5838,LOW,ETR shifted from 11.7% to 80.0%.,valid,"Merck & Co., Inc.",Healthcare
+MRK,2024,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-34.3787,-0.15,-34.2287,HIGH,Margins expanded while CFO/NI fell by -34.38x.,valid,"Merck & Co., Inc.",Healthcare
+MRK,2024,RC-I1,Effective Tax Rate Volatility,0.6598,0.1,0.5598,LOW,ETR shifted from 80.0% to 14.1%.,valid,"Merck & Co., Inc.",Healthcare
+MRK,2025,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1325,0.1,0.0325,MEDIUM,AR grew 14.6% vs Revenue 1.3% (spread +13.3%).,valid,"Merck & Co., Inc.",Healthcare
+MRK,2025,RC-F1,Asset Growth Outpaces Revenue Growth,0.1556,0.15,0.0056,LOW,Total assets grew 16.9% vs Revenue 1.3%.,valid,"Merck & Co., Inc.",Healthcare
+MRK,2025,RC-F2,Goodwill & Intangibles Surge,0.2687,0.25,0.0187,MEDIUM,Goodwill+Intangibles rose 26.9% YoY (M&A / capitalization review).,valid,"Merck & Co., Inc.",Healthcare
+MSFT,2021,RC-B1,Inventory Growth Exceeds COGS Growth,0.2575,0.12,0.1375,HIGH,Inventory grew 39.1% vs COGS 13.4% (spread +25.7%).,valid,Microsoft Corporation,Technology & Software
+MSFT,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.2201,0.12,0.1001,MEDIUM,Inventory grew 42.0% vs COGS 19.9% (spread +22.0%).,valid,Microsoft Corporation,Technology & Software
+MSFT,2022,RC-F2,Goodwill & Intangibles Surge,0.3706,0.25,0.1206,MEDIUM,Goodwill+Intangibles rose 37.1% YoY (M&A / capitalization review).,valid,Microsoft Corporation,Technology & Software
+MSFT,2024,RC-F2,Goodwill & Intangibles Surge,0.9005,0.25,0.6505,MEDIUM,Goodwill+Intangibles rose 90.0% YoY (M&A / capitalization review).,valid,Microsoft Corporation,Technology & Software
+MSFT,2026,RC-B1,Inventory Growth Exceeds COGS Growth,0.2782,0.12,0.1582,HIGH,Inventory grew 48.9% vs COGS 21.1% (spread +27.8%).,valid,Microsoft Corporation,Technology & Software
+NKE,2020,RC-B1,Inventory Growth Exceeds COGS Growth,0.3326,0.12,0.2126,HIGH,Inventory grew 31.0% vs COGS -2.2% (spread +33.3%).,valid,"NIKE, Inc.",Consumer Discretionary & Retail
+NKE,2020,RC-B2,DIO Expansion,32.2526,12.0,20.2526,MEDIUM,DIO increased by +32.3 days YoY.,valid,"NIKE, Inc.",Consumer Discretionary & Retail
+NKE,2020,RC-E1,Cash Conversion Cycle Deterioration,24.494,15.0,9.494,MEDIUM,CCC lengthened by +24.5 days YoY.,valid,"NIKE, Inc.",Consumer Discretionary & Retail
+NKE,2020,RC-F1,Asset Growth Outpaces Revenue Growth,0.3653,0.15,0.2153,LOW,Total assets grew 32.1% vs Revenue -4.4%.,valid,"NIKE, Inc.",Consumer Discretionary & Retail
+NKE,2021,RC-A1,Receivables Growth Exceeds Revenue Growth,0.4327,0.1,0.3327,HIGH,AR grew 62.3% vs Revenue 19.1% (spread +43.3%).,valid,"NIKE, Inc.",Consumer Discretionary & Retail
+NKE,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.2018,0.12,0.0818,MEDIUM,Inventory grew 22.8% vs COGS 2.7% (spread +20.2%).,valid,"NIKE, Inc.",Consumer Discretionary & Retail
+NKE,2022,RC-B2,DIO Expansion,20.0117,12.0,8.0117,MEDIUM,DIO increased by +20.0 days YoY.,valid,"NIKE, Inc.",Consumer Discretionary & Retail
+NKE,2022,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.3043,-0.15,-0.1543,HIGH,Margins expanded while CFO/NI fell by -0.30x.,valid,"NIKE, Inc.",Consumer Discretionary & Retail
+NKE,2025,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1639,0.1,0.0639,MEDIUM,AR grew 6.6% vs Revenue -9.8% (spread +16.4%).,valid,"NIKE, Inc.",Consumer Discretionary & Retail
+NKE,2026,RC-A1,Receivables Growth Exceeds Revenue Growth,0.2554,0.1,0.1554,HIGH,AR grew 25.7% vs Revenue 0.2% (spread +25.5%).,valid,"NIKE, Inc.",Consumer Discretionary & Retail
+NVDA,2020,RC-A1,Receivables Growth Exceeds Revenue Growth,0.2317,0.1,0.1317,MEDIUM,AR grew 16.4% vs Revenue -6.8% (spread +23.2%).,valid,NVIDIA Corporation,Semiconductors
+NVDA,2020,RC-A2,DSO Expansion,11.032,10.0,1.032,MEDIUM,DSO increased by +11.0 days YoY.,valid,NVIDIA Corporation,Semiconductors
+NVDA,2020,RC-F1,Asset Growth Outpaces Revenue Growth,0.3708,0.15,0.2208,LOW,Total assets grew 30.3% vs Revenue -6.8%.,valid,NVIDIA Corporation,Semiconductors
+NVDA,2020,RC-H1,Elevated SBC Intensity,0.0773,0.05,0.0273,LOW,SBC = 7.7% of revenue.,valid,NVIDIA Corporation,Semiconductors
+NVDA,2021,RC-B1,Inventory Growth Exceeds COGS Growth,0.3522,0.12,0.2322,HIGH,Inventory grew 86.5% vs COGS 51.3% (spread +35.2%).,valid,NVIDIA Corporation,Semiconductors
+NVDA,2021,RC-B2,DIO Expansion,20.0411,12.0,8.0411,MEDIUM,DIO increased by +20.0 days YoY.,valid,NVIDIA Corporation,Semiconductors
+NVDA,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.3588,-0.15,-0.2088,HIGH,Margins expanded while CFO/NI fell by -0.36x.,valid,NVIDIA Corporation,Semiconductors
+NVDA,2021,RC-F2,Goodwill & Intangibles Surge,9.3898,0.25,9.1398,MEDIUM,Goodwill+Intangibles rose 939.0% YoY (M&A / capitalization review).,valid,NVIDIA Corporation,Semiconductors
+NVDA,2021,RC-H1,Elevated SBC Intensity,0.0838,0.05,0.0338,LOW,SBC = 8.4% of revenue.,valid,NVIDIA Corporation,Semiconductors
+NVDA,2022,RC-A1,Receivables Growth Exceeds Revenue Growth,0.3003,0.1,0.2003,HIGH,AR grew 91.4% vs Revenue 61.4% (spread +30.0%).,valid,NVIDIA Corporation,Semiconductors
+NVDA,2022,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.41,-0.15,-0.26,HIGH,Margins expanded while CFO/NI fell by -0.41x.,valid,NVIDIA Corporation,Semiconductors
+NVDA,2022,RC-H1,Elevated SBC Intensity,0.0745,0.05,0.0245,LOW,SBC = 7.4% of revenue.,valid,NVIDIA Corporation,Semiconductors
+NVDA,2022,RC-H2,Material Diluted Share Expansion,3.0366,0.03,3.0066,MEDIUM,Diluted shares grew +303.7% YoY.,valid,NVIDIA Corporation,Semiconductors
+ORCL,2022,RC-H1,Elevated SBC Intensity,0.0616,0.05,0.0116,LOW,SBC = 6.2% of revenue.,valid,Oracle Corporation,Technology & Software
+ORCL,2023,RC-F2,Goodwill & Intangibles Surge,0.5933,0.25,0.3433,MEDIUM,Goodwill+Intangibles rose 59.3% YoY (M&A / capitalization review).,valid,Oracle Corporation,Technology & Software
+ORCL,2023,RC-H1,Elevated SBC Intensity,0.071,0.05,0.021,LOW,SBC = 7.1% of revenue.,valid,Oracle Corporation,Technology & Software
+ORCL,2024,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.2274,-0.15,-0.0774,HIGH,Margins expanded while CFO/NI fell by -0.23x.,valid,Oracle Corporation,Technology & Software
+ORCL,2024,RC-H1,Elevated SBC Intensity,0.075,0.05,0.025,LOW,SBC = 7.5% of revenue.,valid,Oracle Corporation,Technology & Software
+ORCL,2025,RC-H1,Elevated SBC Intensity,0.0814,0.05,0.0314,LOW,SBC = 8.1% of revenue.,valid,Oracle Corporation,Technology & Software
+ORCL,2026,RC-F1,Asset Growth Outpaces Revenue Growth,0.3813,0.15,0.2313,LOW,Total assets grew 55.5% vs Revenue 17.3%.,valid,Oracle Corporation,Technology & Software
+ORCL,2026,RC-H1,Elevated SBC Intensity,0.0714,0.05,0.0214,LOW,SBC = 7.1% of revenue.,valid,Oracle Corporation,Technology & Software
+PEP,2020,RC-B1,Inventory Growth Exceeds COGS Growth,0.1946,0.12,0.0746,MEDIUM,Inventory grew 25.0% vs COGS 5.5% (spread +19.5%).,valid,"PepsiCo, Inc.",Consumer Staples
+PFE,2020,RC-B1,Inventory Growth Exceeds COGS Growth,0.1208,0.12,0.0008,MEDIUM,Inventory grew -2.9% vs COGS -14.9% (spread +12.1%).,valid,Pfizer Inc.,Healthcare
+PFE,2020,RC-B2,DIO Expansion,42.0224,12.0,30.0224,MEDIUM,DIO increased by +42.0 days YoY.,valid,Pfizer Inc.,Healthcare
+PFE,2020,RC-E1,Cash Conversion Cycle Deterioration,19.3403,15.0,4.3403,MEDIUM,CCC lengthened by +19.3 days YoY.,valid,Pfizer Inc.,Healthcare
+PFE,2023,RC-A1,Receivables Growth Exceeds Revenue Growth,0.4659,0.1,0.3659,HIGH,AR grew 2.1% vs Revenue -44.5% (spread +46.6%).,valid,Pfizer Inc.,Healthcare
+PFE,2023,RC-A2,DSO Expansion,36.5785,10.0,26.5785,MEDIUM,DSO increased by +36.6 days YoY.,valid,Pfizer Inc.,Healthcare
+PFE,2023,RC-B1,Inventory Growth Exceeds COGS Growth,0.4079,0.12,0.2879,HIGH,Inventory grew 13.5% vs COGS -27.3% (spread +40.8%).,valid,Pfizer Inc.,Healthcare
+PFE,2023,RC-B2,DIO Expansion,53.5857,12.0,41.5857,MEDIUM,DIO increased by +53.6 days YoY.,valid,Pfizer Inc.,Healthcare
+PFE,2023,RC-E1,Cash Conversion Cycle Deterioration,64.382,15.0,49.382,MEDIUM,CCC lengthened by +64.4 days YoY.,valid,Pfizer Inc.,Healthcare
+PFE,2023,RC-F1,Asset Growth Outpaces Revenue Growth,0.5939,0.15,0.4439,LOW,Total assets grew 14.9% vs Revenue -44.5%.,valid,Pfizer Inc.,Healthcare
+PFE,2023,RC-F2,Goodwill & Intangibles Surge,0.3225,0.25,0.0725,MEDIUM,Goodwill+Intangibles rose 32.2% YoY (M&A / capitalization review).,valid,Pfizer Inc.,Healthcare
+PFE,2023,RC-I1,Effective Tax Rate Volatility,1.1497,0.1,1.0497,LOW,ETR shifted from 9.6% to -105.4%.,valid,Pfizer Inc.,Healthcare
+PG,2020,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-2.515,-0.15,-2.365,HIGH,Margins expanded while CFO/NI fell by -2.51x.,valid,The Procter & Gamble Company,Consumer Staples
+PG,2020,RC-H2,Material Diluted Share Expansion,0.034,0.03,0.004,MEDIUM,Diluted shares grew +3.4% YoY.,valid,The Procter & Gamble Company,Consumer Staples
+PG,2025,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.2163,-0.15,-0.0663,HIGH,Margins expanded while CFO/NI fell by -0.22x.,valid,The Procter & Gamble Company,Consumer Staples
+QCOM,2020,RC-A1,Receivables Growth Exceeds Revenue Growth,1.5994,0.1,1.4994,HIGH,AR grew 156.9% vs Revenue -3.1% (spread +159.9%).,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2020,RC-A2,DSO Expansion,25.9503,10.0,15.9503,MEDIUM,DSO increased by +26.0 days YoY.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2020,RC-B1,Inventory Growth Exceeds COGS Growth,0.7794,0.12,0.6594,HIGH,Inventory grew 85.6% vs COGS 7.6% (spread +77.9%).,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2020,RC-B2,DIO Expansion,43.0348,12.0,31.0348,MEDIUM,DIO increased by +43.0 days YoY.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2020,RC-E1,Cash Conversion Cycle Deterioration,38.3953,15.0,23.3953,MEDIUM,CCC lengthened by +38.4 days YoY.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2020,RC-H1,Elevated SBC Intensity,0.0515,0.05,0.0015,LOW,SBC = 5.2% of revenue.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2020,RC-I1,Effective Tax Rate Volatility,0.3226,0.1,0.2226,LOW,ETR shifted from 41.4% to 9.1%.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2022,RC-A1,Receivables Growth Exceeds Revenue Growth,0.5689,0.1,0.4689,HIGH,AR grew 88.6% vs Revenue 31.7% (spread +56.9%).,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2022,RC-A2,DSO Expansion,10.4016,10.0,0.4016,MEDIUM,DSO increased by +10.4 days YoY.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.6578,0.12,0.5378,HIGH,Inventory grew 96.4% vs COGS 30.7% (spread +65.8%).,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2022,RC-B2,DIO Expansion,41.5874,12.0,29.5874,MEDIUM,DIO increased by +41.6 days YoY.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2022,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.4647,-0.15,-0.3147,HIGH,Margins expanded while CFO/NI fell by -0.46x.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2022,RC-E1,Cash Conversion Cycle Deterioration,48.0168,15.0,33.0168,MEDIUM,CCC lengthened by +48.0 days YoY.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2022,RC-F2,Goodwill & Intangibles Surge,0.4235,0.25,0.1735,MEDIUM,Goodwill+Intangibles rose 42.3% YoY (M&A / capitalization review).,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2023,RC-B1,Inventory Growth Exceeds COGS Growth,0.1612,0.12,0.0412,MEDIUM,Inventory grew 1.3% vs COGS -14.8% (spread +16.1%).,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2023,RC-B2,DIO Expansion,23.5114,12.0,11.5114,MEDIUM,DIO increased by +23.5 days YoY.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2023,RC-E1,Cash Conversion Cycle Deterioration,39.0035,15.0,24.0035,MEDIUM,CCC lengthened by +39.0 days YoY.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2023,RC-F1,Asset Growth Outpaces Revenue Growth,0.2309,0.15,0.0809,LOW,Total assets grew 4.1% vs Revenue -19.0%.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2023,RC-H1,Elevated SBC Intensity,0.0693,0.05,0.0193,LOW,SBC = 6.9% of revenue.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2023,RC-I1,Effective Tax Rate Volatility,0.1202,0.1,0.0202,LOW,ETR shifted from 13.4% to 1.4%.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2024,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1328,0.1,0.0328,MEDIUM,AR grew 22.0% vs Revenue 8.8% (spread +13.3%).,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2024,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.3327,-0.15,-0.1827,HIGH,Margins expanded while CFO/NI fell by -0.33x.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2024,RC-H1,Elevated SBC Intensity,0.068,0.05,0.018,LOW,SBC = 6.8% of revenue.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2025,RC-H1,Elevated SBC Intensity,0.0628,0.05,0.0128,LOW,SBC = 6.3% of revenue.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2025,RC-I1,Effective Tax Rate Volatility,0.5406,0.1,0.4406,LOW,ETR shifted from 2.2% to 56.2%.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2026,RC-B1,Inventory Growth Exceeds COGS Growth,0.2994,0.12,0.1794,HIGH,Inventory grew 32.4% vs COGS 2.5% (spread +29.9%).,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2026,RC-B2,DIO Expansion,35.2686,12.0,23.2686,MEDIUM,DIO increased by +35.3 days YoY.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2026,RC-E1,Cash Conversion Cycle Deterioration,30.7984,15.0,15.7984,MEDIUM,CCC lengthened by +30.8 days YoY.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2026,RC-F1,Asset Growth Outpaces Revenue Growth,0.2394,0.15,0.0894,LOW,Total assets grew 21.3% vs Revenue -2.6%.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2026,RC-F2,Goodwill & Intangibles Surge,0.4632,0.25,0.2132,MEDIUM,Goodwill+Intangibles rose 46.3% YoY (M&A / capitalization review).,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2026,RC-H1,Elevated SBC Intensity,0.0801,0.05,0.0301,LOW,SBC = 8.0% of revenue.,valid,QUALCOMM Incorporated,Semiconductors
+QCOM,2026,RC-I1,Effective Tax Rate Volatility,1.0101,0.1,0.9101,LOW,ETR shifted from 56.2% to -44.8%.,valid,QUALCOMM Incorporated,Semiconductors
+TMUS,2020,RC-A1,Receivables Growth Exceeds Revenue Growth,0.7332,0.1,0.6332,HIGH,AR grew 125.3% vs Revenue 52.0% (spread +73.3%).,valid,"T-Mobile US, Inc.",Telecommunications
+TMUS,2020,RC-F1,Asset Growth Outpaces Revenue Growth,0.7828,0.15,0.6328,LOW,Total assets grew 130.3% vs Revenue 52.0%.,valid,"T-Mobile US, Inc.",Telecommunications
+TMUS,2020,RC-F2,Goodwill & Intangibles Surge,7.0269,0.25,6.7769,MEDIUM,Goodwill+Intangibles rose 702.7% YoY (M&A / capitalization review).,valid,"T-Mobile US, Inc.",Telecommunications
+TMUS,2020,RC-H2,Material Diluted Share Expansion,0.3374,0.03,0.3074,MEDIUM,Diluted shares grew +33.7% YoY.,valid,"T-Mobile US, Inc.",Telecommunications
+TMUS,2021,RC-H2,Material Diluted Share Expansion,0.0866,0.03,0.0566,MEDIUM,Diluted shares grew +8.7% YoY.,valid,"T-Mobile US, Inc.",Telecommunications
+TMUS,2021,RC-I1,Effective Tax Rate Volatility,0.1251,0.1,0.0251,LOW,ETR shifted from 22.3% to 9.8%.,valid,"T-Mobile US, Inc.",Telecommunications
+TMUS,2023,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-4.2477,-0.15,-4.0977,HIGH,Margins expanded while CFO/NI fell by -4.25x.,valid,"T-Mobile US, Inc.",Telecommunications
+TMUS,2024,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.2654,-0.15,-0.1154,HIGH,Margins expanded while CFO/NI fell by -0.27x.,valid,"T-Mobile US, Inc.",Telecommunications
+TSLA,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.7231,0.12,0.6031,HIGH,Inventory grew 123.0% vs COGS 50.7% (spread +72.3%).,valid,"Tesla, Inc.",Consumer Discretionary & Retail
+TSLA,2022,RC-B2,DIO Expansion,25.07,12.0,13.07,MEDIUM,DIO increased by +25.1 days YoY.,valid,"Tesla, Inc.",Consumer Discretionary & Retail
+TSLA,2022,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.8673,-0.15,-0.7173,HIGH,Margins expanded while CFO/NI fell by -0.87x.,valid,"Tesla, Inc.",Consumer Discretionary & Retail
+TSLA,2022,RC-E1,Cash Conversion Cycle Deterioration,24.4395,15.0,9.4395,MEDIUM,CCC lengthened by +24.4 days YoY.,valid,"Tesla, Inc.",Consumer Discretionary & Retail
+TSLA,2022,RC-H2,Material Diluted Share Expansion,2.0779,0.03,2.0479,MEDIUM,Diluted shares grew +207.8% YoY.,valid,"Tesla, Inc.",Consumer Discretionary & Retail
+TSLA,2023,RC-I1,Effective Tax Rate Volatility,0.584,0.1,0.484,LOW,ETR shifted from 8.3% to -50.1%.,valid,"Tesla, Inc.",Consumer Discretionary & Retail
+TSLA,2024,RC-A1,Receivables Growth Exceeds Revenue Growth,0.2499,0.1,0.1499,MEDIUM,AR grew 25.9% vs Revenue 0.9% (spread +25.0%).,valid,"Tesla, Inc.",Consumer Discretionary & Retail
+TSLA,2024,RC-I1,Effective Tax Rate Volatility,0.7058,0.1,0.6058,LOW,ETR shifted from -50.1% to 20.4%.,valid,"Tesla, Inc.",Consumer Discretionary & Retail
+TSLA,2025,RC-F1,Asset Growth Outpaces Revenue Growth,0.1582,0.15,0.0082,LOW,Total assets grew 12.9% vs Revenue -2.9%.,valid,"Tesla, Inc.",Consumer Discretionary & Retail
+UPS,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-6.6236,-0.15,-6.4736,HIGH,Margins expanded while CFO/NI fell by -6.62x.,valid,"United Parcel Service, Inc.",Industrials
+VZ,2020,RC-I1,Effective Tax Rate Volatility,0.1049,0.1,0.0049,LOW,ETR shifted from 13.0% to 23.4%.,valid,Verizon Communications Inc.,Telecommunications
+VZ,2021,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-0.5283,-0.15,-0.3783,HIGH,Margins expanded while CFO/NI fell by -0.53x.,valid,Verizon Communications Inc.,Telecommunications
+VZ,2024,RC-D1,Margin Expansion with Deteriorating Cash Conversion,-1.0419,-0.15,-0.8919,HIGH,Margins expanded while CFO/NI fell by -1.04x.,valid,Verizon Communications Inc.,Telecommunications
+WMT,2022,RC-A1,Receivables Growth Exceeds Revenue Growth,0.2482,0.1,0.1482,MEDIUM,AR grew 27.1% vs Revenue 2.3% (spread +24.8%).,valid,Walmart Inc.,Consumer Discretionary & Retail
+WMT,2022,RC-B1,Inventory Growth Exceeds COGS Growth,0.2366,0.12,0.1166,MEDIUM,Inventory grew 25.7% vs COGS 2.1% (spread +23.7%).,valid,Walmart Inc.,Consumer Discretionary & Retail
+WMT,2024,RC-H2,Material Diluted Share Expansion,1.9656,0.03,1.9356,MEDIUM,Diluted shares grew +196.6% YoY.,valid,Walmart Inc.,Consumer Discretionary & Retail
+XOM,2020,RC-F1,Asset Growth Outpaces Revenue Growth,0.219,0.15,0.069,LOW,Total assets grew -8.2% vs Revenue -30.1%.,valid,Exxon Mobil Corporation,Energy & Materials
+XOM,2023,RC-F1,Asset Growth Outpaces Revenue Growth,0.1867,0.15,0.0367,LOW,Total assets grew 2.0% vs Revenue -16.7%.,valid,Exxon Mobil Corporation,Energy & Materials
+XOM,2024,RC-A1,Receivables Growth Exceeds Revenue Growth,0.1501,0.1,0.0501,MEDIUM,AR grew 16.5% vs Revenue 1.5% (spread +15.0%).,valid,Exxon Mobil Corporation,Energy & Materials
+XOM,2024,RC-F1,Asset Growth Outpaces Revenue Growth,0.1905,0.15,0.0405,LOW,Total assets grew 20.5% vs Revenue 1.5%.,valid,Exxon Mobil Corporation,Energy & Materials

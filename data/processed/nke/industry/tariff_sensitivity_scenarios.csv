@@ -1,0 +1,5 @@
+origin_country,product_category,disclosed_unit_share,incremental_rate_shock,estimated_customs_base_usd_m,estimated_tariff_cost_usd_m,gross_margin_impact_bps,status,scenario_label
+Vietnam,Footwear,0.5,0.1,3615.5,361.5,-77.9,MODELLED_SENSITIVITY_NOT_REPORTED_COST,Vietnam Footwear +10% Baseline
+Vietnam,Footwear,0.5,0.25,3615.5,903.9,-194.8,MODELLED_SENSITIVITY_NOT_REPORTED_COST,Vietnam Footwear +25% Moderate
+Vietnam,Footwear,0.5,0.46,3615.5,1663.1,-358.4,MODELLED_SENSITIVITY_NOT_REPORTED_COST,Vietnam Footwear +46% Reciprocal
+China,Footwear,0.18,0.1,1301.6,130.2,-28.1,MODELLED_SENSITIVITY_NOT_REPORTED_COST,China Footwear +10% EO Add-on

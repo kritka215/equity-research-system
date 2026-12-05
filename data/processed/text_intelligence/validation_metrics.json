@@ -1,0 +1,43 @@
+{
+  "manual_validation_sample_count": 100,
+  "human_annotation_status": "pending_human_annotation",
+  "strata_counts": {
+    "sentiment": 30,
+    "guidance": 25,
+    "risk_changes": 25,
+    "management_claims": 20
+  },
+  "automated_data_quality_checks": [
+    {
+      "check_name": "filing_parse_coverage",
+      "metric_value": "93/93",
+      "status": "PASS",
+      "notes": "SEC 10-K/10-Q filings with at least one extracted analytical section"
+    },
+    {
+      "check_name": "finbert_execution_status",
+      "metric_value": "unavailable_dependency",
+      "status": "INFO",
+      "notes": "Explicitly marked unavailable when torch/transformers/weights are absent; never fabricated"
+    },
+    {
+      "check_name": "filing_date_ge_period_end",
+      "metric_value": "True",
+      "status": "PASS",
+      "notes": "Verifies SEC filing_date is on or after fiscal period_end"
+    },
+    {
+      "check_name": "claim_outcome_point_in_time",
+      "metric_value": "True",
+      "status": "PASS",
+      "notes": "Ensures claim validation only uses outcome periods strictly after claim period_end"
+    }
+  ],
+  "corpus_stats": {
+    "paragraphs_scored": 15253,
+    "guidance_extracted": 1047,
+    "risk_yoy_changes": 2584,
+    "management_claims": 366
+  },
+  "finbert_status": "unavailable_dependency"
+}

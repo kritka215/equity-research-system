@@ -1,0 +1,23 @@
+parameter,value,unit,type,source
+Valuation Date,2026-11-20,YYYY-MM-DD,Timing,Model setting
+Market Reference Price,33.474998474121094,USD,Market,NYSE close 2026-11-20
+Diluted Shares Outstanding,1481.0,Millions,Capital Structure,FY2026 10-K cover & note reconciliation
+Risk-Free Rate (Rf),0.0504,Decimal (5.04%),Cost of Capital,FRED 10Y Treasury (DGS10) 2026-11-19
+Equity Risk Premium (ERP),0.0441,Decimal (4.41%),Cost of Capital,Damodaran Implied US ERP (2026-11-01)
+Raw OLS Beta (5Y Weekly),1.011,Slope,Risk,OLS Regression vs S&P 500 (2021-2026)
+Blume-Adjusted Beta,1.0074,Slope,Cost of Capital,0.67 * Raw Beta + 0.33 * 1.0
+Cost of Equity (Ke),0.0948,Decimal (9.51%),Cost of Capital,CAPM: Rf + Beta * ERP
+Pre-Tax Cost of Debt (Kd),0.055,Decimal (5.50%),Cost of Capital,Nike senior debt yield / US 10Y Corp A yield
+Effective Tax Rate,0.2031,Decimal (20.31%),Tax,FY2026 SEC 10-K Income Tax note
+After-Tax Cost of Debt,0.0438,Decimal (4.38%),Cost of Capital,Kd * (1 - Tax Rate)
+Market Value of Equity,49576.5,USD Millions,Capital Structure,Price * Diluted Shares
+Total Financial Debt,7942.0,USD Millions,Capital Structure,"Current Debt ($2,000m) + LT Debt ($5,942m)"
+Weight of Equity (We),0.8619,Decimal (86.0%),Capital Structure,Market Cap / (Market Cap + Debt)
+Weight of Debt (Wd),0.1381,Decimal (14.0%),Capital Structure,Debt / (Market Cap + Debt)
+WACC,0.0878,Decimal (8.81%),Cost of Capital,We * Ke + Wd * Kd_at
+Terminal Growth Rate (g),0.025,Decimal (2.50%),Terminal Value,Long-term nominal GDP anchor
+Terminal RONIC,0.15,Decimal (15.0%),Terminal Value,Value driver model return anchor
+"Exit Multiple (EV/EBITDA, Normalized)",9.0,Multiple (9.00x),Terminal Value,Peer normalized median EV/EBITDA (excl. UAA)
+Cash and Cash Equivalents,7563.0,USD Millions,Bridge,FY2026 10-K Balance Sheet
+Short-Term Investments,1464.0,USD Millions,Bridge,FY2026 10-K AFS Debt Securities
+Operating Lease Liability,3091.0,USD Millions,Accounting Bridge,FY2026 10-K Note (ASC 842; rent in EBIT)

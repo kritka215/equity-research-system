@@ -1,0 +1,6 @@
+metric,value,description
+Market Reference Price,$33.47,Closing price on 2026-11-20 (YCharts / market data)
+Implied Terminal Growth (with STI),-0.19%,"Terminal growth rate equating DCF equity value to market cap (net debt = -$1,085m)"
+Implied Terminal Growth (Cash only),0.15%,Terminal growth rate equating DCF equity value to market cap (net debt = $379m)
+Implied 5Y Revenue CAGR,-9.61%,Constant revenue shift required to justify current market price at base margins
+Current WACC,8.78%,Discount rate used in reverse calculation

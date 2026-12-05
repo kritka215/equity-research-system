@@ -1,0 +1,10 @@
+check,status,observations_tested,exceptions,details
+unique_observation_ids,PASS,5067,0,Every normalized observation should have a unique observation_id.
+available_date_present,PASS,5067,0,Every normalized observation must have an availability date.
+availability_not_before_primary_filing,PASS,5067,0,An observation cannot be available before its primary filing date.
+source_accession_integrity,PASS,5067,0,"Every source accession must exist in raw filing history, and available_date must equal the latest source filing date."
+derived_observation_lineage,PASS,1562,0,Derived observations must have an expected calculation method and source accessions.
+raw_observation_count,INFO,4458,0,Raw filing-level observation count.
+normalized_observation_count,INFO,5067,0,Unique normalized vintage observation count.
+same_day_filing_ambiguities,PASS,5067,0,Multiple primary accessions for the same economic observation and availability date.
+changed_values_across_vintages,INFO,1950,227,Metric-period combinations where first-filed and latest-filed values differ.

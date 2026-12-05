@@ -1,0 +1,30 @@
+metric_to_investigate,taxonomy,xbrl_tag,sec_label,matched_terms,available_units
+total_liabilities,us-gaap,AccruedLiabilitiesCurrent,"Accrued Liabilities, Current",liabilities,USD
+total_liabilities,us-gaap,DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent,"Deferred Income Taxes and Other Liabilities, Noncurrent",liabilities,USD
+research_and_development,us-gaap,DeferredTaxAssetsInProcessResearchAndDevelopment,"Deferred Tax Assets, in Process Research and Development","research, development",USD
+total_liabilities,us-gaap,DeferredTaxAssetsLiabilitiesNet,"Deferred Tax Assets, Net",liabilities,USD
+total_liabilities,us-gaap,DeferredTaxLiabilities,"Deferred Tax Liabilities, Net",liabilities,USD
+total_liabilities,us-gaap,DeferredTaxLiabilitiesDerivatives,"Deferred Tax Liabilities, Derivatives",liabilities,USD
+total_liabilities,us-gaap,DeferredTaxLiabilitiesGoodwillAndIntangibleAssetsIntangibleAssets,"Deferred Tax Liabilities, Intangible Assets",liabilities,USD
+total_liabilities,us-gaap,DeferredTaxLiabilitiesOther,"Deferred Tax Liabilities, Other",liabilities,USD
+total_liabilities,us-gaap,DeferredTaxLiabilitiesPropertyPlantAndEquipment,"Deferred Tax Liabilities, Property, Plant and Equipment",liabilities,USD
+total_liabilities,us-gaap,DeferredTaxLiabilitiesUndistributedForeignEarnings,"Deferred Tax Liabilities, Undistributed Foreign Earnings",liabilities,USD
+total_liabilities,us-gaap,DerivativeLiabilitiesCurrent,"Derivative Liability, Current",liabilities,USD
+total_liabilities,us-gaap,DisposalGroupIncludingDiscontinuedOperationAccruedLiabilities,"Disposal Group, Including Discontinued Operation, Accrued Liabilities",liabilities,USD
+research_and_development,us-gaap,EffectiveIncomeTaxRateReconciliationTaxCreditsResearch,"Effective Income Tax Rate Reconciliation, Tax Credit, Research, Percent",research,pure
+total_liabilities,us-gaap,IncreaseDecreaseInAccountsPayableAndOtherOperatingLiabilities,Increase (Decrease) in Accounts Payable and Other Operating Liabilities,liabilities,USD
+interest_expense,us-gaap,InterestIncomeExpenseNonoperatingNet,"Interest Income (Expense), Nonoperating, Net",interest income,USD
+total_liabilities,us-gaap,LiabilitiesAndStockholdersEquity,Liabilities and Equity,liabilities,USD
+total_liabilities,us-gaap,LiabilitiesCurrent,"Liabilities, Current",liabilities,USD
+total_liabilities,us-gaap,LiabilitiesFairValueDisclosureNonrecurring,"Liabilities, Fair Value Disclosure, Nonrecurring (Deprecated 2018-01-31)",liabilities,USD
+total_liabilities,us-gaap,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperation,"Disposal Group, Including Discontinued Operation, Liabilities",liabilities,USD
+total_liabilities,us-gaap,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent,"Disposal Group, Including Discontinued Operation, Liabilities, Current",liabilities,USD
+total_liabilities,us-gaap,OtherAccruedLiabilitiesCurrent,"Other Accrued Liabilities, Current",liabilities,USD
+operating_income,us-gaap,OtherNonoperatingIncomeExpense,Other Nonoperating Income (Expense),operating income,USD
+total_liabilities,us-gaap,PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesCurrentAndNoncurrent,"Liability, Defined Benefit Plan",liabilities,USD
+interest_expense,us-gaap,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,"Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",interest income,USD
+total_liabilities,us-gaap,DeferredIncomeTaxLiabilities,"Deferred Tax Liabilities, Gross",liabilities,USD
+total_liabilities,us-gaap,DeferredTaxLiabilitiesLeasingArrangements,"Deferred Tax Liabilities, Leasing Arrangements",liabilities,USD
+total_liabilities,us-gaap,DerivativeLiabilities,Derivative Liability,liabilities,USD
+total_liabilities,us-gaap,DerivativeLiabilitiesNoncurrent,"Derivative Liability, Noncurrent",liabilities,USD
+research_and_development,us-gaap,IncomeTaxReconciliationTaxCreditsResearch,"Effective Income Tax Rate Reconciliation, Tax Credit, Research, Amount",research,USD

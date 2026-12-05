@@ -1,0 +1,12 @@
+ticker,metric,period_start,period_end,value,unit,form,filed_date,accession_number,xbrl_tag
+NKE,operating_cash_flow,2015-06-01,2016-05-31,3096000000.0,USD,10-K,2016-07-21,0000320187-16-000336,NetCashProvidedByUsedInOperatingActivities
+NKE,operating_cash_flow,2015-06-01,2016-05-31,3096000000.0,USD,10-K,2017-07-20,0000320187-17-000090,NetCashProvidedByUsedInOperatingActivities
+NKE,operating_cash_flow,2015-06-01,2016-05-31,3399000000.0,USD,10-K,2018-07-25,0000320187-18-000142,NetCashProvidedByUsedInOperatingActivities
+NKE,operating_cash_flow,2016-06-01,2016-08-31,721000000.0,USD,10-Q,2016-10-11,0000320187-16-000381,NetCashProvidedByUsedInOperatingActivities
+NKE,operating_cash_flow,2016-06-01,2016-08-31,788000000.0,USD,10-Q,2017-10-06,0000320187-17-000184,NetCashProvidedByUsedInOperatingActivities
+NKE,operating_cash_flow,2016-06-01,2016-11-30,1684000000.0,USD,10-Q,2017-01-05,0000320187-17-000003,NetCashProvidedByUsedInOperatingActivities
+NKE,operating_cash_flow,2016-06-01,2016-11-30,1770000000.0,USD,10-Q,2018-01-05,0000320187-18-000007,NetCashProvidedByUsedInOperatingActivities
+NKE,operating_cash_flow,2016-06-01,2017-02-28,2751000000.0,USD,10-Q,2017-04-04,0000320187-17-000031,NetCashProvidedByUsedInOperatingActivities
+NKE,operating_cash_flow,2016-06-01,2017-02-28,2884000000.0,USD,10-Q,2018-04-05,0000320187-18-000041,NetCashProvidedByUsedInOperatingActivities
+NKE,operating_cash_flow,2016-06-01,2017-05-31,3640000000.0,USD,10-K,2017-07-20,0000320187-17-000090,NetCashProvidedByUsedInOperatingActivities
+NKE,operating_cash_flow,2016-06-01,2017-05-31,3846000000.0,USD,10-K,2018-07-25,0000320187-18-000142,NetCashProvidedByUsedInOperatingActivities

@@ -1,0 +1,128 @@
+{
+  "ticker": "ADS.DE",
+  "generated_at_utc": "2026-12-04T12:07:08Z",
+  "node_count": 8,
+  "edge_count": 24,
+  "edges": [
+    {
+      "from": "RSAFS",
+      "to": "ASM-32284be1692d",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-32284be1692d",
+      "to": "base_revenue",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "base_revenue",
+      "to": "Residual Income / Forecast Starting Revenue",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "RSAFS",
+      "to": "ASM-447c830f7055",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-447c830f7055",
+      "to": "revenue_growth",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "revenue_growth",
+      "to": "Forecast Revenue & FCFF",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "INDIRLTLT01STM",
+      "to": "ASM-72605fb8329c",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-72605fb8329c",
+      "to": "wacc",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "wacc",
+      "to": "DCF / Residual Income Equity Value",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "DGS10",
+      "to": "ASM-9b76d555b5ee",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-9b76d555b5ee",
+      "to": "WACC / Cost of Equity & Interest Expense",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "WACC / Cost of Equity & Interest Expense",
+      "to": "FCFF and/or WACC discount rate",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "CPIAUCSL",
+      "to": "ASM-f88bfa9ace20",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-f88bfa9ace20",
+      "to": "Gross Margin & Operating Expense Growth",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "Gross Margin & Operating Expense Growth",
+      "to": "FCFF and/or WACC discount rate",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "RSAFS",
+      "to": "ASM-44efe208d082",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-44efe208d082",
+      "to": "Revenue Growth",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "Revenue Growth",
+      "to": "FCFF and/or WACC discount rate",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "DCOILWTICO",
+      "to": "ASM-2ab8e199eb9d",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-2ab8e199eb9d",
+      "to": "COGS & Gross Margin",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "COGS & Gross Margin",
+      "to": "FCFF and/or WACC discount rate",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "DEXUSEU",
+      "to": "ASM-8c0c28612770",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-8c0c28612770",
+      "to": "Reported Revenue Growth & Gross Margin",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "Reported Revenue Growth & Gross Margin",
+      "to": "FCFF and/or WACC discount rate",
+      "relation": "model_to_valuation"
+    }
+  ]
+}

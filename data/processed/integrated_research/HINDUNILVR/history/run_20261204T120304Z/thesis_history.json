@@ -1,0 +1,15 @@
+[
+  {
+    "version": 1,
+    "timestamp_utc": "2026-12-04T12:03:04Z",
+    "ticker": "HINDUNILVR.NS",
+    "conclusion": "Insufficient evidence",
+    "evidence_counts": {
+      "supporting": 1,
+      "contradicting": 1,
+      "neutral": 0,
+      "uncertain_requires_review": 0
+    },
+    "delta_from_prior": "initial_baseline"
+  }
+]

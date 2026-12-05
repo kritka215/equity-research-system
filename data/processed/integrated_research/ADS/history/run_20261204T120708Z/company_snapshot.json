@@ -1,0 +1,34 @@
+{
+  "ticker": "ADS.DE",
+  "slug": "ads",
+  "company_name": "adidas AG",
+  "exchange": "XETRA",
+  "reporting_currency": "EUR",
+  "accounting_standard": "ifrs_16",
+  "archetype": "consumer_retail",
+  "sector": "General",
+  "valuation_method": "dcf_fcff_and_comps",
+  "valuation_date": "2026-11-20",
+  "market_price": 165.0,
+  "market_price_date": "2026-11-20",
+  "market_price_source": "ADS.DE_20261204.csv",
+  "peers": [
+    "NKE",
+    "PUM.DE",
+    "ONON",
+    "DECK",
+    "LULU",
+    "UAA",
+    "VFC",
+    "COLM"
+  ],
+  "generated_at_utc": "2026-12-04T12:07:08Z",
+  "data_quality_summary": {
+    "historical_financials": "available_validated",
+    "financial_forecasts": "missing",
+    "valuation_outputs": "available_with_caveats",
+    "forensic_accounting": "missing",
+    "nlp_filing_intelligence": "missing",
+    "market_efficiency_backtest": "missing"
+  }
+}

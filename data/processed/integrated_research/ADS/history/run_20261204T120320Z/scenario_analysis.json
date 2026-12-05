@@ -1,0 +1,27 @@
+{
+  "ticker": "ADS.DE",
+  "currency": "EUR",
+  "valuation_method": "dcf_fcff_and_comps",
+  "market_price": 165.0,
+  "scenarios": {
+    "base": {
+      "label": "Base Case",
+      "implied_value_per_share": 301.46,
+      "source": "ads/valuation (Phase 1/5/6)",
+      "epistemic_label": "MODEL ESTIMATE"
+    },
+    "bull": {
+      "label": "Bull Case",
+      "implied_value_per_share": 472.8135714241128,
+      "source": "Phase 2/5/6 scenario or sensitivity upper bound",
+      "epistemic_label": "MODEL ESTIMATE"
+    },
+    "bear": {
+      "label": "Bear Case",
+      "implied_value_per_share": 151.18,
+      "source": "Phase 2/5/6 scenario or sensitivity lower bound",
+      "epistemic_label": "MODEL ESTIMATE"
+    }
+  },
+  "macro_driver_count": 5
+}

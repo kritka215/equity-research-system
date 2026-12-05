@@ -1,0 +1,13 @@
+ticker,metric,period_start,period_end,value,filed_date,accession_number,basis_id,basis_event_id,accounting_standard,basis_description
+NKE,operating_cash_flow,2015-06-01,2016-05-31,3096000000.0,2016-07-21,0000320187-16-000336,reported,,,
+NKE,operating_cash_flow,2015-06-01,2016-05-31,3096000000.0,2017-07-20,0000320187-17-000090,original,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Original FY2017 annual basis
+NKE,operating_cash_flow,2015-06-01,2016-05-31,3399000000.0,2018-07-25,0000320187-18-000142,recast_asu_2016_09,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Recast FY2017 annual comparative
+NKE,operating_cash_flow,2016-06-01,2016-08-31,721000000.0,2016-10-11,0000320187-16-000381,original,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Original FY2017 first-quarter observation
+NKE,operating_cash_flow,2016-06-01,2016-08-31,788000000.0,2017-10-06,0000320187-17-000184,recast_asu_2016_09,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Recast FY2017 first-quarter comparative
+NKE,operating_cash_flow,2016-06-01,2016-11-30,1684000000.0,2017-01-05,0000320187-17-000003,original,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Original FY2017 six-month observation
+NKE,operating_cash_flow,2016-06-01,2016-11-30,1770000000.0,2018-01-05,0000320187-18-000007,recast_asu_2016_09,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Recast FY2017 six-month comparative
+NKE,operating_cash_flow,2016-06-01,2017-02-28,2751000000.0,2017-04-04,0000320187-17-000031,original,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Original FY2017 nine-month comparative basis
+NKE,operating_cash_flow,2016-06-01,2017-02-28,2884000000.0,2018-04-05,0000320187-18-000041,recast_asu_2016_09,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Recast FY2017 nine-month comparative
+NKE,operating_cash_flow,2016-06-01,2017-05-31,3640000000.0,2017-07-20,0000320187-17-000090,original,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Original FY2017 annual basis
+NKE,operating_cash_flow,2016-06-01,2017-05-31,3846000000.0,2018-07-25,0000320187-18-000142,recast_asu_2016_09,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Recast FY2017 annual comparative
+NKE,operating_cash_flow,2016-06-01,2017-05-31,3846000000.0,2019-07-23,0000320187-19-000051,recast_asu_2016_09,NKE_ASU_2016_09_FY2017_CFO,ASU_2016-09,Subsequent comparative carrying forward FY2017 recast

@@ -1,0 +1,11 @@
+company,metric,taxonomy,xbrl_tag,unit,value,period_start,period_end,fiscal_year,fiscal_period,form,filed_date,accession_number,frame,duration_days
+"NIKE, Inc.",revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,USD,34350000000,2016-06-01,2017-05-31,2019,FY,10-K,2019-07-23,0000320187-19-000051,CY2016,364
+"NIKE, Inc.",revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,USD,36397000000,2017-06-01,2018-05-31,2020,FY,10-K,2020-07-24,0000320187-20-000047,CY2017,364
+"NIKE, Inc.",revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,USD,39117000000,2018-06-01,2019-05-31,2021,FY,10-K,2021-07-20,0000320187-21-000028,CY2018,364
+"NIKE, Inc.",revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,USD,37403000000,2019-06-01,2020-05-31,2022,FY,10-K,2022-07-21,0000320187-22-000038,CY2019,365
+"NIKE, Inc.",revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,USD,44538000000,2020-06-01,2021-05-31,2023,FY,10-K,2023-07-20,0000320187-23-000039,CY2020,364
+"NIKE, Inc.",revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,USD,46710000000,2021-06-01,2022-05-31,2024,FY,10-K,2024-07-25,0000320187-24-000044,CY2021,364
+"NIKE, Inc.",revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,USD,51217000000,2022-06-01,2023-05-31,2025,FY,10-K,2025-07-17,0000320187-25-000047,CY2022,364
+"NIKE, Inc.",revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,USD,51362000000,2023-06-01,2024-05-31,2026,FY,10-K,2026-07-15,0000320187-26-000088,CY2023,365
+"NIKE, Inc.",revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,USD,46309000000,2024-06-01,2025-05-31,2026,FY,10-K,2026-07-15,0000320187-26-000088,CY2024,364
+"NIKE, Inc.",revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,USD,46398000000,2025-06-01,2026-05-31,2026,FY,10-K,2026-07-15,0000320187-26-000088,CY2025,364

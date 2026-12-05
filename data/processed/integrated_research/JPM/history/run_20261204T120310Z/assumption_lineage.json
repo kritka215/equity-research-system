@@ -1,0 +1,38 @@
+{
+  "ticker": "JPM",
+  "generated_at_utc": "2026-12-04T12:03:10Z",
+  "node_count": 2,
+  "edge_count": 6,
+  "edges": [
+    {
+      "from": "DGS10",
+      "to": "ASM-d58aa8412d0a",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-d58aa8412d0a",
+      "to": "cost_of_equity",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "cost_of_equity",
+      "to": "DCF / Residual Income Equity Value",
+      "relation": "model_to_valuation"
+    },
+    {
+      "from": "DGS10",
+      "to": "ASM-56705bb24698",
+      "relation": "macro_to_assumption"
+    },
+    {
+      "from": "ASM-56705bb24698",
+      "to": "WACC / Cost of Equity & Interest Expense",
+      "relation": "assumption_to_model"
+    },
+    {
+      "from": "WACC / Cost of Equity & Interest Expense",
+      "to": "Residual Income cost of equity / NIM",
+      "relation": "model_to_valuation"
+    }
+  ]
+}

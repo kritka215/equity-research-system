@@ -1,0 +1,12 @@
+
+ticker,fiscal_year,metric,period_type,classification,status,explanation,evidence_accession,evidence_filing_date
+NKE,2011,revenue,annual,discontinued_operations_reclassification,confirmed,"FY2013 10-K presents FY2011 comparative results as continuing operations. Note 15 reports $746m revenue from discontinued operations.",0000320187-13-000092,2013-07-23
+NKE,2012,revenue,annual,discontinued_operations_reclassification,confirmed,"FY2013 10-K presents FY2012 comparative results as continuing operations. Note 15 reports $796m revenue from discontinued operations.",0000320187-13-000092,2013-07-23
+NKE,2011,revenue,quarterly,derived_value_basis_mismatch,confirmed,"FY2011 Q4 is derived using an annual continuing-operations value and older Q1-Q3 inputs that include discontinued operations. Not suitable for comparable continuing-operations analysis.",0000320187-13-000092,2013-07-23
+
+
+
+ticker,fiscal_year,metric,period,change_reason,accounting_standard,status
+NKE,2017,operating_cash_flow,Q3,recast_reclassification,ASU_2016-09,confirmed
+NKE,2017,operating_cash_flow,FY,recast_reclassification,ASU_2016-09,confirmed
+NKE,2017,operating_cash_flow,Q4,recast_reclassification,ASU_2016-09,confirmed

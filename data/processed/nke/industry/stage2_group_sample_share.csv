@@ -1,0 +1,10 @@
+peer_group,ticker,revenue_usd_m,group_sample_total_usd_m,group_sample_share,group_sample_hhi,share_basis
+adjacent_outdoor,COLM,3397.351,12902.042000000001,0.2633188606888739,6120.4,Homogeneous Group Sample (adjacent_outdoor) ONLY — NOT industry market share
+adjacent_outdoor,VFC,9504.691,12902.042000000001,0.7366811393111261,6120.4,Homogeneous Group Sample (adjacent_outdoor) ONLY — NOT industry market share
+athletic_sportswear,UAA,5164.31,5164.31,1.0,10000.0,Homogeneous Group Sample (athletic_sportswear) ONLY — NOT industry market share
+direct_global,ADS.DE,28051.853,36301.094,0.7727550304682278,6487.9,Homogeneous Group Sample (direct_global) ONLY — NOT industry market share
+direct_global,PUM.DE,8249.241,36301.094,0.22724496953177226,6487.9,Homogeneous Group Sample (direct_global) ONLY — NOT industry market share
+specialist_premium,DECK,4985.612,19211.838,0.25950728920366706,4069.4,Homogeneous Group Sample (specialist_premium) ONLY — NOT industry market share
+specialist_premium,LULU,10588.126,19211.838,0.5511250927683233,4069.4,Homogeneous Group Sample (specialist_premium) ONLY — NOT industry market share
+specialist_premium,ONON,3638.1,19211.838,0.1893676180280096,4069.4,Homogeneous Group Sample (specialist_premium) ONLY — NOT industry market share
+subject,NKE,46309.0,46309.0,1.0,10000.0,Homogeneous Group Sample (subject) ONLY — NOT industry market share

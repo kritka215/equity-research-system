@@ -1,0 +1,10 @@
+parameter,provider,identifier_or_url,observation_period,retrieval_date,methodology,limitations
+Share Price,YCharts / NYSE,NKE,2026-11-20 Close,2026-11-21,Official consolidated market close,Point-in-time quote; subject to intraday market volatility
+Diluted Shares,SEC EDGAR,0000320187-26-000088 (10-K),FY2026 ended 2026-05-31,2026-11-21,Weighted average diluted shares outstanding,"Dual class structure (Class A + B); yfinance only captures Class B (1,203m)"
+Risk-Free Rate,Federal Reserve Bank of St. Louis (FRED),DGS10,2026-11-19,2026-11-21,Constant Maturity 10-Year US Treasury yield,Subject to yield curve shifts and monetary policy expectations
+Equity Risk Premium,Prof. Aswath Damodaran (NYU Stern),https://pages.stern.nyu.edu/~adamodar/,2026-11-01,2026-11-21,Implied ERP from S&P 500 normalized cash flows and buybacks,Forward-looking model estimate; sensitive to index earnings growth projections
+Beta,Calculated via OLS / Market Data Module,NKE vs ^GSPC weekly returns,2021-01-04 to 2026-11-20 (5Y),2026-11-21,5-year weekly OLS with Vasicek/Blume Bayesian adjustment (0.67*raw + 0.33),Backward-looking; historical covariance may shift during corporate turnaround
+Cost of Debt,SEC 10-K Note 7 & Secondary Bond Markets,US Corp Investment Grade A Index / NKE Notes,November 2026,2026-11-21,Marginal pre-tax borrowing yield for 10-year senior unsecured debt,Secondary trading yields vary with credit spread movements
+Financial Debt & Cash,SEC EDGAR,0000320187-26-000088 (10-K),2026-05-31 (Q4 / FY2026),2026-11-21,Balance sheet reported carrying values,Book value of debt used as proxy for market value
+Lease Liabilities,SEC EDGAR,0000320187-26-000088 Note 6 (ASC 842),2026-05-31,2026-11-21,Operating lease liability (current + noncurrent),Operating leases excluded from net debt because rent is in EBIT and CFO
+Peer Fundamentals,SEC Filings / Consolidated Market Data,"LULU, DECK, COLM, UAA, VFC",Latest available TTM (2025/2026),2026-11-21,"TTM revenues, EBITDA, EBIT, Net Income; latest balance sheet debt and cash",Operating lease presentation varies; negative earnings excluded from P/E

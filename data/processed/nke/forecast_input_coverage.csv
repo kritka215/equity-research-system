@@ -1,0 +1,16 @@
+required_for_forecast,present
+revenue,True
+cost_of_revenue,True
+sga,True
+net_income,True
+cash,True
+receivables,True
+inventory,True
+ppe_net,True
+total_assets,True
+accounts_payable,True
+long_term_debt,True
+equity,True
+cfo,True
+capex,True
+da,True

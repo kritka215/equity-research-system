@@ -1,0 +1,18 @@
+{
+  "ticker": "HINDUNILVR.NS",
+  "evaluated_at_utc": "2026-12-04T12:03:04Z",
+  "total_evidence_items": 2,
+  "supporting_count": 1,
+  "contradicting_count": 1,
+  "neutral_count": 0,
+  "uncertain_requires_review_count": 0,
+  "thesis_version": 1,
+  "thesis_delta": "initial_baseline",
+  "supported_source_types": [
+    "SEC 10-K/10-Q filings",
+    "Phase 7 forensic panel",
+    "Phase 1-6 financials",
+    "FRED macro series"
+  ],
+  "continuous_internet_monitoring": false
+}

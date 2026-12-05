@@ -1,0 +1,31 @@
+section,metric,metric_label,taxonomy,xbrl_tag,status,sec_label,available_units
+income_statement,revenue,Revenue,us-gaap,SalesRevenueNet,AVAILABLE,"Revenue, Net (Deprecated 2018-01-31)",USD
+income_statement,revenue,Revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,AVAILABLE,"Revenue from Contract with Customer, Excluding Assessed Tax",USD
+income_statement,cost_of_revenue,Cost of Revenue,us-gaap,CostOfGoodsSold,AVAILABLE,Cost of Goods Sold (Deprecated 2018-01-31),USD
+income_statement,cost_of_revenue,Cost of Revenue,us-gaap,CostOfGoodsAndServicesSold,AVAILABLE,Cost of Goods and Services Sold,USD
+income_statement,cost_of_revenue,Cost of Revenue,us-gaap,CostOfRevenue,AVAILABLE,Cost of Revenue,USD
+income_statement,gross_profit,Gross Profit,us-gaap,GrossProfit,AVAILABLE,Gross Profit,USD
+income_statement,selling_general_and_administrative,"Selling, General and Administrative Expense",us-gaap,SellingGeneralAndAdministrativeExpense,AVAILABLE,"Selling, General and Administrative Expense",USD
+income_statement,interest_income_expense_net,Net Non-operating Interest Income (Expense),us-gaap,InterestIncomeExpenseNonoperatingNet,AVAILABLE,"Interest Income (Expense), Nonoperating, Net",USD
+income_statement,income_before_tax,Income Before Tax,us-gaap,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,AVAILABLE,"Income (Loss) from Continuing Operations before Equity Method Investments, Income Taxes, Noncontrolling Interest",USD
+income_statement,income_before_tax,Income Before Tax,us-gaap,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,AVAILABLE,"Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",USD
+income_statement,income_tax,Income Tax Expense,us-gaap,IncomeTaxExpenseBenefit,AVAILABLE,Income Tax Expense (Benefit),USD
+income_statement,net_income,Net Income,us-gaap,NetIncomeLoss,AVAILABLE,Net Income (Loss) Attributable to Parent,USD
+income_statement,eps_basic,Basic Earnings Per Share,us-gaap,EarningsPerShareBasic,AVAILABLE,"Earnings Per Share, Basic",USD/shares
+income_statement,eps_diluted,Diluted Earnings Per Share,us-gaap,EarningsPerShareDiluted,AVAILABLE,"Earnings Per Share, Diluted",USD/shares
+balance_sheet,cash_and_equivalents,Cash and Cash Equivalents,us-gaap,CashAndCashEquivalentsAtCarryingValue,AVAILABLE,"Cash and Cash Equivalents, at Carrying Value",USD
+balance_sheet,total_liabilities_and_equity,Total Liabilities and Shareholders' Equity,us-gaap,LiabilitiesAndStockholdersEquity,AVAILABLE,Liabilities and Equity,USD
+balance_sheet,accounts_receivable,Accounts Receivable,us-gaap,AccountsReceivableNetCurrent,AVAILABLE,"Accounts Receivable, after Allowance for Credit Loss, Current",USD
+balance_sheet,inventory,Inventory,us-gaap,InventoryNet,AVAILABLE,"Inventory, Net",USD
+balance_sheet,inventory,Inventory,us-gaap,InventoryFinishedGoodsNetOfReserves,AVAILABLE,"Inventory, Finished Goods, Net of Reserves",USD
+balance_sheet,current_assets,Total Current Assets,us-gaap,AssetsCurrent,AVAILABLE,"Assets, Current",USD
+balance_sheet,total_assets,Total Assets,us-gaap,Assets,AVAILABLE,Assets,USD
+balance_sheet,accounts_payable,Accounts Payable,us-gaap,AccountsPayableCurrent,AVAILABLE,"Accounts Payable, Current",USD
+balance_sheet,current_liabilities,Total Current Liabilities,us-gaap,LiabilitiesCurrent,AVAILABLE,"Liabilities, Current",USD
+balance_sheet,long_term_debt,Long-Term Debt,us-gaap,LongTermDebtNoncurrent,AVAILABLE,"Long-term Debt, Excluding Current Maturities",USD
+balance_sheet,shareholders_equity,Shareholders' Equity,us-gaap,StockholdersEquity,AVAILABLE,Stockholders' Equity Attributable to Parent,USD
+cash_flow,operating_cash_flow,Cash Flow from Operations,us-gaap,NetCashProvidedByUsedInOperatingActivities,AVAILABLE,Net Cash Provided by (Used in) Operating Activities,USD
+cash_flow,capital_expenditure,Capital Expenditure,us-gaap,PaymentsToAcquirePropertyPlantAndEquipment,AVAILABLE,"Payments to Acquire Property, Plant, and Equipment",USD
+cash_flow,depreciation_amortization,Depreciation and Amortization,us-gaap,Depreciation,AVAILABLE,Depreciation,USD
+cash_flow,depreciation_amortization,Depreciation and Amortization,us-gaap,DepreciationDepletionAndAmortization,AVAILABLE,"Depreciation, Depletion and Amortization",USD
+cash_flow,stock_based_compensation,Stock-Based Compensation,us-gaap,ShareBasedCompensation,AVAILABLE,"Share-based Payment Arrangement, Noncash Expense",USD

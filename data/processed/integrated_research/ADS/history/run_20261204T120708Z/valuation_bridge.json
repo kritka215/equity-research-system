@@ -1,0 +1,32 @@
+{
+  "ticker": "ADS.DE",
+  "currency": "EUR",
+  "valuation_method": "dcf_fcff_and_comps",
+  "market_price": 165.0,
+  "base_implied_value": 301.46,
+  "bull_implied_value": 472.8135714241128,
+  "bear_implied_value": 151.18,
+  "base_vs_market_upside_pct": 0.827030303030303,
+  "comps_reconciliation": [],
+  "reconciliation_note": "DCF / Residual Income and Comparable Multiples are reported separately without mechanical averaging.",
+  "bridge_chain": [
+    {
+      "stage": "1_Macro_Drivers",
+      "count": 5
+    },
+    {
+      "stage": "2_Operating_Assumptions",
+      "count": 8
+    },
+    {
+      "stage": "3_Valuation_Model",
+      "method": "dcf_fcff_and_comps",
+      "base_value": 301.46
+    },
+    {
+      "stage": "4_Market_Comparison",
+      "market_price": 165.0,
+      "implied_upside": 0.827030303030303
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+case,beta_raw,beta_blume,cost_of_equity,wacc,enterprise_value_usd_m,equity_value_usd_m,implied_value_per_share
+95% CI Low,0.7963,0.8635,0.0885,0.0822,70941.5,72026.5,48.63
+Point Estimate (Phase 1),1.0195,1.0131,0.0951,0.0879,64453.9,65538.9,44.25
+95% CI High,1.2427,1.1626,0.1017,0.0936,59046.4,60131.4,40.6

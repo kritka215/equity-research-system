@@ -1,0 +1,28 @@
+[
+  {
+    "version": 1,
+    "timestamp_utc": "2026-12-04T12:02:48Z",
+    "ticker": "NKE",
+    "conclusion": "Potentially attractive but requiring further evidence",
+    "evidence_counts": {
+      "supporting": 0,
+      "contradicting": 4,
+      "neutral": 4,
+      "uncertain_requires_review": 7
+    },
+    "delta_from_prior": "initial_baseline"
+  },
+  {
+    "version": 2,
+    "timestamp_utc": "2026-12-04T12:06:44Z",
+    "ticker": "NKE",
+    "conclusion": "Potentially attractive but requiring further evidence",
+    "evidence_counts": {
+      "supporting": 0,
+      "contradicting": 2,
+      "neutral": 4,
+      "uncertain_requires_review": 7
+    },
+    "delta_from_prior": "unchanged"
+  }
+]

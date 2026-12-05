@@ -1,0 +1,9 @@
+fiscal_year,product_category,origin_country,share_of_units_pct,disclosure_status,source_id,source_accession,source_url,notes
+2024,Footwear,Vietnam,0.5,reported,NKE_10K_FY24_ITEM1,0000320187-24-000044,https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm,Approx. 50% of NIKE Brand footwear units manufactured in Vietnam (unit share != customs value or US-import share)
+2024,Footwear,Indonesia,0.27,reported,NKE_10K_FY24_ITEM1,0000320187-24-000044,https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm,Approx. 27% of NIKE Brand footwear units manufactured in Indonesia
+2024,Footwear,China,0.18,reported,NKE_10K_FY24_ITEM1,0000320187-24-000044,https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm,Approx. 18% of NIKE Brand footwear units (mostly serving Greater China domestic market)
+2024,Footwear,Other,0.05,calculated,NKE_10K_FY24_ITEM1,0000320187-24-000044,https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm,Residual 5% across remaining countries
+2024,Apparel,Vietnam,0.28,reported,NKE_10K_FY24_ITEM1,0000320187-24-000044,https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm,Approx. 28% of NIKE Brand apparel units manufactured in Vietnam
+2024,Apparel,China,0.16,reported,NKE_10K_FY24_ITEM1,0000320187-24-000044,https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm,Approx. 16% of NIKE Brand apparel units manufactured in China
+2024,Apparel,Cambodia,0.15,reported,NKE_10K_FY24_ITEM1,0000320187-24-000044,https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm,Approx. 15% of NIKE Brand apparel units manufactured in Cambodia
+2024,Apparel,Other,0.41,calculated,NKE_10K_FY24_ITEM1,0000320187-24-000044,https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm,Residual 41% across remaining apparel sourcing countries

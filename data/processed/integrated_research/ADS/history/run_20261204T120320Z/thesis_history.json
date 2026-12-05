@@ -1,0 +1,15 @@
+[
+  {
+    "version": 1,
+    "timestamp_utc": "2026-12-04T12:03:20Z",
+    "ticker": "ADS.DE",
+    "conclusion": "Potentially attractive but requiring further evidence",
+    "evidence_counts": {
+      "supporting": 2,
+      "contradicting": 0,
+      "neutral": 0,
+      "uncertain_requires_review": 0
+    },
+    "delta_from_prior": "initial_baseline"
+  }
+]

@@ -1,0 +1,38 @@
+ticker,company_name,sector,years_count,fy_min,fy_max,valid_beneish_years,valid_sloan_years,complete_piotroski_years,valid_altman_years,reality_flags_total
+AAPL,Apple Inc.,Technology & Software,8,2019,2026,7,7,7,8,10
+ABT,Abbott Laboratories,Healthcare,7,2019,2025,6,6,6,7,9
+ADBE,Adobe Inc.,Technology & Software,7,2019,2025,6,6,6,7,10
+AMD,"Advanced Micro Devices, Inc.",Semiconductors,7,2019,2025,5,6,6,7,26
+AMZN,"Amazon.com, Inc.",Consumer Discretionary & Retail,7,2019,2025,1,6,6,7,11
+AVGO,Broadcom Inc.,Semiconductors,7,2019,2025,2,6,2,1,26
+CAT,Caterpillar Inc.,Industrials,7,2019,2025,6,6,6,7,6
+COST,Costco Wholesale Corporation,Consumer Discretionary & Retail,8,2019,2026,7,7,7,8,2
+CRM,"Salesforce, Inc.",Technology & Software,8,2019,2026,2,7,7,8,22
+CSCO,"Cisco Systems, Inc.",Technology & Software,8,2019,2026,7,7,7,8,19
+CVX,Chevron Corporation,Energy & Materials,7,2019,2025,0,6,2,0,8
+DE,Deere & Company,Industrials,7,2019,2025,0,6,0,0,3
+FCX,Freeport-McMoRan Inc.,Energy & Materials,7,2019,2025,6,6,6,7,6
+FDX,FedEx Corporation,Industrials,8,2019,2026,0,7,0,8,4
+GOOGL,Alphabet Inc.,Technology & Software,6,2019,2024,1,5,1,6,10
+HD,"The Home Depot, Inc.",Consumer Discretionary & Retail,8,2019,2026,0,7,6,8,9
+HON,Honeywell International Inc.,Industrials,7,2019,2025,3,6,6,4,5
+INTC,Intel Corporation,Semiconductors,7,2019,2025,3,6,6,7,18
+JNJ,Johnson & Johnson,Healthcare,7,2019,2025,5,6,6,0,4
+KO,The Coca-Cola Company,Consumer Staples,7,2019,2025,4,6,4,7,3
+MCD,McDonald's Corporation,Consumer Discretionary & Retail,7,2019,2025,0,6,0,7,2
+META,"Meta Platforms, Inc.",Technology & Software,7,2019,2025,0,6,4,7,12
+MRK,"Merck & Co., Inc.",Healthcare,7,2019,2025,5,5,5,0,12
+MSFT,Microsoft Corporation,Technology & Software,8,2019,2026,7,7,7,8,5
+NKE,"NIKE, Inc.",Consumer Discretionary & Retail,8,2019,2026,3,7,7,8,10
+NVDA,NVIDIA Corporation,Semiconductors,4,2019,2022,2,3,2,4,13
+ORCL,Oracle Corporation,Technology & Software,8,2019,2026,0,7,0,8,8
+PEP,"PepsiCo, Inc.",Consumer Staples,7,2019,2025,6,6,6,7,1
+PFE,Pfizer Inc.,Healthcare,5,2019,2023,4,4,4,0,11
+PG,The Procter & Gamble Company,Consumer Staples,8,2019,2026,7,7,7,8,3
+QCOM,QUALCOMM Incorporated,Semiconductors,8,2019,2026,7,7,7,1,32
+TMUS,"T-Mobile US, Inc.",Telecommunications,7,2019,2025,0,6,0,7,8
+TSLA,"Tesla, Inc.",Consumer Discretionary & Retail,5,2021,2025,3,4,4,5,9
+UPS,"United Parcel Service, Inc.",Industrials,7,2019,2025,0,6,0,7,1
+VZ,Verizon Communications Inc.,Telecommunications,7,2019,2025,0,6,0,0,3
+WMT,Walmart Inc.,Consumer Discretionary & Retail,8,2019,2026,7,7,7,8,3
+XOM,Exxon Mobil Corporation,Energy & Materials,7,2019,2025,0,6,0,0,4

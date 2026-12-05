@@ -1,0 +1,18 @@
+{
+  "ticker": "NKE",
+  "evaluated_at_utc": "2026-12-04T12:06:44Z",
+  "total_evidence_items": 13,
+  "supporting_count": 0,
+  "contradicting_count": 2,
+  "neutral_count": 4,
+  "uncertain_requires_review_count": 7,
+  "thesis_version": 2,
+  "thesis_delta": "unchanged",
+  "supported_source_types": [
+    "SEC 10-K/10-Q filings",
+    "Phase 7 forensic panel",
+    "Phase 1-6 financials",
+    "FRED macro series"
+  ],
+  "continuous_internet_monitoring": false
+}

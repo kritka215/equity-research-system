@@ -1,0 +1,10 @@
+analysis,fiscal_year,metric,value,unit,note
+latest_dupont,2026,dupont_roe,0.22138328940807753,%,DuPont ROE = net margin * asset turnover * equity multiplier.
+latest_growth,2026,revenue_yoy_growth,0.0019218726381480256,%,Annual revenue year-over-year growth.
+latest_working_capital,2026,days_sales_outstanding,41.882408724513986,days,DPO uses cost of revenue as a proxy for purchases; actual purchases are not yet extracted.
+latest_working_capital,2026,days_inventory_outstanding,103.28368633669348,days,DPO uses cost of revenue as a proxy for purchases; actual purchases are not yet extracted.
+latest_working_capital,2026,days_payables_outstanding,48.77553139275871,days,DPO uses cost of revenue as a proxy for purchases; actual purchases are not yet extracted.
+latest_working_capital,2026,cash_conversion_cycle,96.39056366844876,days,DPO uses cost of revenue as a proxy for purchases; actual purchases are not yet extracted.
+latest_cash_flow_quality,2026,cfo_to_net_income,0.9227799227799228,ratio_or_percent_decimal,CFO below net income is a prompt to investigate working capital and non-cash adjustments; it is not automatically an earnings-quality failure.
+latest_cash_flow_quality,2026,fcf_margin,0.047070994439415495,ratio_or_percent_decimal,CFO below net income is a prompt to investigate working capital and non-cash adjustments; it is not automatically an earnings-quality failure.
+latest_cash_flow_quality,2026,capex_to_cfo,0.2384937238493724,ratio_or_percent_decimal,CFO below net income is a prompt to investigate working capital and non-cash adjustments; it is not automatically an earnings-quality failure.

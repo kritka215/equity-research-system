@@ -1,0 +1,122 @@
+[
+  {
+    "proposition_id": "TH-QUALITY",
+    "category": "Business Quality",
+    "claim": "Hindustan Unilever Limited (HINDUNILVR.NS) operates a consumer_staples_fmcg model under ind_as_116.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-3114cce12287",
+      "ASM-42a2b2ef39f8",
+      "ASM-90476300236d",
+      "ASM-0500977b90b7",
+      "ASM-5af8abdda0b8"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:03:04Z"
+  },
+  {
+    "proposition_id": "TH-GROWTH",
+    "category": "Growth",
+    "claim": "Revenue trajectory reflects consumer_staples_fmcg demand and reinvestment.",
+    "supporting_evidence": [
+      "[FACT] YoY revenue growth = +5.27%"
+    ],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-3114cce12287",
+      "ASM-42a2b2ef39f8",
+      "ASM-90476300236d",
+      "ASM-0500977b90b7",
+      "ASM-5af8abdda0b8"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium-High",
+    "status": "supported_by_available_evidence",
+    "last_updated": "2026-12-04T12:03:04Z"
+  },
+  {
+    "proposition_id": "TH-PROFITABILITY",
+    "category": "Profitability",
+    "claim": "Operating margins depend on pricing power, mix, and cost discipline.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [
+      "[FACT] Operating margin delta = -0.69%"
+    ],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-3114cce12287",
+      "ASM-42a2b2ef39f8",
+      "ASM-90476300236d",
+      "ASM-0500977b90b7",
+      "ASM-5af8abdda0b8"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium",
+    "status": "challenged_by_available_evidence",
+    "last_updated": "2026-12-04T12:03:04Z"
+  },
+  {
+    "proposition_id": "TH-HEALTH",
+    "category": "Financial Health",
+    "claim": "Balance sheet, cash conversion, and forensic quality indicators remain intact.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-3114cce12287",
+      "ASM-42a2b2ef39f8",
+      "ASM-90476300236d",
+      "ASM-0500977b90b7",
+      "ASM-5af8abdda0b8"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Insufficient Evidence",
+    "status": "inconclusive_missing_data",
+    "last_updated": "2026-12-04T12:03:04Z"
+  },
+  {
+    "proposition_id": "TH-VALUATION",
+    "category": "Valuation",
+    "claim": "Intrinsic value assessed via dcf_fcff_and_comps relative to market price.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [
+      "[MODEL ESTIMATE] Base intrinsic value implies -53.9% downside vs market price."
+    ],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-3114cce12287",
+      "ASM-42a2b2ef39f8",
+      "ASM-90476300236d",
+      "ASM-0500977b90b7",
+      "ASM-5af8abdda0b8"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Medium",
+    "status": "challenged_by_available_evidence",
+    "last_updated": "2026-12-04T12:03:04Z"
+  },
+  {
+    "proposition_id": "TH-RISK",
+    "category": "Risk",
+    "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+    "supporting_evidence": [],
+    "contradicting_evidence": [],
+    "neutral_evidence": [],
+    "related_assumptions": [
+      "ASM-3114cce12287",
+      "ASM-42a2b2ef39f8",
+      "ASM-90476300236d",
+      "ASM-0500977b90b7",
+      "ASM-5af8abdda0b8"
+    ],
+    "valuation_impact": "dcf_fcff_and_comps",
+    "confidence_level": "Low",
+    "status": "neutral_or_inconclusive",
+    "last_updated": "2026-12-04T12:03:04Z"
+  }
+]

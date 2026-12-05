@@ -1,0 +1,863 @@
+{
+  "metadata": {
+    "report_version": "10.1",
+    "ticker": "ADS.DE",
+    "company_name": "adidas AG",
+    "currency": "EUR",
+    "valuation_date": "2026-11-20",
+    "generated_at_utc": "2026-12-04T12:07:08Z",
+    "data_quality_gate": {
+      "historical_financials": {
+        "status": "available_validated",
+        "rows": 4,
+        "note": "Sourced from Phase 1-6 canonical history or Phase 7 canonical panel."
+      },
+      "financial_forecasts": {
+        "status": "missing",
+        "rows": 0,
+        "note": "No standalone forecast CSV found."
+      },
+      "valuation_outputs": {
+        "status": "available_with_caveats",
+        "valuation_method": "dcf_fcff_and_comps",
+        "rows": 6,
+        "note": "Provisional DCF pending full lease-note disclosures."
+      },
+      "forensic_accounting": {
+        "status": "missing",
+        "rows": 0,
+        "note": "Phase 7 forensic panel."
+      },
+      "nlp_filing_intelligence": {
+        "status": "missing",
+        "rows": 0,
+        "note": "Ticker not in Phase 8 12-company subset."
+      },
+      "market_efficiency_backtest": {
+        "status": "missing",
+        "rows": 0,
+        "note": "Ticker not in Phase 9 37-company panel."
+      }
+    }
+  },
+  "sections": {
+    "1_cover_and_overview": {
+      "ticker": "ADS.DE",
+      "slug": "ads",
+      "company_name": "adidas AG",
+      "exchange": "XETRA",
+      "reporting_currency": "EUR",
+      "accounting_standard": "ifrs_16",
+      "archetype": "consumer_retail",
+      "sector": "General",
+      "valuation_method": "dcf_fcff_and_comps",
+      "valuation_date": "2026-11-20",
+      "market_price": 165.0,
+      "market_price_date": "2026-11-20",
+      "market_price_source": "ADS.DE_20261204.csv",
+      "peers": [
+        "NKE",
+        "PUM.DE",
+        "ONON",
+        "DECK",
+        "LULU",
+        "UAA",
+        "VFC",
+        "COLM"
+      ],
+      "generated_at_utc": "2026-12-04T12:07:08Z",
+      "data_quality_summary": {
+        "historical_financials": "available_validated",
+        "financial_forecasts": "missing",
+        "valuation_outputs": "available_with_caveats",
+        "forensic_accounting": "missing",
+        "nlp_filing_intelligence": "missing",
+        "market_efficiency_backtest": "missing"
+      }
+    },
+    "2_executive_summary": {
+      "conclusion": "Potentially attractive but requiring further evidence",
+      "rationale": "Base dcf_fcff_and_comps implies +82.7% vs market price, but valuation is provisional (Provisional DCF pending full lease-note disclosures.).",
+      "base_implied_value": 301.46,
+      "market_price": 165.0,
+      "base_vs_market_upside_pct": 0.827030303030303,
+      "supporting_count": 3,
+      "contradicting_count": 0
+    },
+    "3_business_model_and_industry": {
+      "archetype": "consumer_retail",
+      "sector": "General",
+      "accounting_standard": "ifrs_16",
+      "peers": [
+        "NKE",
+        "PUM.DE",
+        "ONON",
+        "DECK",
+        "LULU",
+        "UAA",
+        "VFC",
+        "COLM"
+      ]
+    },
+    "4_macro_and_industry_outlook": {
+      "ticker": "ADS.DE",
+      "archetype": "consumer_retail",
+      "currency": "EUR",
+      "driver_count": 5,
+      "drivers": [
+        {
+          "macro_code": "DGS10",
+          "macro_variable": "US 10-Year Treasury Yield",
+          "latest_value": 4.92,
+          "unit": "%",
+          "observation_date": "2026-11-20",
+          "source_file": "DGS10_20261125.csv",
+          "observation_epistemic_label": "FACT",
+          "transmission_mechanism": "Changes equity discount rate (risk-free rate in WACC) and corporate borrowing costs; for banks affects net interest margin and securities portfolio duration.",
+          "industry_impact": "Impacts General demand/cost/discount structure.",
+          "company_exposure": "ADS.DE (EUR, ifrs_16) \u2014 qualitative exposure assessment.",
+          "exposure_epistemic_label": "ANALYST JUDGMENT",
+          "operating_driver": "WACC / Cost of Equity & Interest Expense",
+          "forecast_input": "WACC / Cost of Equity & Interest Expense",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "direction_rationale": "Higher yields increase WACC and lower DCF present value (judgment-based for NIM)."
+        },
+        {
+          "macro_code": "CPIAUCSL",
+          "macro_variable": "US Consumer Price Index (Headline)",
+          "latest_value": 337.476,
+          "unit": "index",
+          "observation_date": "2026-10-01",
+          "source_file": "CPIAUCSL_20261125.csv",
+          "observation_epistemic_label": "FACT",
+          "transmission_mechanism": "Drives input-cost inflation (COGS/SG&A) and tests consumer pricing power.",
+          "industry_impact": "Impacts General demand/cost/discount structure.",
+          "company_exposure": "ADS.DE (EUR, ifrs_16) \u2014 qualitative exposure assessment.",
+          "exposure_epistemic_label": "ANALYST JUDGMENT",
+          "operating_driver": "Gross Margin & Operating Expense Growth",
+          "forecast_input": "Gross Margin & Operating Expense Growth",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "direction_rationale": "Persistent inflation compresses margins unless offset by pricing power."
+        },
+        {
+          "macro_code": "RSAFS",
+          "macro_variable": "US Retail & Food Services Sales",
+          "latest_value": 748220.0,
+          "unit": "USD_M",
+          "observation_date": "2026-10-01",
+          "source_file": "RSAFS_20261125.csv",
+          "observation_epistemic_label": "FACT",
+          "transmission_mechanism": "Reflects aggregate consumer discretionary spending demand.",
+          "industry_impact": "Impacts General demand/cost/discount structure.",
+          "company_exposure": "ADS.DE (EUR, ifrs_16) \u2014 qualitative exposure assessment.",
+          "exposure_epistemic_label": "ANALYST JUDGMENT",
+          "operating_driver": "Revenue Growth",
+          "forecast_input": "Revenue Growth",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "direction_rationale": "Stronger retail sales support top-line volume and pricing."
+        },
+        {
+          "macro_code": "DCOILWTICO",
+          "macro_variable": "WTI Crude Oil Price",
+          "latest_value": 89.53,
+          "unit": "USD/bbl",
+          "observation_date": "2026-11-17",
+          "source_file": "DCOILWTICO_20261125.csv",
+          "observation_epistemic_label": "FACT",
+          "transmission_mechanism": "Impacts freight, logistics, packaging, and petrochemical input costs.",
+          "industry_impact": "Impacts General demand/cost/discount structure.",
+          "company_exposure": "ADS.DE (EUR, ifrs_16) \u2014 qualitative exposure assessment.",
+          "exposure_epistemic_label": "ANALYST JUDGMENT",
+          "operating_driver": "COGS & Gross Margin",
+          "forecast_input": "COGS & Gross Margin",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "direction_rationale": "Higher crude prices create freight and raw-material margin headwinds."
+        },
+        {
+          "macro_code": "DEXUSEU",
+          "macro_variable": "USD / EUR Exchange Rate",
+          "latest_value": 1.0894,
+          "unit": "USD per EUR",
+          "observation_date": "2026-11-23",
+          "source_file": "DEXUSEU_20261204.csv",
+          "observation_epistemic_label": "FACT",
+          "transmission_mechanism": "Translates EUR-denominated revenues and costs into USD (or vice versa).",
+          "industry_impact": "Impacts General demand/cost/discount structure.",
+          "company_exposure": "ADS.DE (EUR, ifrs_16) \u2014 qualitative exposure assessment.",
+          "exposure_epistemic_label": "ANALYST JUDGMENT",
+          "operating_driver": "Reported Revenue Growth & Gross Margin",
+          "forecast_input": "Reported Revenue Growth & Gross Margin",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "direction_rationale": "USD strength creates translation headwind for US multinationals; EUR weakness aids EUR exporters."
+        }
+      ]
+    },
+    "5_historical_financial_performance": {
+      "epistemic_label": "FACT",
+      "periods": [
+        {
+          "fiscal_year": 2022,
+          "revenue": 22511.0,
+          "cost_of_revenue": 11867.0,
+          "gross_profit": 10644.0,
+          "sga": 10015.0,
+          "operating_income": 729.0,
+          "interest_expense": 137.0,
+          "interest_income": 23.0,
+          "pretax_income": 388.0,
+          "tax_expense": 134.0,
+          "net_income": 612.0,
+          "shares_diluted": 183.268087,
+          "cash": 798.0,
+          "short_term_investments": 1014.0,
+          "receivables": 2529.0,
+          "inventory": 5973.0,
+          "current_assets": 11732.0,
+          "ppe_net": 4943.0,
+          "total_assets": 20296.0,
+          "accounts_payable": 2908.0,
+          "current_liabilities": 9257.0,
+          "current_debt": 527.0,
+          "long_term_debt": 2946.0,
+          "lease_liabilities": 2986.0,
+          "equity": 4991.0,
+          "cfo": -479.0,
+          "capex": 695.0,
+          "da": 1375.0,
+          "dividends": 610.0,
+          "buybacks": 2530.0,
+          "eps_diluted": 3.33937026362915,
+          "total_liabilities": 15305.0,
+          "sbc": 0.0
+        },
+        {
+          "fiscal_year": 2023,
+          "revenue": 21427.0,
+          "cost_of_revenue": 11244.0,
+          "gross_profit": 10183.0,
+          "sga": 9914.0,
+          "operating_income": 279.0,
+          "interest_expense": 160.0,
+          "interest_income": 39.0,
+          "pretax_income": 65.0,
+          "tax_expense": 124.0,
+          "net_income": -75.0,
+          "shares_diluted": 178.557615,
+          "cash": 1220.0,
+          "short_term_investments": 189.0,
+          "receivables": 1906.0,
+          "inventory": 4525.0,
+          "current_assets": 9809.0,
+          "ppe_net": 4405.0,
+          "total_assets": 18020.0,
+          "accounts_payable": 2276.0,
+          "current_liabilities": 8043.0,
+          "current_debt": 549.0,
+          "long_term_debt": 2430.0,
+          "lease_liabilities": 2584.0,
+          "equity": 4580.0,
+          "cfo": 2550.0,
+          "capex": 504.0,
+          "da": 1096.0,
+          "dividends": 125.0,
+          "buybacks": 29.0,
+          "eps_diluted": -0.4200324920334537,
+          "total_liabilities": 13440.0,
+          "sbc": 0.0
+        },
+        {
+          "fiscal_year": 2024,
+          "revenue": 23683.0,
+          "cost_of_revenue": 11658.0,
+          "gross_profit": 12025.0,
+          "sga": 10915.0,
+          "operating_income": 1337.0,
+          "interest_expense": 221.0,
+          "interest_income": 57.0,
+          "pretax_income": 1121.0,
+          "tax_expense": 297.0,
+          "net_income": 764.0,
+          "shares_diluted": 178.563385,
+          "cash": 2130.0,
+          "short_term_investments": 350.0,
+          "receivables": 2413.0,
+          "inventory": 4989.0,
+          "current_assets": 11904.0,
+          "ppe_net": 4912.0,
+          "total_assets": 20655.0,
+          "accounts_payable": 3096.0,
+          "current_liabilities": 9593.0,
+          "current_debt": 570.0,
+          "long_term_debt": 1915.0,
+          "lease_liabilities": 3102.0,
+          "equity": 5476.0,
+          "cfo": 2910.0,
+          "capex": 540.0,
+          "da": 1171.0,
+          "dividends": 125.0,
+          "buybacks": 35.0,
+          "eps_diluted": 4.278592724930702,
+          "total_liabilities": 15179.0,
+          "sbc": 0.0
+        },
+        {
+          "fiscal_year": 2025,
+          "revenue": 24811.0,
+          "cost_of_revenue": 12006.0,
+          "gross_profit": 12805.0,
+          "sga": 10841.0,
+          "operating_income": 2056.0,
+          "interest_expense": 228.0,
+          "interest_income": 58.0,
+          "pretax_income": 1820.0,
+          "tax_expense": 443.0,
+          "net_income": 1340.0,
+          "shares_diluted": 178.56533,
+          "cash": 1330.0,
+          "short_term_investments": 190.0,
+          "receivables": 2635.0,
+          "inventory": 5832.0,
+          "current_assets": 11977.0,
+          "ppe_net": 4578.0,
+          "total_assets": 20262.0,
+          "accounts_payable": 2910.0,
+          "current_liabilities": 9094.0,
+          "current_debt": 646.0,
+          "long_term_debt": 1997.0,
+          "lease_liabilities": 2913.0,
+          "equity": 5776.0,
+          "cfo": 751.0,
+          "capex": 477.0,
+          "da": 1121.0,
+          "dividends": 357.0,
+          "buybacks": 43.0,
+          "eps_diluted": 7.5042562853606585,
+          "total_liabilities": 14486.0,
+          "sbc": 0.0
+        }
+      ]
+    },
+    "6_financial_forecasts": {
+      "epistemic_label": "MODEL ESTIMATE",
+      "rows": []
+    },
+    "7_forensic_accounting": {
+      "epistemic_label": "MODEL ESTIMATE",
+      "note": "Forensic indicators are screening diagnostics, not proof of fraud or distress.",
+      "records": []
+    },
+    "8_management_and_filing_intelligence": {
+      "epistemic_label": "MANAGEMENT GUIDANCE / FACT",
+      "nlp_summary": [],
+      "limitations": [
+        "FinBERT unavailable_dependency in current Python 3.14 environment.",
+        "100-observation human validation dataset remains pending_human_annotation."
+      ]
+    },
+    "9_valuation": {
+      "epistemic_label": "MODEL ESTIMATE",
+      "scenarios": {
+        "ticker": "ADS.DE",
+        "currency": "EUR",
+        "valuation_method": "dcf_fcff_and_comps",
+        "market_price": 165.0,
+        "scenarios": {
+          "base": {
+            "label": "Base Case",
+            "implied_value_per_share": 301.46,
+            "source": "ads/valuation (Phase 1/5/6)",
+            "epistemic_label": "MODEL ESTIMATE"
+          },
+          "bull": {
+            "label": "Bull Case",
+            "implied_value_per_share": 472.8135714241128,
+            "source": "Phase 2/5/6 scenario or sensitivity upper bound",
+            "epistemic_label": "MODEL ESTIMATE"
+          },
+          "bear": {
+            "label": "Bear Case",
+            "implied_value_per_share": 151.18,
+            "source": "Phase 2/5/6 scenario or sensitivity lower bound",
+            "epistemic_label": "MODEL ESTIMATE"
+          }
+        },
+        "macro_driver_count": 5
+      },
+      "valuation_bridge": {
+        "ticker": "ADS.DE",
+        "currency": "EUR",
+        "valuation_method": "dcf_fcff_and_comps",
+        "market_price": 165.0,
+        "base_implied_value": 301.46,
+        "bull_implied_value": 472.8135714241128,
+        "bear_implied_value": 151.18,
+        "base_vs_market_upside_pct": 0.827030303030303,
+        "comps_reconciliation": [],
+        "reconciliation_note": "DCF / Residual Income and Comparable Multiples are reported separately without mechanical averaging.",
+        "bridge_chain": [
+          {
+            "stage": "1_Macro_Drivers",
+            "count": 5
+          },
+          {
+            "stage": "2_Operating_Assumptions",
+            "count": 8
+          },
+          {
+            "stage": "3_Valuation_Model",
+            "method": "dcf_fcff_and_comps",
+            "base_value": 301.46
+          },
+          {
+            "stage": "4_Market_Comparison",
+            "market_price": 165.0,
+            "implied_upside": 0.827030303030303
+          }
+        ]
+      }
+    },
+    "10_integrated_investment_thesis": {
+      "thesis": {
+        "ticker": "ADS.DE",
+        "company_name": "adidas AG",
+        "valuation_method": "dcf_fcff_and_comps",
+        "conclusion": "Potentially attractive but requiring further evidence",
+        "conclusion_rationale": "Base dcf_fcff_and_comps implies +82.7% vs market price, but valuation is provisional (Provisional DCF pending full lease-note disclosures.).",
+        "supporting_evidence_count": 3,
+        "contradicting_evidence_count": 0,
+        "generated_at_utc": "2026-12-04T12:07:08Z",
+        "confidence_methodology": "Qualitative evidence-quality rubric (not a calibrated probability of investment success)."
+      },
+      "propositions": [
+        {
+          "proposition_id": "TH-QUALITY",
+          "category": "Business Quality",
+          "claim": "adidas AG (ADS.DE) operates a consumer_retail model under ifrs_16.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-32284be1692d",
+            "ASM-447c830f7055",
+            "ASM-72605fb8329c",
+            "ASM-9b76d555b5ee",
+            "ASM-f88bfa9ace20"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Low",
+          "status": "neutral_or_inconclusive",
+          "last_updated": "2026-12-04T12:07:08Z"
+        },
+        {
+          "proposition_id": "TH-GROWTH",
+          "category": "Growth",
+          "claim": "Revenue trajectory reflects General demand and reinvestment.",
+          "supporting_evidence": [
+            "[FACT] YoY Revenue growth = +4.76%"
+          ],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-32284be1692d",
+            "ASM-447c830f7055",
+            "ASM-72605fb8329c",
+            "ASM-9b76d555b5ee",
+            "ASM-f88bfa9ace20"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Medium-High",
+          "status": "supported_by_available_evidence",
+          "last_updated": "2026-12-04T12:07:08Z"
+        },
+        {
+          "proposition_id": "TH-PROFITABILITY",
+          "category": "Profitability",
+          "claim": "Operating margins depend on pricing power, mix, and cost discipline.",
+          "supporting_evidence": [
+            "[FACT] Operating margin delta = +2.64%"
+          ],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-32284be1692d",
+            "ASM-447c830f7055",
+            "ASM-72605fb8329c",
+            "ASM-9b76d555b5ee",
+            "ASM-f88bfa9ace20"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Medium-High",
+          "status": "supported_by_available_evidence",
+          "last_updated": "2026-12-04T12:07:08Z"
+        },
+        {
+          "proposition_id": "TH-HEALTH",
+          "category": "Financial Health",
+          "claim": "Balance sheet, cash conversion, and forensic quality indicators remain intact.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-32284be1692d",
+            "ASM-447c830f7055",
+            "ASM-72605fb8329c",
+            "ASM-9b76d555b5ee",
+            "ASM-f88bfa9ace20"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Insufficient Evidence",
+          "status": "inconclusive_missing_data",
+          "last_updated": "2026-12-04T12:07:08Z"
+        },
+        {
+          "proposition_id": "TH-VALUATION",
+          "category": "Valuation",
+          "claim": "Intrinsic value assessed via dcf_fcff_and_comps relative to market price.",
+          "supporting_evidence": [
+            "[MODEL ESTIMATE] Base intrinsic value implies +82.7% upside vs market price."
+          ],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-32284be1692d",
+            "ASM-447c830f7055",
+            "ASM-72605fb8329c",
+            "ASM-9b76d555b5ee",
+            "ASM-f88bfa9ace20"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Medium-High",
+          "status": "supported_by_available_evidence",
+          "last_updated": "2026-12-04T12:07:08Z"
+        },
+        {
+          "proposition_id": "TH-RISK",
+          "category": "Risk",
+          "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-32284be1692d",
+            "ASM-447c830f7055",
+            "ASM-72605fb8329c",
+            "ASM-9b76d555b5ee",
+            "ASM-f88bfa9ace20"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Low",
+          "status": "neutral_or_inconclusive",
+          "last_updated": "2026-12-04T12:07:08Z"
+        }
+      ]
+    },
+    "11_assumption_register_summary": {
+      "validation": {
+        "status": "PASS",
+        "total_assumptions": 8,
+        "by_source_type": {
+          "ANALYST JUDGMENT": 5,
+          "MODEL ESTIMATE": 2,
+          "FACT": 1
+        },
+        "issues": []
+      },
+      "top_assumptions": [
+        {
+          "assumption_id": "ASM-32284be1692d",
+          "ticker": "ADS.DE",
+          "currency": "EUR",
+          "assumption_name": "Latest Historical Revenue",
+          "assumption_category": "Historical Baseline",
+          "model_variable": "base_revenue",
+          "base_case_value": 24811.0,
+          "bull_case_value": 24811.0,
+          "bear_case_value": 24811.0,
+          "unit": "EUR_M",
+          "effective_period": "FY2025.0",
+          "source_type": "FACT",
+          "source_reference": "ads/canonical_annual_history.csv",
+          "source_date": "2026-11-20",
+          "historical_reference": "FY2025.0",
+          "macro_driver": "RSAFS",
+          "transmission_mechanism": "Reported historical top-line / NII baseline",
+          "company_exposure": "Observed historical baseline",
+          "rationale": "Audited SEC/Exchange filing baseline.",
+          "confidence_level": "High",
+          "validation_status": "validated",
+          "valuation_impact": "Residual Income / Forecast Starting Revenue",
+          "created_at": "2026-12-04T12:07:08Z",
+          "updated_at": "2026-12-04T12:07:08Z"
+        },
+        {
+          "assumption_id": "ASM-447c830f7055",
+          "ticker": "ADS.DE",
+          "currency": "EUR",
+          "assumption_name": "Forecast Revenue Growth",
+          "assumption_category": "Operating Driver",
+          "model_variable": "revenue_growth",
+          "base_case_value": 0.04,
+          "bull_case_value": 0.055,
+          "bear_case_value": 0.025,
+          "unit": "ratio",
+          "effective_period": "Forecast Horizon",
+          "source_type": "MODEL ESTIMATE",
+          "source_reference": "config/ADS.yaml",
+          "source_date": "2026-11-20",
+          "historical_reference": "Historical CAGR",
+          "macro_driver": "RSAFS",
+          "transmission_mechanism": "Macro demand and pricing volume transmission",
+          "company_exposure": "ADS.DE revenue mix",
+          "rationale": "Scenario growth rates configured from Phase 2/5/6 model.",
+          "confidence_level": "Medium",
+          "validation_status": "validated",
+          "valuation_impact": "Forecast Revenue & FCFF",
+          "created_at": "2026-12-04T12:07:08Z",
+          "updated_at": "2026-12-04T12:07:08Z"
+        },
+        {
+          "assumption_id": "ASM-72605fb8329c",
+          "ticker": "ADS.DE",
+          "currency": "EUR",
+          "assumption_name": "Discount Rate (wacc)",
+          "assumption_category": "Valuation Parameter",
+          "model_variable": "wacc",
+          "base_case_value": 0.0804,
+          "bull_case_value": 0.0729,
+          "bear_case_value": 0.0879,
+          "unit": "ratio",
+          "effective_period": "Valuation Date",
+          "source_type": "MODEL ESTIMATE",
+          "source_reference": "ads/valuation",
+          "source_date": "2026-11-20",
+          "historical_reference": "FRED Risk-Free + Beta",
+          "macro_driver": "INDIRLTLT01STM",
+          "transmission_mechanism": "Sovereign yield shifts cost of capital",
+          "company_exposure": "ADS.DE capital structure",
+          "rationale": "Phase 1/5/6 discount rate input.",
+          "confidence_level": "Medium",
+          "validation_status": "validated",
+          "valuation_impact": "DCF / Residual Income Equity Value",
+          "created_at": "2026-12-04T12:07:08Z",
+          "updated_at": "2026-12-04T12:07:08Z"
+        },
+        {
+          "assumption_id": "ASM-9b76d555b5ee",
+          "ticker": "ADS.DE",
+          "currency": "EUR",
+          "assumption_name": "Macro Exposure: US 10-Year Treasury Yield",
+          "assumption_category": "Macro Transmission",
+          "model_variable": "WACC / Cost of Equity & Interest Expense",
+          "base_case_value": 4.92,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "%",
+          "effective_period": "2026-11-20",
+          "source_type": "ANALYST JUDGMENT",
+          "source_reference": "DGS10_20261125.csv",
+          "source_date": "2026-11-20",
+          "historical_reference": "FRED historical series",
+          "macro_driver": "DGS10",
+          "transmission_mechanism": "Changes equity discount rate (risk-free rate in WACC) and corporate borrowing costs; for banks affects net interest margin and securities portfolio duration.",
+          "company_exposure": "ADS.DE (EUR, ifrs_16) \u2014 qualitative exposure assessment.",
+          "rationale": "Higher yields increase WACC and lower DCF present value (judgment-based for NIM).",
+          "confidence_level": "Low-Medium",
+          "validation_status": "validated",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "created_at": "2026-12-04T12:07:08Z",
+          "updated_at": "2026-12-04T12:07:08Z"
+        },
+        {
+          "assumption_id": "ASM-f88bfa9ace20",
+          "ticker": "ADS.DE",
+          "currency": "EUR",
+          "assumption_name": "Macro Exposure: US Consumer Price Index (Headline)",
+          "assumption_category": "Macro Transmission",
+          "model_variable": "Gross Margin & Operating Expense Growth",
+          "base_case_value": 337.476,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "index",
+          "effective_period": "2026-10-01",
+          "source_type": "ANALYST JUDGMENT",
+          "source_reference": "CPIAUCSL_20261125.csv",
+          "source_date": "2026-10-01",
+          "historical_reference": "FRED historical series",
+          "macro_driver": "CPIAUCSL",
+          "transmission_mechanism": "Drives input-cost inflation (COGS/SG&A) and tests consumer pricing power.",
+          "company_exposure": "ADS.DE (EUR, ifrs_16) \u2014 qualitative exposure assessment.",
+          "rationale": "Persistent inflation compresses margins unless offset by pricing power.",
+          "confidence_level": "Low-Medium",
+          "validation_status": "validated",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "created_at": "2026-12-04T12:07:08Z",
+          "updated_at": "2026-12-04T12:07:08Z"
+        },
+        {
+          "assumption_id": "ASM-44efe208d082",
+          "ticker": "ADS.DE",
+          "currency": "EUR",
+          "assumption_name": "Macro Exposure: US Retail & Food Services Sales",
+          "assumption_category": "Macro Transmission",
+          "model_variable": "Revenue Growth",
+          "base_case_value": 748220.0,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "USD_M",
+          "effective_period": "2026-10-01",
+          "source_type": "ANALYST JUDGMENT",
+          "source_reference": "RSAFS_20261125.csv",
+          "source_date": "2026-10-01",
+          "historical_reference": "FRED historical series",
+          "macro_driver": "RSAFS",
+          "transmission_mechanism": "Reflects aggregate consumer discretionary spending demand.",
+          "company_exposure": "ADS.DE (EUR, ifrs_16) \u2014 qualitative exposure assessment.",
+          "rationale": "Stronger retail sales support top-line volume and pricing.",
+          "confidence_level": "Low-Medium",
+          "validation_status": "validated",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "created_at": "2026-12-04T12:07:08Z",
+          "updated_at": "2026-12-04T12:07:08Z"
+        },
+        {
+          "assumption_id": "ASM-2ab8e199eb9d",
+          "ticker": "ADS.DE",
+          "currency": "EUR",
+          "assumption_name": "Macro Exposure: WTI Crude Oil Price",
+          "assumption_category": "Macro Transmission",
+          "model_variable": "COGS & Gross Margin",
+          "base_case_value": 89.53,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "USD/bbl",
+          "effective_period": "2026-11-17",
+          "source_type": "ANALYST JUDGMENT",
+          "source_reference": "DCOILWTICO_20261125.csv",
+          "source_date": "2026-11-17",
+          "historical_reference": "FRED historical series",
+          "macro_driver": "DCOILWTICO",
+          "transmission_mechanism": "Impacts freight, logistics, packaging, and petrochemical input costs.",
+          "company_exposure": "ADS.DE (EUR, ifrs_16) \u2014 qualitative exposure assessment.",
+          "rationale": "Higher crude prices create freight and raw-material margin headwinds.",
+          "confidence_level": "Low-Medium",
+          "validation_status": "validated",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "created_at": "2026-12-04T12:07:08Z",
+          "updated_at": "2026-12-04T12:07:08Z"
+        },
+        {
+          "assumption_id": "ASM-8c0c28612770",
+          "ticker": "ADS.DE",
+          "currency": "EUR",
+          "assumption_name": "Macro Exposure: USD / EUR Exchange Rate",
+          "assumption_category": "Macro Transmission",
+          "model_variable": "Reported Revenue Growth & Gross Margin",
+          "base_case_value": 1.0894,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "USD per EUR",
+          "effective_period": "2026-11-23",
+          "source_type": "ANALYST JUDGMENT",
+          "source_reference": "DEXUSEU_20261204.csv",
+          "source_date": "2026-11-23",
+          "historical_reference": "FRED historical series",
+          "macro_driver": "DEXUSEU",
+          "transmission_mechanism": "Translates EUR-denominated revenues and costs into USD (or vice versa).",
+          "company_exposure": "ADS.DE (EUR, ifrs_16) \u2014 qualitative exposure assessment.",
+          "rationale": "USD strength creates translation headwind for US multinationals; EUR weakness aids EUR exporters.",
+          "confidence_level": "Low-Medium",
+          "validation_status": "validated",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "created_at": "2026-12-04T12:07:08Z",
+          "updated_at": "2026-12-04T12:07:08Z"
+        }
+      ]
+    },
+    "12_evidence_monitor": {
+      "ticker": "ADS.DE",
+      "evaluated_at_utc": "2026-12-04T12:07:08Z",
+      "total_evidence_items": 2,
+      "supporting_count": 2,
+      "contradicting_count": 0,
+      "neutral_count": 0,
+      "uncertain_requires_review_count": 0,
+      "thesis_version": 2,
+      "thesis_delta": "unchanged",
+      "supported_source_types": [
+        "SEC 10-K/10-Q filings",
+        "Phase 7 forensic panel",
+        "Phase 1-6 financials",
+        "FRED macro series"
+      ],
+      "continuous_internet_monitoring": false
+    },
+    "13_risk_assessment": [
+      {
+        "proposition_id": "TH-RISK",
+        "category": "Risk",
+        "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+        "supporting_evidence": [],
+        "contradicting_evidence": [],
+        "neutral_evidence": [],
+        "related_assumptions": [
+          "ASM-32284be1692d",
+          "ASM-447c830f7055",
+          "ASM-72605fb8329c",
+          "ASM-9b76d555b5ee",
+          "ASM-f88bfa9ace20"
+        ],
+        "valuation_impact": "dcf_fcff_and_comps",
+        "confidence_level": "Low",
+        "status": "neutral_or_inconclusive",
+        "last_updated": "2026-12-04T12:07:08Z"
+      }
+    ],
+    "14_investment_conclusion": {
+      "conclusion": "Potentially attractive but requiring further evidence",
+      "rationale": "Base dcf_fcff_and_comps implies +82.7% vs market price, but valuation is provisional (Provisional DCF pending full lease-note disclosures.).",
+      "epistemic_label": "ANALYST JUDGMENT"
+    },
+    "15_sources_and_methodology": {
+      "data_quality_gate": {
+        "historical_financials": {
+          "status": "available_validated",
+          "rows": 4,
+          "note": "Sourced from Phase 1-6 canonical history or Phase 7 canonical panel."
+        },
+        "financial_forecasts": {
+          "status": "missing",
+          "rows": 0,
+          "note": "No standalone forecast CSV found."
+        },
+        "valuation_outputs": {
+          "status": "available_with_caveats",
+          "valuation_method": "dcf_fcff_and_comps",
+          "rows": 6,
+          "note": "Provisional DCF pending full lease-note disclosures."
+        },
+        "forensic_accounting": {
+          "status": "missing",
+          "rows": 0,
+          "note": "Phase 7 forensic panel."
+        },
+        "nlp_filing_intelligence": {
+          "status": "missing",
+          "rows": 0,
+          "note": "Ticker not in Phase 8 12-company subset."
+        },
+        "market_efficiency_backtest": {
+          "status": "missing",
+          "rows": 0,
+          "note": "Ticker not in Phase 9 37-company panel."
+        }
+      },
+      "epistemic_taxonomy": [
+        "FACT",
+        "MANAGEMENT GUIDANCE",
+        "EXTERNAL ESTIMATE",
+        "MODEL ESTIMATE",
+        "ANALYST JUDGMENT"
+      ]
+    }
+  }
+}

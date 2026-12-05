@@ -1,0 +1,2 @@
+disclosure_item,status,limitation,mitigation
+Segment Revenue & Operating Income (PBP / IC / MPC),unavailable_in_companyfacts_json,"SEC CompanyFacts API flattens non-dimensional XBRL facts; segment-level PBP, Intelligent Cloud, and MPC splits require 10-K HTML/iXBRL dimensional extraction.","Consolidated US GAAP R&D, S&M, G&A, SBC, Contract Liabilities, and RPO ($684.0B) are ingested directly from SEC 10-K CompanyFacts without fabricating segment splits."

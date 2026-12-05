@@ -1,0 +1,137 @@
+ticker,fiscal_year,metric_name,value_local_m,original_currency,fx_inr_per_usd,value_usd_m,accounting_standard,value_status,source_tag,period_start,period_end,source_url
+HINDUNILVR.NS,2023,revenue,595490.0,INR,80.3048,7415.37,IND_AS_116,reported,Total Revenue,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,cost_of_revenue,327190.0,INR,80.3048,4074.35,IND_AS_116,reported,Cost Of Revenue,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,gross_profit,268300.0,INR,80.3048,3341.02,IND_AS_116,reported,Gross Profit,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,operating_income,130100.0,INR,80.3048,1620.08,IND_AS_116,reported,Operating Income,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,interest_expense,1140.0,INR,80.3048,14.2,IND_AS_116,reported,Interest Expense,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,interest_income,4110.0,INR,80.3048,51.18,IND_AS_116,reported,Interest Income,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,pretax_income,133440.0,INR,80.3048,1661.67,IND_AS_116,reported,Pretax Income,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,tax_expense,32010.0,INR,80.3048,398.61,IND_AS_116,reported,Tax Provision,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,net_income,101430.0,INR,80.3048,1263.06,IND_AS_116,reported,Net Income Continuous Operations,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,total_net_income_reported,101200.0,INR,82.19,1231.29,IND_AS_116,reported,Net Income,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,discontinued_operations_net_income,-10.0,INR,82.19,-0.12,IND_AS_116,reported,Net Income Discontinuous Operations,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,shares_diluted,,shares_m,,,IND_AS_116,unavailable,NONE,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,advertising_promotion,68790.0,INR,80.3048,856.61,IND_AS_116,reported,Selling And Marketing Expense,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,cash,7140.0,INR,82.19,86.87,IND_AS_116,reported,Cash And Cash Equivalents,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,short_term_investments,73290.0,INR,82.19,891.71,IND_AS_116,reported,Other Short Term Investments,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,receivables,30790.0,INR,82.19,374.62,IND_AS_116,reported,Accounts Receivable,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,inventory,42510.0,INR,82.19,517.22,IND_AS_116,reported,Inventory,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,current_assets,169980.0,INR,82.19,2068.13,IND_AS_116,reported,Current Assets,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,ppe_net,81120.0,INR,82.19,986.98,IND_AS_116,reported,Net PPE,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,total_assets,730870.0,INR,82.19,8892.44,IND_AS_116,reported,Total Assets,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,accounts_payable,95740.0,INR,82.19,1164.86,IND_AS_116,reported,Accounts Payable,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,current_liabilities,120280.0,INR,82.19,1463.44,IND_AS_116,reported,Current Liabilities,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,current_debt,980.0,INR,82.19,11.92,IND_AS_116,reported,Current Debt,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,long_term_debt,,INR,82.19,,IND_AS_116,unavailable,NONE,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,lease_liabilities,11210.0,INR,82.19,136.39,IND_AS_116,reported,Capital Lease Obligations,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,goodwill,174660.0,INR,82.19,2125.08,IND_AS_116,reported,Goodwill,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,intangibles_net,282630.0,INR,82.19,3438.74,IND_AS_116,reported,Other Intangible Assets,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,equity,503040.0,INR,82.19,6120.45,IND_AS_116,reported,Stockholders Equity,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,cfo,99910.0,INR,80.3048,1244.13,IND_AS_116,reported,Operating Cash Flow,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,capex,11920.0,INR,80.3048,148.43,IND_AS_116,reported,Capital Expenditure,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,da,11520.0,INR,80.3048,143.45,IND_AS_116,reported,Depreciation And Amortization,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,dividends,84740.0,INR,80.3048,1055.23,IND_AS_116,reported,Cash Dividends Paid,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,long_term_debt,0.0,INR,82.19,0.0,IND_AS_116,derived,Total Debt - Capital Lease Obligations - Current Debt,2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2023,sga,138200.0,INR,80.3048,1720.94,IND_AS_116,derived,gross_profit - operating_income (incl. A&P + Employee + Other),2022-04-01,2023-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,revenue,609660.0,INR,82.7774,7365.05,IND_AS_116,reported,Total Revenue,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,cost_of_revenue,308920.0,INR,82.7774,3731.94,IND_AS_116,reported,Cost Of Revenue,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,gross_profit,300740.0,INR,82.7774,3633.12,IND_AS_116,reported,Gross Profit,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,operating_income,134470.0,INR,82.7774,1624.48,IND_AS_116,reported,Operating Income,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,interest_expense,3340.0,INR,82.7774,40.35,IND_AS_116,reported,Interest Expense,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,interest_income,5460.0,INR,82.7774,65.96,IND_AS_116,reported,Interest Income,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,pretax_income,139260.0,INR,82.7774,1682.34,IND_AS_116,reported,Pretax Income,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,tax_expense,36440.0,INR,82.7774,440.22,IND_AS_116,reported,Tax Provision,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,net_income,102820.0,INR,82.7774,1242.13,IND_AS_116,reported,Net Income Continuous Operations,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,total_net_income_reported,102770.0,INR,83.34,1233.14,IND_AS_116,reported,Net Income,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,discontinued_operations_net_income,,INR,83.34,,IND_AS_116,unavailable,NONE,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,shares_diluted,,shares_m,,,IND_AS_116,unavailable,NONE,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,advertising_promotion,84940.0,INR,82.7774,1026.13,IND_AS_116,reported,Selling And Marketing Expense,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,cash,8250.0,INR,83.34,98.99,IND_AS_116,reported,Cash And Cash Equivalents,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,short_term_investments,120520.0,INR,83.34,1446.12,IND_AS_116,reported,Other Short Term Investments,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,receivables,29970.0,INR,83.34,359.61,IND_AS_116,reported,Accounts Receivable,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,inventory,40220.0,INR,83.34,482.6,IND_AS_116,reported,Inventory,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,current_assets,213240.0,INR,83.34,2558.68,IND_AS_116,reported,Current Assets,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,ppe_net,91430.0,INR,83.34,1097.07,IND_AS_116,reported,Net PPE,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,total_assets,784990.0,INR,83.34,9419.13,IND_AS_116,reported,Total Assets,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,accounts_payable,104860.0,INR,83.34,1258.22,IND_AS_116,reported,Accounts Payable,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,current_liabilities,128790.0,INR,83.34,1545.36,IND_AS_116,reported,Current Liabilities,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,current_debt,130.0,INR,83.34,1.56,IND_AS_116,reported,Current Debt,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,long_term_debt,,INR,83.34,,IND_AS_116,unavailable,NONE,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,lease_liabilities,14710.0,INR,83.34,176.51,IND_AS_116,reported,Capital Lease Obligations,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,goodwill,174660.0,INR,83.34,2095.75,IND_AS_116,reported,Goodwill,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,intangibles_net,282470.0,INR,83.34,3389.37,IND_AS_116,reported,Other Intangible Assets,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,equity,512180.0,INR,83.34,6145.67,IND_AS_116,reported,Stockholders Equity,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,cfo,154690.0,INR,82.7774,1868.75,IND_AS_116,reported,Operating Cash Flow,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,capex,14770.0,INR,82.7774,178.43,IND_AS_116,reported,Capital Expenditure,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,da,12160.0,INR,82.7774,146.9,IND_AS_116,reported,Depreciation And Amortization,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,dividends,94160.0,INR,82.7774,1137.51,IND_AS_116,reported,Cash Dividends Paid,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,long_term_debt,0.0,INR,83.34,0.0,IND_AS_116,derived,Total Debt - Capital Lease Obligations - Current Debt,2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2024,sga,166270.0,INR,82.7774,2008.64,IND_AS_116,derived,gross_profit - operating_income (incl. A&P + Employee + Other),2023-04-01,2024-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,revenue,605730.0,INR,84.531,7165.77,IND_AS_116,reported,Total Revenue,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,cost_of_revenue,309650.0,INR,84.531,3663.15,IND_AS_116,reported,Cost Of Revenue,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,gross_profit,296080.0,INR,84.531,3502.62,IND_AS_116,reported,Gross Profit,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,operating_income,134530.0,INR,84.531,1591.49,IND_AS_116,reported,Operating Income,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,interest_expense,3810.0,INR,84.531,45.07,IND_AS_116,reported,Interest Expense,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,interest_income,7550.0,INR,84.531,89.32,IND_AS_116,reported,Interest Income,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,pretax_income,144280.0,INR,84.531,1706.83,IND_AS_116,reported,Pretax Income,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,tax_expense,37480.0,INR,84.531,443.39,IND_AS_116,reported,Tax Provision,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,net_income,106800.0,INR,84.531,1263.44,IND_AS_116,reported,Net Income Continuous Operations,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,total_net_income_reported,106490.0,INR,85.43,1246.52,IND_AS_116,reported,Net Income,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,discontinued_operations_net_income,-90.0,INR,85.43,-1.05,IND_AS_116,reported,Net Income Discontinuous Operations,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,shares_diluted,,shares_m,,,IND_AS_116,unavailable,NONE,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,advertising_promotion,78990.0,INR,84.531,934.45,IND_AS_116,reported,Selling And Marketing Expense,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,cash,60710.0,INR,85.43,710.64,IND_AS_116,reported,Cash And Cash Equivalents,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,short_term_investments,59350.0,INR,85.43,694.72,IND_AS_116,reported,Other Short Term Investments,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,receivables,38190.0,INR,85.43,447.03,IND_AS_116,reported,Accounts Receivable,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,inventory,44150.0,INR,85.43,516.8,IND_AS_116,reported,Inventory,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,current_assets,220510.0,INR,85.43,2581.18,IND_AS_116,reported,Current Assets,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,ppe_net,96900.0,INR,85.43,1134.26,IND_AS_116,reported,Net PPE,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,total_assets,798800.0,INR,85.43,9350.35,IND_AS_116,reported,Total Assets,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,accounts_payable,113150.0,INR,85.43,1324.48,IND_AS_116,reported,Accounts Payable,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,current_liabilities,165370.0,INR,85.43,1935.74,IND_AS_116,reported,Current Liabilities,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,current_debt,10.0,INR,85.43,0.12,IND_AS_116,reported,Current Debt,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,long_term_debt,,INR,85.43,,IND_AS_116,unavailable,NONE,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,lease_liabilities,16470.0,INR,85.43,192.79,IND_AS_116,reported,Capital Lease Obligations,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,goodwill,174660.0,INR,85.43,2044.48,IND_AS_116,reported,Goodwill,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,intangibles_net,282430.0,INR,85.43,3305.98,IND_AS_116,reported,Other Intangible Assets,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,equity,494020.0,INR,85.43,5782.75,IND_AS_116,reported,Stockholders Equity,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,cfo,118860.0,INR,84.531,1406.11,IND_AS_116,reported,Operating Cash Flow,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,capex,12750.0,INR,84.531,150.83,IND_AS_116,reported,Capital Expenditure,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,da,13630.0,INR,84.531,161.24,IND_AS_116,reported,Depreciation And Amortization,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,dividends,124730.0,INR,84.531,1475.55,IND_AS_116,reported,Cash Dividends Paid,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,long_term_debt,0.0,INR,85.43,0.0,IND_AS_116,derived,Total Debt - Capital Lease Obligations - Current Debt,2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2025,sga,161550.0,INR,84.531,1911.13,IND_AS_116,derived,gross_profit - operating_income (incl. A&P + Employee + Other),2024-04-01,2025-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,revenue,637630.0,INR,88.3527,7216.87,IND_AS_116,reported,Total Revenue,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,cost_of_revenue,328360.0,INR,88.3527,3716.47,IND_AS_116,reported,Cost Of Revenue,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,gross_profit,309270.0,INR,88.3527,3500.4,IND_AS_116,reported,Gross Profit,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,operating_income,137210.0,INR,88.3527,1552.98,IND_AS_116,reported,Operating Income,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,interest_expense,4100.0,INR,88.3527,46.4,IND_AS_116,reported,Interest Expense,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,interest_income,5460.0,INR,88.3527,61.8,IND_AS_116,reported,Interest Income,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,pretax_income,138120.0,INR,88.3527,1563.28,IND_AS_116,reported,Pretax Income,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,tax_expense,31600.0,INR,88.3527,357.66,IND_AS_116,reported,Tax Provision,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,net_income,106520.0,INR,88.3527,1205.62,IND_AS_116,reported,Net Income Continuous Operations,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,total_net_income_reported,150400.0,INR,93.83,1602.9,IND_AS_116,reported,Net Income,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,discontinued_operations_net_income,44070.0,INR,93.83,469.68,IND_AS_116,reported,Net Income Discontinuous Operations,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,shares_diluted,,shares_m,,,IND_AS_116,unavailable,NONE,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,advertising_promotion,84630.0,INR,88.3527,957.87,IND_AS_116,reported,Selling And Marketing Expense,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,cash,25830.0,INR,93.83,275.29,IND_AS_116,reported,Cash And Cash Equivalents,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,short_term_investments,58260.0,INR,93.83,620.91,IND_AS_116,reported,Other Short Term Investments,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,receivables,33790.0,INR,93.83,360.12,IND_AS_116,reported,Accounts Receivable,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,inventory,47890.0,INR,93.83,510.39,IND_AS_116,reported,Inventory,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,current_assets,190210.0,INR,93.83,2027.18,IND_AS_116,reported,Current Assets,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,ppe_net,91170.0,INR,93.83,971.65,IND_AS_116,reported,Net PPE,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,total_assets,797520.0,INR,93.83,8499.63,IND_AS_116,reported,Total Assets,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,accounts_payable,133250.0,INR,93.83,1420.12,IND_AS_116,reported,Accounts Payable,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,current_liabilities,155490.0,INR,93.83,1657.15,IND_AS_116,reported,Current Liabilities,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,current_debt,0.0,INR,93.83,0.0,IND_AS_116,reported,Current Debt,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,long_term_debt,,INR,93.83,,IND_AS_116,unavailable,NONE,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,lease_liabilities,14780.0,INR,93.83,157.52,IND_AS_116,reported,Capital Lease Obligations,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,goodwill,180620.0,INR,93.83,1924.97,IND_AS_116,reported,Goodwill,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,intangibles_net,311840.0,INR,93.83,3323.46,IND_AS_116,reported,Other Intangible Assets,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,equity,487380.0,INR,93.83,5194.29,IND_AS_116,reported,Stockholders Equity,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,cfo,109990.0,INR,88.3527,1244.9,IND_AS_116,reported,Operating Cash Flow,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,capex,13610.0,INR,88.3527,154.04,IND_AS_116,reported,Capital Expenditure,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,da,14360.0,INR,88.3527,162.53,IND_AS_116,reported,Depreciation And Amortization,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,dividends,101240.0,INR,88.3527,1145.86,IND_AS_116,reported,Cash Dividends Paid,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,long_term_debt,0.0,INR,93.83,0.0,IND_AS_116,derived,Total Debt - Capital Lease Obligations - Current Debt,2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials
+HINDUNILVR.NS,2026,sga,172060.0,INR,88.3527,1947.42,IND_AS_116,derived,gross_profit - operating_income (incl. A&P + Employee + Other),2025-04-01,2026-03-31,https://finance.yahoo.com/quote/HINDUNILVR.NS/financials

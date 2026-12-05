@@ -1,0 +1,18 @@
+{
+  "ticker": "ADS.DE",
+  "evaluated_at_utc": "2026-12-04T12:07:08Z",
+  "total_evidence_items": 2,
+  "supporting_count": 2,
+  "contradicting_count": 0,
+  "neutral_count": 0,
+  "uncertain_requires_review_count": 0,
+  "thesis_version": 2,
+  "thesis_delta": "unchanged",
+  "supported_source_types": [
+    "SEC 10-K/10-Q filings",
+    "Phase 7 forensic panel",
+    "Phase 1-6 financials",
+    "FRED macro series"
+  ],
+  "continuous_internet_monitoring": false
+}

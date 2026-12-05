@@ -1,0 +1,31 @@
+{
+  "ticker": "NKE",
+  "slug": "nke",
+  "company_name": "NIKE, Inc.",
+  "exchange": "NYSE",
+  "reporting_currency": "USD",
+  "accounting_standard": "us_gaap",
+  "archetype": "consumer_retail",
+  "sector": "Consumer Discretionary & Retail",
+  "valuation_method": "dcf_fcff_and_comps",
+  "valuation_date": "2026-11-20",
+  "market_price": 32.91999816894531,
+  "market_price_date": "2026-11-20",
+  "market_price_source": "NKE_20261125.csv",
+  "peers": [
+    "LULU",
+    "DECK",
+    "COLM",
+    "UAA",
+    "VFC"
+  ],
+  "generated_at_utc": "2026-12-04T12:06:44Z",
+  "data_quality_summary": {
+    "historical_financials": "available_validated",
+    "financial_forecasts": "available_validated",
+    "valuation_outputs": "available_validated",
+    "forensic_accounting": "available_validated",
+    "nlp_filing_intelligence": "available_with_caveats",
+    "market_efficiency_backtest": "available_with_caveats"
+  }
+}

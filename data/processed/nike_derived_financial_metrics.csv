@@ -1,0 +1,255 @@
+ticker,section,metric,metric_label,status,period_type,fiscal_year,fiscal_period,period_end,value,formula,calculation_method
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2009,Q4,2009-05-31,4556600000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2010,Q4,2010-05-31,4665000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2011,Q4,2011-05-31,5205000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2012,Q4,2012-05-31,5146000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2013,Q4,2013-05-31,6464000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2014,Q4,2014-05-31,7770000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2015,Q4,2015-05-31,8890000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2016,Q4,2016-05-31,9121000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2017,Q4,2017-05-31,10852000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2018,Q4,2018-05-31,12724000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2019,Q4,2019-05-31,14677000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2020,Q4,2020-05-31,23287000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2021,Q4,2021-05-31,24973000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2022,Q4,2022-05-31,25040000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2023,Q4,2023-05-31,23527000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2024,Q4,2024-05-31,23680000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2025,Q4,2025-05-31,23366000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,annual,2026,Q4,2026-05-31,23545000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2010,Q1,2009-08-31,4099900000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2010,Q2,2009-11-30,4134300000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2010,Q3,2010-02-28,4147400000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2011,Q1,2010-08-31,4391000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2011,Q2,2010-11-30,4515000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2011,Q3,2011-02-28,4576000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2012,Q1,2011-08-31,4904000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2012,Q2,2011-11-30,4722000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2012,Q3,2012-02-29,4618000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2013,Q1,2012-08-31,5067000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2013,Q2,2012-11-30,5157000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2013,Q3,2013-02-28,4948000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2014,Q1,2013-08-31,6392000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2014,Q2,2013-11-30,6476000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2014,Q3,2014-02-28,6670000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2015,Q1,2014-08-31,7416000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2015,Q2,2014-11-30,7467000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2015,Q3,2015-02-28,8173000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2016,Q1,2015-08-31,7872000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2016,Q2,2015-11-30,9178000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2016,Q3,2016-02-29,8687000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2017,Q1,2016-08-31,8991000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2017,Q2,2016-11-30,10329000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2017,Q3,2017-02-28,10430000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2018,Q1,2017-08-31,11654000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2018,Q2,2017-11-30,12297000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2018,Q3,2018-02-28,12770000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2019,Q1,2018-08-31,13491000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2019,Q2,2018-11-30,13948000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2019,Q3,2019-02-28,13960000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2020,Q1,2019-08-31,17049000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2020,Q2,2019-11-30,17251000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2020,Q3,2020-02-29,17175000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2021,Q1,2020-08-31,24034000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2021,Q2,2020-11-30,24196000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2021,Q3,2021-02-28,24254000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2022,Q1,2021-08-31,23574000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2022,Q2,2021-11-30,23993000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2022,Q3,2022-02-28,23768000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2023,Q1,2022-08-31,25266000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2023,Q2,2022-11-30,24375000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2023,Q3,2023-02-28,23763000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2024,Q1,2023-08-31,22815000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2024,Q2,2023-11-30,23057000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2024,Q3,2024-02-29,23130000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2025,Q1,2024-08-31,23923000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2025,Q2,2024-11-30,23922000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2025,Q3,2025-02-28,23786000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2026,Q1,2025-08-31,23866000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2026,Q2,2025-11-30,23702000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2026,Q3,2026-02-28,22974000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,balance_sheet,total_liabilities,Derived Total Liabilities,derived,quarterly,2027,Q1,2026-08-31,22574000000.0,total_assets - shareholders_equity,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2008,FY,2008-05-31,2433700000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2009,FY,2009-05-31,2454000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2010,FY,2010-05-31,2474000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2011,FY,2011-05-31,2841000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2012,FY,2012-05-31,3069000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2013,FY,2013-05-31,3238000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2014,FY,2014-05-31,3680000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2015,FY,2015-05-31,4175000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2016,FY,2016-05-31,4502000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2017,FY,2017-05-31,4749000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2018,FY,2018-05-31,4445000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2019,FY,2019-05-31,4772000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2020,FY,2020-05-31,3115000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2021,FY,2021-05-31,6937000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2022,FY,2022-05-31,6675000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2023,FY,2023-05-31,5915000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2024,FY,2024-05-31,6311000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2025,FY,2025-05-31,3702000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,annual,2026,FY,2026-05-31,3797000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2009,Q1,2008-08-31,705700000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2009,Q2,2008-11-30,503200000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2009,Q3,2009-02-28,596400000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2009,Q4,2009-05-31,648700000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2010,Q1,2009-08-31,670000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2010,Q2,2009-11-30,481000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2010,Q3,2010-02-28,655000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2010,Q4,2010-05-31,668000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2011,Q1,2010-08-31,761000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2011,Q2,2010-11-30,582000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2011,Q3,2011-02-28,690000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2011,Q4,2011-05-31,808000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2012,Q1,2011-08-31,870000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2012,Q2,2011-11-30,645000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2012,Q3,2012-02-29,777000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2012,Q4,2012-05-31,777000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2013,Q1,2012-08-31,769000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2013,Q2,2012-11-30,694000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2013,Q3,2013-02-28,873000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2013,Q4,2013-05-31,902000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2014,Q1,2013-08-31,1074000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2014,Q2,2013-11-30,735000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2014,Q3,2014-02-28,934000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2014,Q4,2014-05-31,937000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2015,Q1,2014-08-31,1241000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2015,Q2,2014-11-30,889000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2015,Q3,2015-02-28,1047000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2015,Q4,2015-05-31,998000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2016,Q1,2015-08-31,1418000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2016,Q2,2015-11-30,941000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2016,Q3,2016-02-29,1123000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2016,Q4,2016-05-31,1020000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2017,Q1,2016-08-31,1226000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2017,Q2,2016-11-30,1111000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2017,Q3,2017-02-28,1254000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2017,Q4,2017-05-31,1158000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2018,Q1,2017-08-31,1106000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2018,Q2,2017-11-30,910000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2018,Q3,2018-02-28,1171000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2018,Q4,2018-05-31,1258000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2019,Q1,2018-08-31,1334000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2019,Q2,2018-11-30,963000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2019,Q3,2019-02-28,1248000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2019,Q4,2019-05-31,1227000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2020,Q1,2019-08-31,1543000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2020,Q2,2019-11-30,1220000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2020,Q3,2020-02-29,1190000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2020,Q4,2020-05-31,-838000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2021,Q1,2020-08-31,1766000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2021,Q2,2020-11-30,1580000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2021,Q3,2021-02-28,1678000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2021,Q4,2021-05-31,1913000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2022,Q1,2021-08-31,2124000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2022,Q2,2021-11-30,1454000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2022,Q3,2022-02-28,1629000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2022,Q4,2022-05-31,1468000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2023,Q1,2022-08-31,1695000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2023,Q2,2022-11-30,1587000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2023,Q3,2023-02-28,1412000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2023,Q4,2023-05-31,1221000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2024,Q1,2023-08-31,1604000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2024,Q2,2023-11-30,1825000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2024,Q3,2024-02-29,1336000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2024,Q4,2024-05-31,1546000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2025,Q1,2024-08-31,1209000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2025,Q2,2024-11-30,1384000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2025,Q3,2025-02-28,788000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2025,Q4,2025-05-31,321000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2026,Q1,2025-08-31,927000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2026,Q2,2025-11-30,1006000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2026,Q3,2026-02-28,553000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2026,Q4,2026-05-31,1311000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,income_statement,operating_income,Derived Operating Income,derived,quarterly,2027,Q1,2026-08-31,888000000.0,gross_profit - selling_general_and_administrative,derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2008,FY,2008-05-31,1487100000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2009,FY,2009-05-31,1280000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2010,FY,2010-05-31,2829000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2011,FY,2011-05-31,1380000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2012,FY,2012-05-31,1369000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2013,FY,2013-05-31,2434000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2014,FY,2014-05-31,2133000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2015,FY,2015-05-31,3717000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2016,FY,2016-05-31,2256000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2017,FY,2017-05-31,2741000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2018,FY,2018-05-31,3927000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2019,FY,2019-05-31,4784000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2020,FY,2020-05-31,1399000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2021,FY,2021-05-31,5962000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2022,FY,2022-05-31,4430000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2023,FY,2023-05-31,4872000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2024,FY,2024-05-31,6617000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2025,FY,2025-05-31,3268000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,annual,2026,FY,2026-05-31,2184000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2009,Q1,2008-08-31,250900000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2009,Q2,2008-11-30,162500000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2009,Q3,2009-02-28,-86300000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2009,Q4,2009-05-31,952900000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2010,Q1,2009-08-31,629000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2010,Q2,2009-11-30,575000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2010,Q3,2010-02-28,445000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2010,Q4,2010-05-31,1180000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2011,Q1,2010-08-31,123000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2011,Q2,2010-11-30,333000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2011,Q3,2011-02-28,211000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2011,Q4,2011-05-31,713000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2012,Q1,2011-08-31,-27000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2012,Q2,2011-11-30,365000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2012,Q3,2012-02-29,208000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2012,Q4,2012-05-31,823000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2013,Q1,2012-08-31,428000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2013,Q2,2012-11-30,567000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2013,Q3,2013-02-28,272000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2013,Q4,2013-05-31,1167000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2014,Q1,2013-08-31,373000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2014,Q2,2013-11-30,126000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2014,Q3,2014-02-28,516000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2014,Q4,2014-05-31,1118000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2015,Q1,2014-08-31,421000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2015,Q2,2014-11-30,639000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2015,Q3,2015-02-28,1555000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2015,Q4,2015-05-31,1102000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2016,Q1,2015-08-31,164000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2016,Q2,2015-11-30,257000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2016,Q3,2016-02-29,590000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2016,Q4,2016-05-31,1245000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2017,Q1,2016-08-31,511000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2017,Q2,2016-11-30,747000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2017,Q3,2017-02-28,850000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2017,Q4,2017-05-31,633000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2018,Q1,2017-08-31,305000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2018,Q2,2017-11-30,1095000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2018,Q3,2018-02-28,557000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2018,Q4,2018-05-31,1970000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2019,Q1,2018-08-31,958000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2019,Q2,2018-11-30,1237000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2019,Q3,2019-02-28,852000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2019,Q4,2019-05-31,1737000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2020,Q1,2019-08-31,110000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2020,Q2,2019-11-30,674000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2020,Q3,2020-02-29,905000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2020,Q4,2020-05-31,-290000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2021,Q1,2020-08-31,706000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2021,Q2,2020-11-30,2305000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2021,Q3,2021-02-28,1113000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2021,Q4,2021-05-31,1838000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2022,Q1,2021-08-31,927000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2022,Q2,2021-11-30,2579000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2022,Q3,2022-02-28,15000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2022,Q4,2022-05-31,909000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2023,Q1,2022-08-31,93000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2023,Q2,2022-11-30,765000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2023,Q3,2023-02-28,2030000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2023,Q4,2023-05-31,1984000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2024,Q1,2023-08-31,-319000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2024,Q2,2023-11-30,2612000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2024,Q3,2024-02-29,1918000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2024,Q4,2024-05-31,2406000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2025,Q1,2024-08-31,274000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2025,Q2,2024-11-30,920000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2025,Q3,2025-02-28,1711000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2025,Q4,2025-05-31,363000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2026,Q1,2025-08-31,15000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2026,Q2,2025-11-30,386000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2026,Q3,2026-02-28,284000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2026,Q4,2026-05-31,1499000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values
+NKE,cash_flow,free_cash_flow,Derived Free Cash Flow,derived,quarterly,2027,Q1,2026-08-31,-64000000.0,operating_cash_flow - abs(capital_expenditure),derived_from_reported_values

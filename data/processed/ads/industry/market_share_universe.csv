@@ -1,0 +1,10 @@
+ticker,peer_group,revenue_usd_m,accounting_basis,tracked_universe_share,share_basis,third_party_tam_share,tam_share_status
+NKE,subject,46309.0,US_GAAP_ASC842,0.386267935906064,"Selected Public-Company Sample Share ONLY (NOT industry market share; mixes direct, specialist, and adjacent peers)",,UNAVAILABLE (No free verifiable global TAM)
+ADS.DE,direct_global,28051.853,IFRS_16,0.2339832722937297,"Selected Public-Company Sample Share ONLY (NOT industry market share; mixes direct, specialist, and adjacent peers)",,UNAVAILABLE (No free verifiable global TAM)
+LULU,specialist_premium,10588.126,US_GAAP_ASC842,0.0883166031469764,"Selected Public-Company Sample Share ONLY (NOT industry market share; mixes direct, specialist, and adjacent peers)",,UNAVAILABLE (No free verifiable global TAM)
+VFC,adjacent_outdoor,9504.691,US_GAAP_ASC842,0.07927956496566421,"Selected Public-Company Sample Share ONLY (NOT industry market share; mixes direct, specialist, and adjacent peers)",,UNAVAILABLE (No free verifiable global TAM)
+PUM.DE,direct_global,8249.241,IFRS_16,0.06880773270555779,"Selected Public-Company Sample Share ONLY (NOT industry market share; mixes direct, specialist, and adjacent peers)",,UNAVAILABLE (No free verifiable global TAM)
+UAA,athletic_sportswear,5164.31,US_GAAP_ASC842,0.04307601900449255,"Selected Public-Company Sample Share ONLY (NOT industry market share; mixes direct, specialist, and adjacent peers)",,UNAVAILABLE (No free verifiable global TAM)
+DECK,specialist_premium,4985.612,US_GAAP_ASC842,0.0415854813636335,"Selected Public-Company Sample Share ONLY (NOT industry market share; mixes direct, specialist, and adjacent peers)",,UNAVAILABLE (No free verifiable global TAM)
+ONON,specialist_premium,3638.1,IFRS_16,0.03034575088254662,"Selected Public-Company Sample Share ONLY (NOT industry market share; mixes direct, specialist, and adjacent peers)",,UNAVAILABLE (No free verifiable global TAM)
+COLM,adjacent_outdoor,3397.351,US_GAAP_ASC842,0.028337639731335216,"Selected Public-Company Sample Share ONLY (NOT industry market share; mixes direct, specialist, and adjacent peers)",,UNAVAILABLE (No free verifiable global TAM)

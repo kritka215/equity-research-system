@@ -1,0 +1,51 @@
+{
+  "ticker": "NKE",
+  "currency": "USD",
+  "valuation_method": "dcf_fcff_and_comps",
+  "market_price": 32.91999816894531,
+  "base_implied_value": 46.63394831104843,
+  "bull_implied_value": 54.84589382855459,
+  "bear_implied_value": 37.266506485019704,
+  "base_vs_market_upside_pct": 0.4165841708654774,
+  "comps_reconciliation": [
+    {
+      "low (q1)": 21.317035743160595,
+      "mid (median)": 35.35302633355841,
+      "high (q3)": 45.25504211748302,
+      "multiple": "ev_ebitda"
+    },
+    {
+      "low (q1)": 36.4201896111659,
+      "mid (median)": 37.36045767682581,
+      "high (q3)": 41.216410850677114,
+      "multiple": "ev_sales"
+    },
+    {
+      "low (q1)": 19.847895529430048,
+      "mid (median)": 26.898930092967763,
+      "high (q3)": 35.68076521635146,
+      "multiple": "pe"
+    }
+  ],
+  "reconciliation_note": "DCF / Residual Income and Comparable Multiples are reported separately without mechanical averaging.",
+  "bridge_chain": [
+    {
+      "stage": "1_Macro_Drivers",
+      "count": 5
+    },
+    {
+      "stage": "2_Operating_Assumptions",
+      "count": 11
+    },
+    {
+      "stage": "3_Valuation_Model",
+      "method": "dcf_fcff_and_comps",
+      "base_value": 46.63394831104843
+    },
+    {
+      "stage": "4_Market_Comparison",
+      "market_price": 32.91999816894531,
+      "implied_upside": 0.4165841708654774
+    }
+  ]
+}

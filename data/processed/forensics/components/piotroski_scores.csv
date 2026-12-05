@@ -1,0 +1,227 @@
+fiscal_year,roa,current_ratio,gross_margin,asset_turnover,f1_roa_pos,f2_cfo_pos,f3_roa_delta,f4_cfo_gt_ni,f5_lev_lower,f6_cr_higher,f7_no_dilution,f8_gm_higher,f9_at_higher,f_score_total,f_score_partial,signals_available,data_quality_status,ticker,company_name,sector
+2020,0.1733,1.3636,0.3823,0.8288,1.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,6.0,6,9,valid,AAPL,Apple Inc.,Technology & Software
+2021,0.2806,1.0746,0.4178,1.0841,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,7.0,7,9,valid,AAPL,Apple Inc.,Technology & Software
+2022,0.2836,0.8794,0.4331,1.1206,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,AAPL,Apple Inc.,Technology & Software
+2023,0.275,0.988,0.4413,1.0868,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0,7.0,7,9,valid,AAPL,Apple Inc.,Technology & Software
+2024,0.2613,0.8673,0.4621,1.0899,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,1.0,7.0,7,9,valid,AAPL,Apple Inc.,Technology & Software
+2025,0.3093,0.8933,0.4691,1.1493,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,8.0,8,9,valid,AAPL,Apple Inc.,Technology & Software
+2026,0.3461,1.0232,0.4879,1.2538,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,9.0,9,9,valid,AAPL,Apple Inc.,Technology & Software
+2020,0.064,1.7167,0.5665,0.4929,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,6.0,6,9,valid,ABT,Abbott Laboratories,Healthcare
+2021,0.0957,1.8496,0.5697,0.5831,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,8.0,8,9,valid,ABT,Abbott Laboratories,Healthcare
+2022,0.0927,1.6285,0.5615,0.5835,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,6.0,6,9,valid,ABT,Abbott Laboratories,Healthcare
+2023,0.0775,1.6379,0.5518,0.5433,1.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,6.0,6,9,valid,ABT,Abbott Laboratories,Healthcare
+2024,0.1733,1.671,0.5541,0.5426,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,7.0,7,9,valid,ABT,Abbott Laboratories,Healthcare
+2025,0.0776,1.5759,0.5642,0.5273,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,5.0,5,9,valid,ABT,Abbott Laboratories,Healthcare
+2020,0.2335,1.4779,0.8662,0.5713,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,8.0,8,9,valid,ADBE,Adobe Inc.,Technology & Software
+2021,0.1872,1.2506,0.8818,0.6127,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,1.0,7.0,7,9,valid,ADBE,Adobe Inc.,Technology & Software
+2022,0.1748,1.1068,0.877,0.6472,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,6.0,6,9,valid,ADBE,Adobe Inc.,Technology & Software
+2023,0.1906,1.3434,0.8787,0.6817,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,9.0,9,9,valid,ADBE,Adobe Inc.,Technology & Software
+2024,0.1853,1.0676,0.8904,0.7167,1.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,1.0,6.0,6,9,valid,ADBE,Adobe Inc.,Technology & Software
+2025,0.2388,0.9964,0.8927,0.7959,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,7.0,7,9,valid,ADBE,Adobe Inc.,Technology & Software
+2020,0.3322,2.5416,0.4453,1.3026,1.0,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,7.0,7,9,valid,AMD,"Advanced Micro Devices, Inc.",Semiconductors
+2021,0.2958,2.0243,0.4825,1.5373,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,6.0,6,9,valid,AMD,"Advanced Micro Devices, Inc.",Semiconductors
+2022,0.033,2.3581,0.4493,0.59,1.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,4.0,4,9,valid,AMD,"Advanced Micro Devices, Inc.",Semiconductors
+2023,0.0126,2.5068,0.4612,0.3348,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,6.0,6,9,valid,AMD,"Advanced Micro Devices, Inc.",Semiconductors
+2024,0.0239,2.6163,0.4935,0.3761,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,8.0,8,9,valid,AMD,"Advanced Micro Devices, Inc.",Semiconductors
+2025,0.0584,2.85,0.4952,0.474,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,1.0,7.0,7,9,valid,AMD,"Advanced Micro Devices, Inc.",Semiconductors
+2020,0.0781,1.0502,0.3957,1.413,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,5.0,5,9,valid,AMZN,"Amazon.com, Inc.",Consumer Discretionary & Retail
+2021,0.09,1.1358,0.4203,1.2668,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,6.0,6,9,valid,AMZN,"Amazon.com, Inc.",Consumer Discretionary & Retail
+2022,-0.0062,0.9446,0.4381,1.1639,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,3.0,3,9,valid,AMZN,"Amazon.com, Inc.",Consumer Discretionary & Retail
+2023,0.0614,1.0451,0.4698,1.1606,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,7.0,7,9,valid,AMZN,"Amazon.com, Inc.",Consumer Discretionary & Retail
+2024,0.1028,1.0637,0.4885,1.1068,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,7.0,7,9,valid,AMZN,"Amazon.com, Inc.",Consumer Discretionary & Retail
+2025,0.1077,1.0508,0.5029,0.9937,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,6.0,6,9,valid,AMZN,"Amazon.com, Inc.",Consumer Discretionary & Retail
+2020,0.0413,1.8671,0.5658,0.3331,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,6.0,6,9,valid,AVGO,Broadcom Inc.,Semiconductors
+2021,0.0889,2.6407,0.6136,0.3624,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,8.0,8,9,valid,AVGO,Broadcom Inc.,Semiconductors
+2022,0.1545,2.6239,0.6655,0.4462,1.0,1.0,1.0,1.0,,0.0,1.0,1.0,1.0,,7,8,partial,AVGO,Broadcom Inc.,Semiconductors
+2023,0.1928,2.8153,0.6893,0.4903,1.0,1.0,1.0,1.0,,1.0,0.0,1.0,1.0,,7,8,partial,AVGO,Broadcom Inc.,Semiconductors
+2024,0.0494,1.1736,0.6303,0.4325,1.0,1.0,0.0,1.0,,0.0,0.0,0.0,0.0,,3,8,partial,AVGO,Broadcom Inc.,Semiconductors
+2025,0.1374,1.7054,0.6777,0.3794,1.0,1.0,1.0,1.0,,1.0,0.0,1.0,0.0,,6,8,partial,AVGO,Broadcom Inc.,Semiconductors
+2020,0.0383,1.5345,0.3034,0.5326,1.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,6.0,6,9,valid,CAT,Caterpillar Inc.,Industrials
+2021,0.0806,1.4559,0.3033,0.6327,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,7.0,7,9,valid,CAT,Caterpillar Inc.,Industrials
+2022,0.0814,1.3886,0.3042,0.7215,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,CAT,Caterpillar Inc.,Industrials
+2023,0.122,1.3519,0.3623,0.7916,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,CAT,Caterpillar Inc.,Industrials
+2024,0.1231,1.4155,0.3797,0.7397,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.0,7.0,7,9,valid,CAT,Caterpillar Inc.,Industrials
+2025,0.0953,1.4357,0.3379,0.7254,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,5.0,5,9,valid,CAT,Caterpillar Inc.,Industrials
+2020,0.0804,1.1319,0.1309,3.3036,1.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,5.0,5,9,valid,COST,Costco Wholesale Corporation,Consumer Discretionary & Retail
+2021,0.0885,1.0022,0.1288,3.4127,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,6.0,6,9,valid,COST,Costco Wholesale Corporation,Consumer Discretionary & Retail
+2022,0.0958,1.0218,0.1215,3.6773,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,7.0,7,9,valid,COST,Costco Wholesale Corporation,Consumer Discretionary & Retail
+2023,0.0945,1.0684,0.1226,3.6391,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,6.0,6,9,valid,COST,Costco Wholesale Corporation,Consumer Discretionary & Retail
+2024,0.1061,0.9657,0.1261,3.6658,1.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,6.0,6,9,valid,COST,Costco Wholesale Corporation,Consumer Discretionary & Retail
+2025,0.1102,1.0343,0.1284,3.7465,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,8.0,8,9,valid,COST,Costco Wholesale Corporation,Consumer Discretionary & Retail
+2026,0.1111,1.0598,0.1282,3.6493,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,7.0,7,9,valid,COST,Costco Wholesale Corporation,Consumer Discretionary & Retail
+2020,0.0029,1.0753,0.7523,0.3983,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,6.0,6,9,valid,CRM,"Salesforce, Inc.",Technology & Software
+2021,0.0671,1.2347,0.7441,0.35,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,6.0,6,9,valid,CRM,"Salesforce, Inc.",Technology & Software
+2022,0.0179,1.0487,0.7348,0.3281,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,3,9,valid,CRM,"Salesforce, Inc.",Technology & Software
+2023,0.0021,1.0195,0.7334,0.3231,1.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,4.0,4,9,valid,CRM,"Salesforce, Inc.",Technology & Software
+2024,0.0416,1.0917,0.755,0.3509,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,9.0,9,9,valid,CRM,"Salesforce, Inc.",Technology & Software
+2025,0.0611,1.0624,0.7719,0.3738,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,CRM,"Salesforce, Inc.",Technology & Software
+2026,0.0693,0.7603,0.7768,0.3859,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,7.0,7,9,valid,CRM,"Salesforce, Inc.",Technology & Software
+2020,0.1164,1.7201,0.6426,0.5118,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0,7.0,7,9,valid,CSCO,"Cisco Systems, Inc.",Technology & Software
+2021,0.1101,1.4896,0.6402,0.518,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,6.0,6,9,valid,CSCO,"Cisco Systems, Inc.",Technology & Software
+2022,0.1234,1.432,0.6255,0.5385,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,7.0,7,9,valid,CSCO,"Cisco Systems, Inc.",Technology & Software
+2023,0.1288,1.3845,0.6273,0.582,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,CSCO,"Cisco Systems, Inc.",Technology & Software
+2024,0.0912,0.9083,0.6473,0.4756,1.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,5.0,5,9,valid,CSCO,"Cisco Systems, Inc.",Technology & Software
+2025,0.0825,0.9978,0.6494,0.4593,1.0,1.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,6.0,6,9,valid,CSCO,"Cisco Systems, Inc.",Technology & Software
+2026,0.1053,0.9311,0.6452,0.5027,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,7.0,7,9,valid,CSCO,"Cisco Systems, Inc.",Technology & Software
+2020,-0.0233,1.1756,0.4656,0.3959,0.0,1.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,5.0,5,9,valid,CVX,Chevron Corporation,Energy & Materials
+2021,0.0655,1.2593,0.4257,0.6493,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,7.0,7,9,valid,CVX,Chevron Corporation,Energy & Materials
+2022,0.1432,1.4717,0.3831,0.9481,1.0,1.0,1.0,1.0,,1.0,0.0,0.0,1.0,,6,8,partial,CVX,Chevron Corporation,Energy & Materials
+2023,0.0825,1.275,0.3947,0.7583,1.0,1.0,0.0,1.0,,0.0,1.0,1.0,0.0,,5,8,partial,CVX,Chevron Corporation,Energy & Materials
+2024,0.0685,1.061,0.3837,0.746,1.0,1.0,0.0,1.0,,0.0,1.0,0.0,0.0,,4,8,partial,CVX,Chevron Corporation,Energy & Materials
+2025,0.043,1.1547,0.4133,0.6349,1.0,1.0,0.0,1.0,,1.0,0.0,1.0,0.0,,5,8,partial,CVX,Chevron Corporation,Energy & Materials
+2020,0.0372,,,0.4799,1.0,1.0,0.0,1.0,0.0,,1.0,,0.0,,4,7,partial,DE,Deere & Company,Industrials
+2021,0.0749,,,0.553,1.0,1.0,1.0,1.0,1.0,,1.0,,1.0,,7,7,partial,DE,Deere & Company,Industrials
+2022,0.0819,,,0.6038,1.0,1.0,1.0,0.0,,,1.0,,1.0,,5,6,partial,DE,Deere & Company,Industrials
+2023,0.1046,,,0.6311,1.0,1.0,1.0,0.0,,,1.0,,1.0,,5,6,partial,DE,Deere & Company,Industrials
+2024,0.0671,,,0.4893,1.0,1.0,0.0,1.0,,,1.0,,0.0,,4,6,partial,DE,Deere & Company,Industrials
+2025,0.0469,,,0.4283,1.0,1.0,0.0,1.0,,,1.0,,0.0,,4,6,partial,DE,Deere & Company,Industrials
+2020,0.0144,2.7226,0.1611,0.335,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,7.0,7,9,valid,FCX,Freeport-McMoRan Inc.,Energy & Materials
+2021,0.0954,2.517,0.3743,0.4973,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,7.0,7,9,valid,FCX,Freeport-McMoRan Inc.,Energy & Materials
+2022,0.0904,2.4607,0.3516,0.4696,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,5.0,5,9,valid,FCX,Freeport-McMoRan Inc.,Energy & Materials
+2023,0.0724,2.4187,0.3087,0.4383,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,5.0,5,9,valid,FCX,Freeport-McMoRan Inc.,Energy & Materials
+2024,0.082,2.4192,0.293,0.4689,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,7.0,7,9,valid,FCX,Freeport-McMoRan Inc.,Energy & Materials
+2025,0.0735,2.2911,0.2608,0.4457,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,5.0,5,9,valid,FCX,Freeport-McMoRan Inc.,Energy & Materials
+2020,0.0201,1.5838,,1.082,1.0,1.0,1.0,1.0,0.0,1.0,1.0,,0.0,,6,8,partial,FDX,FedEx Corporation,Industrials
+2021,0.0669,1.5066,,1.0742,1.0,1.0,1.0,1.0,1.0,0.0,0.0,,0.0,,5,8,partial,FDX,FedEx Corporation,Industrials
+2022,0.0453,1.4267,,1.1082,1.0,1.0,0.0,1.0,1.0,0.0,1.0,,1.0,,6,8,partial,FDX,FedEx Corporation,Industrials
+2023,0.0459,1.3698,,1.0414,1.0,1.0,1.0,1.0,1.0,0.0,1.0,,0.0,,6,8,partial,FDX,FedEx Corporation,Industrials
+2024,0.0497,1.3633,,1.0071,1.0,1.0,1.0,1.0,1.0,0.0,1.0,,0.0,,6,8,partial,FDX,FedEx Corporation,Industrials
+2025,0.0469,1.193,,1.007,1.0,1.0,0.0,1.0,0.0,0.0,1.0,,0.0,,4,8,partial,FDX,FedEx Corporation,Industrials
+2026,0.0475,1.4754,,1.0154,1.0,1.0,1.0,1.0,0.0,1.0,1.0,,1.0,,7,8,partial,FDX,FedEx Corporation,Industrials
+2020,0.1352,3.0668,0.5358,0.613,1.0,1.0,1.0,1.0,,0.0,,0.0,1.0,,5,7,partial,GOOGL,Alphabet Inc.,Technology & Software
+2021,0.224,2.9281,0.5694,0.759,1.0,1.0,1.0,1.0,,0.0,,1.0,1.0,,6,7,partial,GOOGL,Alphabet Inc.,Technology & Software
+2022,0.1655,2.378,0.5538,0.7807,1.0,1.0,0.0,1.0,,0.0,,0.0,1.0,,4,7,partial,GOOGL,Alphabet Inc.,Technology & Software
+2023,0.1923,2.0966,0.5663,0.8009,1.0,1.0,1.0,1.0,,0.0,1.0,1.0,1.0,,7,8,partial,GOOGL,Alphabet Inc.,Technology & Software
+2024,0.2348,1.8369,0.582,0.821,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,GOOGL,Alphabet Inc.,Technology & Software
+2020,0.2361,1.0781,0.3409,2.3147,1.0,1.0,0.0,1.0,,0.0,1.0,0.0,0.0,,4,8,partial,HD,"The Home Depot, Inc.",Consumer Discretionary & Retail
+2021,0.2112,1.2293,0.3395,2.169,1.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,6.0,6,9,valid,HD,"The Home Depot, Inc.",Consumer Discretionary & Retail
+2022,0.2307,1.0126,0.3363,2.1221,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,6.0,6,9,valid,HD,"The Home Depot, Inc.",Consumer Discretionary & Retail
+2023,0.2306,1.4051,0.3353,2.1225,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,5.0,5,9,valid,HD,"The Home Depot, Inc.",Consumer Discretionary & Retail
+2024,0.198,1.3525,0.3338,1.996,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,5.0,5,9,valid,HD,"The Home Depot, Inc.",Consumer Discretionary & Retail
+2025,0.1715,1.1054,0.3342,1.8478,1.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,5.0,5,9,valid,HD,"The Home Depot, Inc.",Consumer Discretionary & Retail
+2026,0.1407,1.0607,0.3332,1.6369,1.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,4.0,4,9,valid,HD,"The Home Depot, Inc.",Consumer Discretionary & Retail
+2020,0.0789,1.4677,0.3207,0.5295,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,5.0,5,9,valid,HON,Honeywell International Inc.,Industrials
+2021,0.0869,1.3006,0.3198,0.533,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,7.0,7,9,valid,HON,Honeywell International Inc.,Industrials
+2022,0.0784,1.253,0.3282,0.5596,1.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,1.0,6.0,6,9,valid,HON,Honeywell International Inc.,Industrials
+2023,0.0916,1.2677,0.3728,0.5923,1.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0,7.0,7,9,valid,HON,Honeywell International Inc.,Industrials
+2024,0.084,1.3129,0.3809,0.5632,1.0,1.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,6.0,6,9,valid,HON,Honeywell International Inc.,Industrials
+2025,0.0599,1.2978,0.3693,0.503,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,5.0,5,9,valid,HON,Honeywell International Inc.,Industrials
+2020,0.1443,1.9087,0.5601,0.5377,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1.0,6.0,6,9,valid,INTC,Intel Corporation,Semiconductors
+2021,0.1236,2.1017,0.5545,0.4916,1.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,6.0,6,9,valid,INTC,Intel Corporation,Semiconductors
+2022,0.0457,1.5676,0.4261,0.3598,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,3,9,valid,INTC,Intel Corporation,Semiconductors
+2023,0.009,1.5424,0.4004,0.2902,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,3,9,valid,INTC,Intel Corporation,Semiconductors
+2024,-0.0991,1.3269,0.3266,0.2737,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,3.0,3,9,valid,INTC,Intel Corporation,Semiconductors
+2025,0.0001,2.017,0.3477,0.2591,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,7.0,7,9,valid,INTC,Intel Corporation,Semiconductors
+2020,0.0885,1.2058,0.6558,0.4966,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,4.0,4,9,valid,JNJ,Johnson & Johnson,Healthcare
+2021,0.0998,1.3483,0.6816,0.5255,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,9.0,9,9,valid,JNJ,Johnson & Johnson,Healthcare
+2022,0.0886,0.9909,0.6726,0.514,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,5.0,5,9,valid,JNJ,Johnson & Johnson,Healthcare
+2023,0.0751,1.1558,0.6882,0.4799,1.0,1.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,6.0,6,9,valid,JNJ,Johnson & Johnson,Healthcare
+2024,0.0809,1.1107,0.6907,0.511,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,7.0,7,9,valid,JNJ,Johnson & Johnson,Healthcare
+2025,0.1413,1.0277,0.6788,0.4966,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3,9,valid,JNJ,Johnson & Johnson,Healthcare
+2020,0.0895,1.3177,0.5931,0.3802,1.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,4.0,4,9,valid,KO,The Coca-Cola Company,Consumer Staples
+2021,0.1079,1.1301,0.6027,0.4256,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,7.0,7,9,valid,KO,The Coca-Cola Company,Consumer Staples
+2022,0.1023,1.1454,0.5814,0.4596,1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,6.0,6,9,valid,KO,The Coca-Cola Company,Consumer Staples
+2023,0.1124,1.1341,0.5952,0.4804,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,KO,The Coca-Cola Company,Consumer Staples
+2024,0.1074,1.0296,0.6106,0.4748,1.0,1.0,0.0,0.0,,0.0,1.0,1.0,0.0,,4,8,partial,KO,The Coca-Cola Company,Consumer Staples
+2025,0.1279,1.4588,0.6163,0.4669,1.0,1.0,1.0,0.0,,1.0,1.0,1.0,0.0,,6,8,partial,KO,The Coca-Cola Company,Consumer Staples
+2020,0.0945,1.01,,0.3836,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,0.0,,6,8,partial,MCD,McDonald's Corporation,Consumer Discretionary & Retail
+2021,0.1417,1.7782,,0.4362,1.0,1.0,1.0,1.0,1.0,1.0,0.0,,1.0,,7,8,partial,MCD,McDonald's Corporation,Consumer Discretionary & Retail
+2022,0.1185,1.4266,,0.4446,1.0,1.0,0.0,1.0,0.0,0.0,1.0,,1.0,,5,8,partial,MCD,McDonald's Corporation,Consumer Discretionary & Retail
+2023,0.1589,1.1644,,0.4784,1.0,1.0,1.0,1.0,0.0,0.0,1.0,,1.0,,6,8,partial,MCD,McDonald's Corporation,Consumer Discretionary & Retail
+2024,0.1477,1.1911,,0.4656,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,0.0,,6,8,partial,MCD,McDonald's Corporation,Consumer Discretionary & Retail
+2025,0.1493,0.9546,,0.4688,1.0,1.0,1.0,1.0,0.0,0.0,1.0,,1.0,,6,8,partial,MCD,McDonald's Corporation,Consumer Discretionary & Retail
+2020,0.1992,5.0511,0.8058,0.5874,1.0,1.0,1.0,1.0,,1.0,1.0,0.0,1.0,,7,8,partial,META,"Meta Platforms, Inc.",Technology & Software
+2021,0.2421,3.1543,0.8079,0.725,1.0,1.0,1.0,1.0,,0.0,1.0,1.0,1.0,,7,8,partial,META,"Meta Platforms, Inc.",Technology & Software
+2022,0.1319,2.2034,0.7835,0.6631,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,4.0,4,9,valid,META,"Meta Platforms, Inc.",Technology & Software
+2023,0.1883,2.671,0.8076,0.6496,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.0,7.0,7,9,valid,META,"Meta Platforms, Inc.",Technology & Software
+2024,0.2466,2.9779,0.8167,0.6506,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,8.0,8,9,valid,META,"Meta Platforms, Inc.",Technology & Software
+2025,0.1883,2.5988,0.82,0.626,1.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,5.0,5,9,valid,META,"Meta Platforms, Inc.",Technology & Software
+2020,0.0514,1.016,0.6774,0.5454,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,4.0,4,9,valid,MRK,"Merck & Co., Inc.",Healthcare
+2021,0.1252,1.2678,0.7202,0.4938,1.0,,1.0,,0.0,1.0,1.0,1.0,0.0,,5,7,partial,MRK,"Merck & Co., Inc.",Healthcare
+2022,0.1352,1.4737,0.7063,0.5518,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,7.0,7,9,valid,MRK,"Merck & Co., Inc.",Healthcare
+2023,0.0034,1.252,0.7317,0.557,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,5.0,5,9,valid,MRK,"Merck & Co., Inc.",Healthcare
+2024,0.153,1.3646,0.7632,0.5735,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,9.0,9,9,valid,MRK,"Merck & Co., Inc.",Healthcare
+2025,0.1437,1.5362,0.748,0.512,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,4.0,4,9,valid,MRK,"Merck & Co., Inc.",Healthcare
+2020,0.1506,2.5158,0.6778,0.4866,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,MSFT,Microsoft Corporation,Technology & Software
+2021,0.193,2.08,0.6893,0.5293,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,MSFT,Microsoft Corporation,Technology & Software
+2022,0.2082,1.7846,0.684,0.5676,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,7.0,7,9,valid,MSFT,Microsoft Corporation,Technology & Software
+2023,0.1863,1.7692,0.6892,0.5456,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,6.0,6,9,valid,MSFT,Microsoft Corporation,Technology & Software
+2024,0.1907,1.275,0.6976,0.5305,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,7.0,7,9,valid,MSFT,Microsoft Corporation,Technology & Software
+2025,0.18,1.3534,0.6882,0.4981,1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,5.0,5,9,valid,MSFT,Microsoft Corporation,Technology & Software
+2026,0.1942,1.2303,0.6794,0.4818,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,6.0,6,9,valid,MSFT,Microsoft Corporation,Technology & Software
+2020,0.0922,2.4814,0.4342,1.3587,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,4.0,4,9,valid,NKE,"NIKE, Inc.",Consumer Discretionary & Retail
+2021,0.1658,2.7177,0.4482,1.2894,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,7.0,7,9,valid,NKE,"NIKE, Inc.",Consumer Discretionary & Retail
+2022,0.1549,2.6294,0.4598,1.1968,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,4.0,4,9,valid,NKE,"NIKE, Inc.",Consumer Discretionary & Retail
+2023,0.1302,2.7228,0.4352,1.3158,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1.0,6.0,6,9,valid,NKE,"NIKE, Inc.",Consumer Discretionary & Retail
+2024,0.1507,2.3961,0.4456,1.358,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,NKE,"NIKE, Inc.",Consumer Discretionary & Retail
+2025,0.0862,2.2111,0.4273,1.24,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,4.0,4,9,valid,NKE,"NIKE, Inc.",Consumer Discretionary & Retail
+2026,0.0829,1.9609,0.4291,1.2375,1.0,1.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,5.0,5,9,valid,NKE,"NIKE, Inc.",Consumer Discretionary & Retail
+2020,0.1827,7.6738,0.6199,0.7134,1.0,1.0,0.0,1.0,,0.0,0.0,1.0,0.0,,4,8,partial,NVDA,NVIDIA Corporation,Semiconductors
+2021,0.1879,4.0904,0.6234,0.7233,1.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,6.0,6,9,valid,NVDA,NVIDIA Corporation,Semiconductors
+2022,0.2673,6.6503,0.6493,0.7376,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,1.0,6.0,6,9,valid,NVDA,NVIDIA Corporation,Semiconductors
+2020,0.0919,3.0314,,0.3486,1.0,1.0,0.0,1.0,,1.0,1.0,,0.0,,5,7,partial,ORCL,Oracle Corporation,Technology & Software
+2021,0.113,2.2996,,0.3284,1.0,1.0,1.0,1.0,,0.0,1.0,,0.0,,5,7,partial,ORCL,Oracle Corporation,Technology & Software
+2022,0.0574,1.6213,,0.3531,1.0,1.0,0.0,1.0,,0.0,1.0,,1.0,,5,7,partial,ORCL,Oracle Corporation,Technology & Software
+2023,0.0711,0.9097,,0.41,1.0,1.0,1.0,1.0,,0.0,1.0,,1.0,,6,7,partial,ORCL,Oracle Corporation,Technology & Software
+2024,0.0774,0.715,,0.3847,1.0,1.0,1.0,1.0,,0.0,0.0,,0.0,,4,7,partial,ORCL,Oracle Corporation,Technology & Software
+2025,0.0816,0.753,,0.3711,1.0,1.0,1.0,1.0,,1.0,0.0,,0.0,,5,7,partial,ORCL,Oracle Corporation,Technology & Software
+2026,0.0805,1.115,,0.3132,1.0,1.0,0.0,1.0,,1.0,0.0,,0.0,,4,7,partial,ORCL,Oracle Corporation,Technology & Software
+2020,0.0837,0.9841,0.5482,0.8208,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,5.0,5,9,valid,PEP,"PepsiCo, Inc.",Consumer Staples
+2021,0.0829,0.8308,0.5335,0.8578,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,6.0,6,9,valid,PEP,"PepsiCo, Inc.",Consumer Staples
+2022,0.0973,0.8041,0.5303,0.9362,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,7.0,7,9,valid,PEP,"PepsiCo, Inc.",Consumer Staples
+2023,0.095,0.8516,0.5421,0.9495,1.0,1.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,7.0,7,9,valid,PEP,"PepsiCo, Inc.",Consumer Staples
+2024,0.0963,0.8189,0.5455,0.9187,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,7.0,7,9,valid,PEP,"PepsiCo, Inc.",Consumer Staples
+2025,0.0802,0.853,0.5415,0.9081,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,5.0,5,9,valid,PEP,"PepsiCo, Inc.",Consumer Staples
+2020,0.0434,1.3529,0.7926,0.2605,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,5.0,5,9,valid,PFE,Pfizer Inc.,Healthcare
+2021,0.1335,1.3989,0.6208,0.4843,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,7.0,7,9,valid,PFE,Pfizer Inc.,Healthcare
+2022,0.1659,1.2165,0.6259,0.4848,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,6.0,6,9,valid,PFE,Pfizer Inc.,Healthcare
+2023,0.0102,0.9067,0.5099,0.2403,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,3,9,valid,PFE,Pfizer Inc.,Healthcare
+2020,0.1111,0.8487,0.5032,0.6018,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,8.0,8,9,valid,PG,The Procter & Gamble Company,Consumer Staples
+2021,0.1196,0.6969,0.5125,0.6343,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,PG,The Procter & Gamble Company,Consumer Staples
+2022,0.1251,0.6545,0.4743,0.6781,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,6.0,6,9,valid,PG,The Procter & Gamble Company,Consumer Staples
+2023,0.1238,0.6334,0.4786,0.689,1.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,1.0,6.0,6,9,valid,PG,The Procter & Gamble Company,Consumer Staples
+2024,0.1231,0.7348,0.5139,0.6911,1.0,1.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,7.0,7,9,valid,PG,The Procter & Gamble Company,Consumer Staples
+2025,0.1298,0.7042,0.5116,0.6808,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,6.0,6,9,valid,PG,The Procter & Gamble Company,Consumer Staples
+2026,0.1283,0.6773,0.5018,0.6914,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,6.0,6,9,valid,PG,The Procter & Gamble Company,Consumer Staples
+2020,0.1517,2.1355,0.6067,0.6865,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,6.0,6,9,valid,QCOM,QUALCOMM Incorporated,Semiconductors
+2021,0.2354,1.6798,0.5751,0.8737,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,7.0,7,9,valid,QCOM,QUALCOMM Incorporated,Semiconductors
+2022,0.2878,1.7465,0.5784,0.9795,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,8.0,8,9,valid,QCOM,QUALCOMM Incorporated,Semiconductors
+2023,0.1467,2.3332,0.557,0.716,1.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,6.0,6,9,valid,QCOM,QUALCOMM Incorporated,Semiconductors
+2024,0.1904,2.402,0.5621,0.7338,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,9.0,9,9,valid,QCOM,QUALCOMM Incorporated,Semiconductors
+2025,0.1052,2.8165,0.5543,0.8411,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1.0,6.0,6,9,valid,QCOM,QUALCOMM Incorporated,Semiconductors
+2026,0.2456,1.8594,0.531,0.7771,1.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,5.0,5,9,valid,QCOM,QUALCOMM Incorporated,Semiconductors
+2020,0.0213,1.1005,,0.4765,1.0,1.0,0.0,1.0,0.0,1.0,0.0,,0.0,,4,8,partial,TMUS,"T-Mobile US, Inc.",Telecommunications
+2021,0.0149,0.889,,0.394,1.0,1.0,0.0,1.0,1.0,0.0,0.0,,0.0,,4,8,partial,TMUS,"T-Mobile US, Inc.",Telecommunications
+2022,0.0124,0.7706,,0.3808,1.0,1.0,0.0,1.0,1.0,0.0,0.0,,0.0,,4,8,partial,TMUS,"T-Mobile US, Inc.",Telecommunications
+2023,0.0397,0.9086,,0.375,1.0,1.0,1.0,1.0,0.0,1.0,1.0,,0.0,,6,8,partial,TMUS,"T-Mobile US, Inc.",Telecommunications
+2024,0.0546,0.9123,,0.3916,1.0,1.0,1.0,1.0,0.0,1.0,1.0,,1.0,,7,8,partial,TMUS,"T-Mobile US, Inc.",Telecommunications
+2025,0.0515,0.9984,,0.4134,1.0,1.0,0.0,1.0,0.0,1.0,1.0,,1.0,,6,8,partial,TMUS,"T-Mobile US, Inc.",Telecommunications
+2022,0.1743,1.532,0.256,1.1277,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,8.0,8,9,valid,TSLA,"Tesla, Inc.",Consumer Discretionary & Retail
+2023,0.1585,1.7259,0.1825,1.0243,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,3.0,3,9,valid,TSLA,"Tesla, Inc.",Consumer Discretionary & Retail
+2024,0.0626,2.0249,0.1786,0.8544,1.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,4.0,4,9,valid,TSLA,"Tesla, Inc.",Consumer Discretionary & Retail
+2025,0.0297,2.1644,0.1803,0.7298,1.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,5.0,5,9,valid,TSLA,"Tesla, Inc.",Consumer Discretionary & Retail
+2020,0.0223,1.1881,,1.4074,1.0,1.0,0.0,1.0,1.0,1.0,0.0,,1.0,,6,8,partial,UPS,"United Parcel Service, Inc.",Industrials
+2021,0.1956,1.4192,,1.4761,1.0,1.0,1.0,1.0,1.0,1.0,0.0,,1.0,,7,8,partial,UPS,"United Parcel Service, Inc.",Industrials
+2022,0.1644,1.2248,,1.428,1.0,1.0,0.0,1.0,1.0,0.0,1.0,,0.0,,5,8,partial,UPS,"United Parcel Service, Inc.",Industrials
+2023,0.0945,1.0983,,1.2813,1.0,1.0,0.0,1.0,,0.0,1.0,,0.0,,4,7,partial,UPS,"United Parcel Service, Inc.",Industrials
+2024,0.0821,1.1745,,1.2924,1.0,1.0,0.0,1.0,,1.0,1.0,,1.0,,6,7,partial,UPS,"United Parcel Service, Inc.",Industrials
+2025,0.0778,1.2193,,1.2386,1.0,1.0,0.0,1.0,,1.0,1.0,,0.0,,5,7,partial,UPS,"United Parcel Service, Inc.",Industrials
+2020,0.0603,1.3766,,0.4219,1.0,1.0,0.0,1.0,,1.0,0.0,,0.0,,4,7,partial,VZ,Verizon Communications Inc.,Telecommunications
+2021,0.0662,0.7788,,0.3912,1.0,1.0,1.0,1.0,,0.0,0.0,,0.0,,4,7,partial,VZ,Verizon Communications Inc.,Telecommunications
+2022,0.0583,0.7546,,0.3667,1.0,1.0,0.0,1.0,,0.0,0.0,,0.0,,3,7,partial,VZ,Verizon Communications Inc.,Telecommunications
+2023,0.0318,0.6917,,0.3526,1.0,1.0,0.0,1.0,,0.0,0.0,,0.0,,3,7,partial,VZ,Verizon Communications Inc.,Telecommunications
+2024,0.0469,0.6256,,0.3524,1.0,1.0,1.0,1.0,,0.0,0.0,,0.0,,4,7,partial,VZ,Verizon Communications Inc.,Telecommunications
+2025,0.0446,0.9127,,0.3503,1.0,1.0,0.0,1.0,,1.0,0.0,,0.0,,4,7,partial,VZ,Verizon Communications Inc.,Telecommunications
+2020,0.0667,0.7945,0.241,2.2814,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,6.0,6,9,valid,WMT,Walmart Inc.,Consumer Discretionary & Retail
+2021,0.0561,0.9722,0.243,2.2709,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0,7.0,7,9,valid,WMT,Walmart Inc.,Consumer Discretionary & Retail
+2022,0.0561,0.9278,0.2444,2.2831,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,1.0,7.0,7,9,valid,WMT,Walmart Inc.,Consumer Discretionary & Retail
+2023,0.0463,0.8206,0.2346,2.4828,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,5.0,5,9,valid,WMT,Walmart Inc.,Consumer Discretionary & Retail
+2024,0.0657,0.8319,0.2373,2.5934,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,1.0,7.0,7,9,valid,WMT,Walmart Inc.,Consumer Discretionary & Retail
+2025,0.0786,0.8227,0.2413,2.6286,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,8.0,8,9,valid,WMT,Walmart Inc.,Consumer Discretionary & Retail
+2026,0.0817,0.7898,0.2421,2.59,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,7.0,7,9,valid,WMT,Walmart Inc.,Consumer Discretionary & Retail
+2020,-0.0669,0.7965,,0.5136,0.0,1.0,0.0,1.0,,1.0,0.0,,0.0,,3,7,partial,XOM,Exxon Mobil Corporation,Energy & Materials
+2021,0.0703,1.0443,,0.8239,1.0,1.0,1.0,1.0,,1.0,0.0,,1.0,,6,7,partial,XOM,Exxon Mobil Corporation,Energy & Materials
+2022,0.1626,1.414,,1.1686,1.0,1.0,1.0,1.0,,1.0,1.0,,1.0,,7,7,partial,XOM,Exxon Mobil Corporation,Energy & Materials
+2023,0.1002,1.4791,,0.9246,1.0,1.0,0.0,1.0,,1.0,1.0,,0.0,,5,7,partial,XOM,Exxon Mobil Corporation,Energy & Materials
+2024,0.0845,1.3084,,0.8426,1.0,1.0,0.0,1.0,,0.0,0.0,,0.0,,3,7,partial,XOM,Exxon Mobil Corporation,Energy & Materials
+2025,0.066,1.1528,,0.7363,1.0,1.0,0.0,1.0,,0.0,0.0,,0.0,,3,7,partial,XOM,Exxon Mobil Corporation,Energy & Materials

@@ -1,0 +1,10 @@
+dimension,fiscal_year,n_segments,dimension_sum_usd_m,consolidated_revenue_usd_m,reconciliation_diff_usd_m,reconciliation_status,data_statuses_present
+Channel,2024,2,51362.0,51362.0,0.0,reconciled,"calculated,reported"
+Channel,2025,2,,46309.0,,incomplete_dimension_disclosures,"reported,unavailable"
+Channel,2026,2,45200.0,46398.0,1198.0,unreconciled_difference,reported
+Geography,2024,4,49500.0,51362.0,1862.0,unreconciled_difference,reported
+Geography,2025,4,,46309.0,,incomplete_dimension_disclosures,"reported,unavailable"
+Geography,2026,4,,46398.0,,incomplete_dimension_disclosures,"reported,unavailable"
+Product,2024,3,50126.0,51362.0,1236.0,unreconciled_difference,reported
+Product,2025,3,,46309.0,,incomplete_dimension_disclosures,unavailable
+Product,2026,3,,46398.0,,incomplete_dimension_disclosures,"reported,unavailable"

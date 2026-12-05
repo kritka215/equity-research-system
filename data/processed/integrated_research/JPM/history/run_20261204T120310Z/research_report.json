@@ -1,0 +1,563 @@
+{
+  "metadata": {
+    "report_version": "10.1",
+    "ticker": "JPM",
+    "company_name": "JPMorgan Chase & Co.",
+    "currency": "USD",
+    "valuation_date": "2026-11-20",
+    "generated_at_utc": "2026-12-04T12:03:10Z",
+    "data_quality_gate": {
+      "historical_financials": {
+        "status": "available_validated",
+        "rows": 4,
+        "note": "Sourced from Phase 1-6 canonical history or Phase 7 canonical panel."
+      },
+      "financial_forecasts": {
+        "status": "missing",
+        "rows": 0,
+        "note": "No standalone forecast CSV found."
+      },
+      "valuation_outputs": {
+        "status": "available_validated",
+        "valuation_method": "residual_income_banking",
+        "rows": 1,
+        "note": "Using residual_income_banking."
+      },
+      "forensic_accounting": {
+        "status": "not_applicable",
+        "rows": 0,
+        "note": "Banks excluded from industrial Beneish/Altman/Sloan panel."
+      },
+      "nlp_filing_intelligence": {
+        "status": "missing",
+        "rows": 0,
+        "note": "Ticker not in Phase 8 12-company subset."
+      },
+      "market_efficiency_backtest": {
+        "status": "missing",
+        "rows": 0,
+        "note": "Ticker not in Phase 9 37-company panel."
+      }
+    }
+  },
+  "sections": {
+    "1_cover_and_overview": {
+      "ticker": "JPM",
+      "slug": "jpm",
+      "company_name": "JPMorgan Chase & Co.",
+      "exchange": "NYSE",
+      "reporting_currency": "USD",
+      "accounting_standard": "us_gaap_bank",
+      "archetype": "banking",
+      "sector": "banking",
+      "valuation_method": "residual_income_banking",
+      "valuation_date": "2026-11-20",
+      "market_price": 310.5299987792969,
+      "market_price_date": "2026-11-20",
+      "market_price_source": "JPM_20261204.csv",
+      "peers": [],
+      "generated_at_utc": "2026-12-04T12:03:10Z",
+      "data_quality_summary": {
+        "historical_financials": "available_validated",
+        "financial_forecasts": "missing",
+        "valuation_outputs": "available_validated",
+        "forensic_accounting": "not_applicable",
+        "nlp_filing_intelligence": "missing",
+        "market_efficiency_backtest": "missing"
+      }
+    },
+    "2_executive_summary": {
+      "conclusion": "Fairly valued",
+      "rationale": "Base intrinsic value is within \u00b115% of market price (-14.9%).",
+      "base_implied_value": 264.25,
+      "market_price": 310.5299987792969,
+      "base_vs_market_upside_pct": -0.14903551657239233,
+      "supporting_count": 0,
+      "contradicting_count": 0
+    },
+    "3_business_model_and_industry": {
+      "archetype": "banking",
+      "sector": "banking",
+      "accounting_standard": "us_gaap_bank",
+      "peers": []
+    },
+    "4_macro_and_industry_outlook": {
+      "ticker": "JPM",
+      "archetype": "banking",
+      "currency": "USD",
+      "driver_count": 1,
+      "drivers": [
+        {
+          "macro_code": "DGS10",
+          "macro_variable": "US 10-Year Treasury Yield",
+          "latest_value": 4.92,
+          "unit": "%",
+          "observation_date": "2026-11-20",
+          "source_file": "DGS10_20261125.csv",
+          "observation_epistemic_label": "FACT",
+          "transmission_mechanism": "Changes equity discount rate (risk-free rate in WACC) and corporate borrowing costs; for banks affects net interest margin and securities portfolio duration.",
+          "industry_impact": "Impacts banking demand/cost/discount structure.",
+          "company_exposure": "JPM (USD, us_gaap_bank) \u2014 qualitative exposure assessment.",
+          "exposure_epistemic_label": "ANALYST JUDGMENT",
+          "operating_driver": "WACC / Cost of Equity & Interest Expense",
+          "forecast_input": "WACC / Cost of Equity & Interest Expense",
+          "valuation_impact": "Residual Income cost of equity / NIM",
+          "direction_rationale": "Higher yields increase WACC and lower DCF present value (judgment-based for NIM)."
+        }
+      ]
+    },
+    "5_historical_financial_performance": {
+      "epistemic_label": "FACT",
+      "periods": [
+        {
+          "fiscal_year": 2022,
+          "interest_income": 92807.0,
+          "interest_expense": 26097.0,
+          "net_interest_income": 66710.0,
+          "non_interest_income": 61985.0,
+          "non_interest_expense": 76140.0,
+          "provision_for_credit_losses": 6389.0,
+          "net_income": 37676.0,
+          "net_income_common": 35892.0,
+          "total_assets": 3665743.0,
+          "loans_net": 1115921.0,
+          "loans_gross": 1089598.0,
+          "allowance_for_credit_losses": 19726.0,
+          "deposits": 2340179.0,
+          "stockholders_equity": 292332.0,
+          "preferred_equity": 27404.0,
+          "goodwill": 51662.0,
+          "intangibles": 517.0,
+          "shares_diluted": 2970.0,
+          "shares_ending": 2934.2,
+          "common_equity": 264928.0,
+          "tangible_common_equity": 212749.0,
+          "cet1_capital": NaN,
+          "risk_weighted_assets": NaN,
+          "cet1_ratio": NaN
+        },
+        {
+          "fiscal_year": 2023,
+          "interest_income": 170588.0,
+          "interest_expense": 81321.0,
+          "net_interest_income": 89267.0,
+          "non_interest_income": 68837.0,
+          "non_interest_expense": 87172.0,
+          "provision_for_credit_losses": 9320.0,
+          "net_income": 49552.0,
+          "net_income_common": 47760.0,
+          "total_assets": 3875393.0,
+          "loans_net": 1301286.0,
+          "loans_gross": 1280870.0,
+          "allowance_for_credit_losses": 22420.0,
+          "deposits": 2400688.0,
+          "stockholders_equity": 327878.0,
+          "preferred_equity": 27404.0,
+          "goodwill": 52634.0,
+          "intangibles": 1200.0,
+          "shares_diluted": 2943.1,
+          "shares_ending": 2876.6,
+          "common_equity": 300474.0,
+          "tangible_common_equity": 246640.0,
+          "cet1_capital": NaN,
+          "risk_weighted_assets": NaN,
+          "cet1_ratio": NaN
+        },
+        {
+          "fiscal_year": 2024,
+          "interest_income": 193933.0,
+          "interest_expense": 101350.0,
+          "net_interest_income": 92583.0,
+          "non_interest_income": 84973.0,
+          "non_interest_expense": 91797.0,
+          "provision_for_credit_losses": 10678.0,
+          "net_income": 58471.0,
+          "net_income_common": 56868.0,
+          "total_assets": 4002814.0,
+          "loans_net": 1323643.0,
+          "loans_gross": 1299590.0,
+          "allowance_for_credit_losses": 24345.0,
+          "deposits": 2406032.0,
+          "stockholders_equity": 344758.0,
+          "preferred_equity": 20050.0,
+          "goodwill": 52565.0,
+          "intangibles": 1200.0,
+          "shares_diluted": 2879.0,
+          "shares_ending": 2797.6,
+          "common_equity": 324708.0,
+          "tangible_common_equity": 270943.0,
+          "cet1_capital": NaN,
+          "risk_weighted_assets": NaN,
+          "cet1_ratio": NaN
+        },
+        {
+          "fiscal_year": 2025,
+          "interest_income": 193341.0,
+          "interest_expense": 97898.0,
+          "net_interest_income": 95443.0,
+          "non_interest_income": 87004.0,
+          "non_interest_expense": 95640.0,
+          "provision_for_credit_losses": 14212.0,
+          "net_income": 57048.0,
+          "net_income_common": 55681.0,
+          "total_assets": 4424900.0,
+          "loans_net": 1467664.0,
+          "loans_gross": 1408905.0,
+          "allowance_for_credit_losses": 25765.0,
+          "deposits": 2559320.0,
+          "stockholders_equity": 362438.0,
+          "preferred_equity": 20045.0,
+          "goodwill": 52731.0,
+          "intangibles": 1300.0,
+          "shares_diluted": 2781.5,
+          "shares_ending": 2696.2,
+          "common_equity": 342393.0,
+          "tangible_common_equity": 288362.0,
+          "cet1_capital": NaN,
+          "risk_weighted_assets": NaN,
+          "cet1_ratio": NaN
+        }
+      ]
+    },
+    "6_financial_forecasts": {
+      "epistemic_label": "MODEL ESTIMATE",
+      "rows": []
+    },
+    "7_forensic_accounting": {
+      "epistemic_label": "MODEL ESTIMATE",
+      "note": "Forensic indicators are screening diagnostics, not proof of fraud or distress.",
+      "records": []
+    },
+    "8_management_and_filing_intelligence": {
+      "epistemic_label": "MANAGEMENT GUIDANCE / FACT",
+      "nlp_summary": [],
+      "limitations": [
+        "FinBERT unavailable_dependency in current Python 3.14 environment.",
+        "100-observation human validation dataset remains pending_human_annotation."
+      ]
+    },
+    "9_valuation": {
+      "epistemic_label": "MODEL ESTIMATE",
+      "scenarios": {
+        "ticker": "JPM",
+        "currency": "USD",
+        "valuation_method": "residual_income_banking",
+        "market_price": 310.5299987792969,
+        "scenarios": {
+          "base": {
+            "label": "Base Case",
+            "implied_value_per_share": 264.25,
+            "source": "jpm/valuation (Phase 1/5/6)",
+            "epistemic_label": "MODEL ESTIMATE"
+          },
+          "bull": {
+            "label": "Bull Case",
+            "implied_value_per_share": 373.97,
+            "source": "Phase 2/5/6 scenario or sensitivity upper bound",
+            "epistemic_label": "MODEL ESTIMATE"
+          },
+          "bear": {
+            "label": "Bear Case",
+            "implied_value_per_share": 0.0849,
+            "source": "Phase 2/5/6 scenario or sensitivity lower bound",
+            "epistemic_label": "MODEL ESTIMATE"
+          }
+        },
+        "macro_driver_count": 1
+      },
+      "valuation_bridge": {
+        "ticker": "JPM",
+        "currency": "USD",
+        "valuation_method": "residual_income_banking",
+        "market_price": 310.5299987792969,
+        "base_implied_value": 264.25,
+        "bull_implied_value": 373.97,
+        "bear_implied_value": 0.0849,
+        "base_vs_market_upside_pct": -0.14903551657239233,
+        "comps_reconciliation": [],
+        "reconciliation_note": "DCF / Residual Income and Comparable Multiples are reported separately without mechanical averaging.",
+        "bridge_chain": [
+          {
+            "stage": "1_Macro_Drivers",
+            "count": 1
+          },
+          {
+            "stage": "2_Operating_Assumptions",
+            "count": 2
+          },
+          {
+            "stage": "3_Valuation_Model",
+            "method": "residual_income_banking",
+            "base_value": 264.25
+          },
+          {
+            "stage": "4_Market_Comparison",
+            "market_price": 310.5299987792969,
+            "implied_upside": -0.14903551657239233
+          }
+        ]
+      }
+    },
+    "10_integrated_investment_thesis": {
+      "thesis": {
+        "ticker": "JPM",
+        "company_name": "JPMorgan Chase & Co.",
+        "valuation_method": "residual_income_banking",
+        "conclusion": "Fairly valued",
+        "conclusion_rationale": "Base intrinsic value is within \u00b115% of market price (-14.9%).",
+        "supporting_evidence_count": 0,
+        "contradicting_evidence_count": 0,
+        "generated_at_utc": "2026-12-04T12:03:10Z",
+        "confidence_methodology": "Qualitative evidence-quality rubric (not a calibrated probability of investment success)."
+      },
+      "propositions": [
+        {
+          "proposition_id": "TH-QUALITY",
+          "category": "Business Quality",
+          "claim": "JPMorgan Chase & Co. (JPM) operates a banking model under us_gaap_bank.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-d58aa8412d0a",
+            "ASM-56705bb24698"
+          ],
+          "valuation_impact": "residual_income_banking",
+          "confidence_level": "Low",
+          "status": "neutral_or_inconclusive",
+          "last_updated": "2026-12-04T12:03:10Z"
+        },
+        {
+          "proposition_id": "TH-GROWTH",
+          "category": "Growth",
+          "claim": "Revenue trajectory reflects banking demand and reinvestment.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-d58aa8412d0a",
+            "ASM-56705bb24698"
+          ],
+          "valuation_impact": "residual_income_banking",
+          "confidence_level": "Low",
+          "status": "neutral_or_inconclusive",
+          "last_updated": "2026-12-04T12:03:10Z"
+        },
+        {
+          "proposition_id": "TH-PROFITABILITY",
+          "category": "Profitability",
+          "claim": "Operating margins depend on pricing power, mix, and cost discipline.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-d58aa8412d0a",
+            "ASM-56705bb24698"
+          ],
+          "valuation_impact": "residual_income_banking",
+          "confidence_level": "Low",
+          "status": "neutral_or_inconclusive",
+          "last_updated": "2026-12-04T12:03:10Z"
+        },
+        {
+          "proposition_id": "TH-HEALTH",
+          "category": "Financial Health",
+          "claim": "Capital adequacy, NIM, and ROE anchor banking financial health.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-d58aa8412d0a",
+            "ASM-56705bb24698"
+          ],
+          "valuation_impact": "residual_income_banking",
+          "confidence_level": "Low",
+          "status": "neutral_or_inconclusive",
+          "last_updated": "2026-12-04T12:03:10Z"
+        },
+        {
+          "proposition_id": "TH-VALUATION",
+          "category": "Valuation",
+          "claim": "Intrinsic value assessed via residual_income_banking relative to market price.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [
+            "[MODEL ESTIMATE] Base intrinsic value is within -14.9% of market price."
+          ],
+          "related_assumptions": [
+            "ASM-d58aa8412d0a",
+            "ASM-56705bb24698"
+          ],
+          "valuation_impact": "residual_income_banking",
+          "confidence_level": "Low",
+          "status": "neutral_or_inconclusive",
+          "last_updated": "2026-12-04T12:03:10Z"
+        },
+        {
+          "proposition_id": "TH-RISK",
+          "category": "Risk",
+          "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-d58aa8412d0a",
+            "ASM-56705bb24698"
+          ],
+          "valuation_impact": "residual_income_banking",
+          "confidence_level": "Low",
+          "status": "neutral_or_inconclusive",
+          "last_updated": "2026-12-04T12:03:10Z"
+        }
+      ]
+    },
+    "11_assumption_register_summary": {
+      "validation": {
+        "status": "PASS",
+        "total_assumptions": 2,
+        "by_source_type": {
+          "MODEL ESTIMATE": 1,
+          "ANALYST JUDGMENT": 1
+        },
+        "issues": []
+      },
+      "top_assumptions": [
+        {
+          "assumption_id": "ASM-d58aa8412d0a",
+          "ticker": "JPM",
+          "currency": "USD",
+          "assumption_name": "Discount Rate (cost_of_equity)",
+          "assumption_category": "Valuation Parameter",
+          "model_variable": "cost_of_equity",
+          "base_case_value": 0.0949,
+          "bull_case_value": 0.0874,
+          "bear_case_value": 0.1024,
+          "unit": "ratio",
+          "effective_period": "Valuation Date",
+          "source_type": "MODEL ESTIMATE",
+          "source_reference": "jpm/valuation",
+          "source_date": "2026-11-20",
+          "historical_reference": "FRED Risk-Free + Beta",
+          "macro_driver": "DGS10",
+          "transmission_mechanism": "Sovereign yield shifts cost of capital",
+          "company_exposure": "JPM capital structure",
+          "rationale": "Phase 1/5/6 discount rate input.",
+          "confidence_level": "Medium",
+          "validation_status": "validated",
+          "valuation_impact": "DCF / Residual Income Equity Value",
+          "created_at": "2026-12-04T12:03:10Z",
+          "updated_at": "2026-12-04T12:03:10Z"
+        },
+        {
+          "assumption_id": "ASM-56705bb24698",
+          "ticker": "JPM",
+          "currency": "USD",
+          "assumption_name": "Macro Exposure: US 10-Year Treasury Yield",
+          "assumption_category": "Macro Transmission",
+          "model_variable": "WACC / Cost of Equity & Interest Expense",
+          "base_case_value": 4.92,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "%",
+          "effective_period": "2026-11-20",
+          "source_type": "ANALYST JUDGMENT",
+          "source_reference": "DGS10_20261125.csv",
+          "source_date": "2026-11-20",
+          "historical_reference": "FRED historical series",
+          "macro_driver": "DGS10",
+          "transmission_mechanism": "Changes equity discount rate (risk-free rate in WACC) and corporate borrowing costs; for banks affects net interest margin and securities portfolio duration.",
+          "company_exposure": "JPM (USD, us_gaap_bank) \u2014 qualitative exposure assessment.",
+          "rationale": "Higher yields increase WACC and lower DCF present value (judgment-based for NIM).",
+          "confidence_level": "Low-Medium",
+          "validation_status": "validated",
+          "valuation_impact": "Residual Income cost of equity / NIM",
+          "created_at": "2026-12-04T12:03:10Z",
+          "updated_at": "2026-12-04T12:03:10Z"
+        }
+      ]
+    },
+    "12_evidence_monitor": {
+      "ticker": "JPM",
+      "evaluated_at_utc": "2026-12-04T12:03:10Z",
+      "total_evidence_items": 0,
+      "supporting_count": 0,
+      "contradicting_count": 0,
+      "neutral_count": 0,
+      "uncertain_requires_review_count": 0,
+      "thesis_version": 1,
+      "thesis_delta": "initial_baseline",
+      "supported_source_types": [
+        "SEC 10-K/10-Q filings",
+        "Phase 7 forensic panel",
+        "Phase 1-6 financials",
+        "FRED macro series"
+      ],
+      "continuous_internet_monitoring": false
+    },
+    "13_risk_assessment": [
+      {
+        "proposition_id": "TH-RISK",
+        "category": "Risk",
+        "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+        "supporting_evidence": [],
+        "contradicting_evidence": [],
+        "neutral_evidence": [],
+        "related_assumptions": [
+          "ASM-d58aa8412d0a",
+          "ASM-56705bb24698"
+        ],
+        "valuation_impact": "residual_income_banking",
+        "confidence_level": "Low",
+        "status": "neutral_or_inconclusive",
+        "last_updated": "2026-12-04T12:03:10Z"
+      }
+    ],
+    "14_investment_conclusion": {
+      "conclusion": "Fairly valued",
+      "rationale": "Base intrinsic value is within \u00b115% of market price (-14.9%).",
+      "epistemic_label": "ANALYST JUDGMENT"
+    },
+    "15_sources_and_methodology": {
+      "data_quality_gate": {
+        "historical_financials": {
+          "status": "available_validated",
+          "rows": 4,
+          "note": "Sourced from Phase 1-6 canonical history or Phase 7 canonical panel."
+        },
+        "financial_forecasts": {
+          "status": "missing",
+          "rows": 0,
+          "note": "No standalone forecast CSV found."
+        },
+        "valuation_outputs": {
+          "status": "available_validated",
+          "valuation_method": "residual_income_banking",
+          "rows": 1,
+          "note": "Using residual_income_banking."
+        },
+        "forensic_accounting": {
+          "status": "not_applicable",
+          "rows": 0,
+          "note": "Banks excluded from industrial Beneish/Altman/Sloan panel."
+        },
+        "nlp_filing_intelligence": {
+          "status": "missing",
+          "rows": 0,
+          "note": "Ticker not in Phase 8 12-company subset."
+        },
+        "market_efficiency_backtest": {
+          "status": "missing",
+          "rows": 0,
+          "note": "Ticker not in Phase 9 37-company panel."
+        }
+      },
+      "epistemic_taxonomy": [
+        "FACT",
+        "MANAGEMENT GUIDANCE",
+        "EXTERNAL ESTIMATE",
+        "MODEL ESTIMATE",
+        "ANALYST JUDGMENT"
+      ]
+    }
+  }
+}

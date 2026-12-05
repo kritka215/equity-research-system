@@ -1,0 +1,26 @@
+{
+  "universe_count": 37,
+  "universe_disclosure": "Conditional on 2026 surviving large-cap US equities; survivorship bias NOT eliminated.",
+  "execution_assumptions": {
+    "fundamental_availability": "filing_date + 1 trading day",
+    "execution_lag": "next eligible trading session (t + 1)",
+    "base_one_way_cost_bps": 10.0,
+    "cost_note": "Parameterized estimate, not observed exchange spreads."
+  },
+  "market_efficiency": {
+    "total_tests": 624,
+    "significant_return_dependence_bh_fdr": 109,
+    "significant_volatility_clustering_bh_fdr": 151
+  },
+  "factors_tested": 16,
+  "signals_tested": 9,
+  "strategy_classifications": {
+    "not_supported": 13,
+    "exploratory": 3
+  },
+  "caveats": [
+    "N=37 small cross-section; tercile sorting used instead of 10 deciles.",
+    "Phase 8 NLP signals limited to 12 companies (2023-2026); FinBERT unavailable; human labels pending.",
+    "Long-short strategies are hypothetical due to unavailable historical short-borrow fees."
+  ]
+}

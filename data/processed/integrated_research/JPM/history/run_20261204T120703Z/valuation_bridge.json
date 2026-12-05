@@ -1,0 +1,32 @@
+{
+  "ticker": "JPM",
+  "currency": "USD",
+  "valuation_method": "residual_income_banking",
+  "market_price": 310.5299987792969,
+  "base_implied_value": 264.25,
+  "bull_implied_value": 373.97,
+  "bear_implied_value": 0.0849,
+  "base_vs_market_upside_pct": -0.14903551657239233,
+  "comps_reconciliation": [],
+  "reconciliation_note": "DCF / Residual Income and Comparable Multiples are reported separately without mechanical averaging.",
+  "bridge_chain": [
+    {
+      "stage": "1_Macro_Drivers",
+      "count": 1
+    },
+    {
+      "stage": "2_Operating_Assumptions",
+      "count": 4
+    },
+    {
+      "stage": "3_Valuation_Model",
+      "method": "residual_income_banking",
+      "base_value": 264.25
+    },
+    {
+      "stage": "4_Market_Comparison",
+      "market_price": 310.5299987792969,
+      "implied_upside": -0.14903551657239233
+    }
+  ]
+}

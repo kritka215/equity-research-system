@@ -1,0 +1,11 @@
+{
+  "ticker": "MSFT",
+  "company_name": "Microsoft Corporation",
+  "valuation_method": "dcf_fcff_and_comps",
+  "conclusion": "Unattractive",
+  "conclusion_rationale": "Market price exceeds base intrinsic value estimate (-23.4% implied downside) without compensating margin of safety.",
+  "supporting_evidence_count": 3,
+  "contradicting_evidence_count": 4,
+  "generated_at_utc": "2026-12-04T12:06:50Z",
+  "confidence_methodology": "Qualitative evidence-quality rubric (not a calibrated probability of investment success)."
+}

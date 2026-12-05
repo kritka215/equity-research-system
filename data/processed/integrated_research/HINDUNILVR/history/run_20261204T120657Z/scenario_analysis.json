@@ -1,0 +1,27 @@
+{
+  "ticker": "HINDUNILVR.NS",
+  "currency": "INR",
+  "valuation_method": "dcf_fcff_and_comps",
+  "market_price": 2052.5,
+  "scenarios": {
+    "base": {
+      "label": "Base Case",
+      "implied_value_per_share": 946.8,
+      "source": "hindunilvr/valuation (Phase 1/5/6)",
+      "epistemic_label": "MODEL ESTIMATE"
+    },
+    "bull": {
+      "label": "Bull Case",
+      "implied_value_per_share": 1259.7336505984902,
+      "source": "Phase 2/5/6 scenario or sensitivity upper bound",
+      "epistemic_label": "MODEL ESTIMATE"
+    },
+    "bear": {
+      "label": "Bear Case",
+      "implied_value_per_share": 613.81,
+      "source": "Phase 2/5/6 scenario or sensitivity lower bound",
+      "epistemic_label": "MODEL ESTIMATE"
+    }
+  },
+  "macro_driver_count": 4
+}

@@ -1,0 +1,818 @@
+{
+  "metadata": {
+    "report_version": "10.1",
+    "ticker": "HINDUNILVR.NS",
+    "company_name": "Hindustan Unilever Limited",
+    "currency": "INR",
+    "valuation_date": "2026-11-20",
+    "generated_at_utc": "2026-12-04T12:03:04Z",
+    "data_quality_gate": {
+      "historical_financials": {
+        "status": "available_validated",
+        "rows": 4,
+        "note": "Sourced from Phase 1-6 canonical history or Phase 7 canonical panel."
+      },
+      "financial_forecasts": {
+        "status": "missing",
+        "rows": 0,
+        "note": "No standalone forecast CSV found."
+      },
+      "valuation_outputs": {
+        "status": "available_with_caveats",
+        "valuation_method": "dcf_fcff_and_comps",
+        "rows": 4,
+        "note": "Provisional DCF pending full lease-note disclosures."
+      },
+      "forensic_accounting": {
+        "status": "missing",
+        "rows": 0,
+        "note": "Phase 7 forensic panel."
+      },
+      "nlp_filing_intelligence": {
+        "status": "missing",
+        "rows": 0,
+        "note": "Ticker not in Phase 8 12-company subset."
+      },
+      "market_efficiency_backtest": {
+        "status": "missing",
+        "rows": 0,
+        "note": "Ticker not in Phase 9 37-company panel."
+      }
+    }
+  },
+  "sections": {
+    "1_cover_and_overview": {
+      "ticker": "HINDUNILVR.NS",
+      "slug": "hindunilvr",
+      "company_name": "Hindustan Unilever Limited",
+      "exchange": "NSE",
+      "reporting_currency": "INR",
+      "accounting_standard": "ind_as_116",
+      "archetype": "consumer_staples_fmcg",
+      "sector": "consumer_staples_fmcg",
+      "valuation_method": "dcf_fcff_and_comps",
+      "valuation_date": "2026-11-20",
+      "market_price": 2052.5,
+      "market_price_date": "2026-11-20",
+      "market_price_source": "HINDUNILVR.NS_20261204.csv",
+      "peers": [
+        "NESTLEIND.NS",
+        "BRITANNIA.NS",
+        "ITC.NS",
+        "GODREJCP.NS",
+        "PG",
+        "CL",
+        "NESN.SW"
+      ],
+      "generated_at_utc": "2026-12-04T12:03:04Z",
+      "data_quality_summary": {
+        "historical_financials": "available_validated",
+        "financial_forecasts": "missing",
+        "valuation_outputs": "available_with_caveats",
+        "forensic_accounting": "missing",
+        "nlp_filing_intelligence": "missing",
+        "market_efficiency_backtest": "missing"
+      }
+    },
+    "2_executive_summary": {
+      "conclusion": "Insufficient evidence",
+      "rationale": "Base dcf_fcff_and_comps implies -53.9% vs market price, but valuation is provisional (Provisional DCF pending full lease-note disclosures.).",
+      "base_implied_value": 946.8,
+      "market_price": 2052.5,
+      "base_vs_market_upside_pct": -0.5387088915956151,
+      "supporting_count": 1,
+      "contradicting_count": 2
+    },
+    "3_business_model_and_industry": {
+      "archetype": "consumer_staples_fmcg",
+      "sector": "consumer_staples_fmcg",
+      "accounting_standard": "ind_as_116",
+      "peers": [
+        "NESTLEIND.NS",
+        "BRITANNIA.NS",
+        "ITC.NS",
+        "GODREJCP.NS",
+        "PG",
+        "CL",
+        "NESN.SW"
+      ]
+    },
+    "4_macro_and_industry_outlook": {
+      "ticker": "HINDUNILVR.NS",
+      "archetype": "consumer_staples_fmcg",
+      "currency": "INR",
+      "driver_count": 4,
+      "drivers": [
+        {
+          "macro_code": "CPIAUCSL",
+          "macro_variable": "US Consumer Price Index (Headline)",
+          "latest_value": 337.476,
+          "unit": "index",
+          "observation_date": "2026-10-01",
+          "source_file": "CPIAUCSL_20261125.csv",
+          "observation_epistemic_label": "FACT",
+          "transmission_mechanism": "Drives input-cost inflation (COGS/SG&A) and tests consumer pricing power.",
+          "industry_impact": "Impacts consumer_staples_fmcg demand/cost/discount structure.",
+          "company_exposure": "HINDUNILVR.NS (INR, ind_as_116) \u2014 qualitative exposure assessment.",
+          "exposure_epistemic_label": "ANALYST JUDGMENT",
+          "operating_driver": "Gross Margin & Operating Expense Growth",
+          "forecast_input": "Gross Margin & Operating Expense Growth",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "direction_rationale": "Persistent inflation compresses margins unless offset by pricing power."
+        },
+        {
+          "macro_code": "DCOILWTICO",
+          "macro_variable": "WTI Crude Oil Price",
+          "latest_value": 89.53,
+          "unit": "USD/bbl",
+          "observation_date": "2026-11-17",
+          "source_file": "DCOILWTICO_20261125.csv",
+          "observation_epistemic_label": "FACT",
+          "transmission_mechanism": "Impacts freight, logistics, packaging, and petrochemical input costs.",
+          "industry_impact": "Impacts consumer_staples_fmcg demand/cost/discount structure.",
+          "company_exposure": "HINDUNILVR.NS (INR, ind_as_116) \u2014 qualitative exposure assessment.",
+          "exposure_epistemic_label": "ANALYST JUDGMENT",
+          "operating_driver": "COGS & Gross Margin",
+          "forecast_input": "COGS & Gross Margin",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "direction_rationale": "Higher crude prices create freight and raw-material margin headwinds."
+        },
+        {
+          "macro_code": "INDIRLTLT01STM",
+          "macro_variable": "India 10-Year Government Bond Yield",
+          "latest_value": 7.38,
+          "unit": "%",
+          "observation_date": "2026-10-01",
+          "source_file": "INDIRLTLT01STM_20261204.csv",
+          "observation_epistemic_label": "FACT",
+          "transmission_mechanism": "Sets local INR risk-free rate in WACC and reflects domestic monetary conditions.",
+          "industry_impact": "Impacts consumer_staples_fmcg demand/cost/discount structure.",
+          "company_exposure": "HINDUNILVR.NS (INR, ind_as_116) \u2014 qualitative exposure assessment.",
+          "exposure_epistemic_label": "ANALYST JUDGMENT",
+          "operating_driver": "INR WACC & Discount Rate",
+          "forecast_input": "INR WACC & Discount Rate",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "direction_rationale": "Higher local yields raise INR discount rate."
+        },
+        {
+          "macro_code": "DEXINUS",
+          "macro_variable": "INR / USD Exchange Rate",
+          "latest_value": 92.91,
+          "unit": "INR per USD",
+          "observation_date": "2026-11-23",
+          "source_file": "DEXINUS_20261204.csv",
+          "observation_epistemic_label": "FACT",
+          "transmission_mechanism": "Affects imported raw material costs (palm oil, packaging) in INR.",
+          "industry_impact": "Impacts consumer_staples_fmcg demand/cost/discount structure.",
+          "company_exposure": "HINDUNILVR.NS (INR, ind_as_116) \u2014 qualitative exposure assessment.",
+          "exposure_epistemic_label": "ANALYST JUDGMENT",
+          "operating_driver": "Gross Margin (Input Cost)",
+          "forecast_input": "Gross Margin (Input Cost)",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "direction_rationale": "INR depreciation raises imported commodity costs."
+        }
+      ]
+    },
+    "5_historical_financial_performance": {
+      "epistemic_label": "FACT",
+      "periods": [
+        {
+          "fiscal_year": 2023,
+          "revenue": 595490.0,
+          "cost_of_revenue": 327190.0,
+          "gross_profit": 268300.0,
+          "operating_income": 130100.0,
+          "interest_expense": 1140.0,
+          "interest_income": 4110.0,
+          "pretax_income": 133440.0,
+          "tax_expense": 32010.0,
+          "net_income": 101430.0,
+          "shares_diluted": 2349.59,
+          "cash": 7140.0,
+          "short_term_investments": 73290.0,
+          "receivables": 30790.0,
+          "inventory": 42510.0,
+          "current_assets": 169980.0,
+          "ppe_net": 81120.0,
+          "total_assets": 730870.0,
+          "accounts_payable": 95740.0,
+          "current_liabilities": 120280.0,
+          "current_debt": 980.0,
+          "long_term_debt": 0.0,
+          "lease_liabilities": 11210.0,
+          "equity": 503040.0,
+          "cfo": 99910.0,
+          "capex": 11920.0,
+          "da": 11520.0,
+          "dividends": 84740.0,
+          "sga": 138200.0,
+          "eps_diluted": 43.16923378121289,
+          "total_liabilities": 227830.0,
+          "buybacks": 0.0,
+          "sbc": 0.0
+        },
+        {
+          "fiscal_year": 2024,
+          "revenue": 609660.0,
+          "cost_of_revenue": 308920.0,
+          "gross_profit": 300740.0,
+          "operating_income": 134470.0,
+          "interest_expense": 3340.0,
+          "interest_income": 5460.0,
+          "pretax_income": 139260.0,
+          "tax_expense": 36440.0,
+          "net_income": 102820.0,
+          "shares_diluted": 2349.59,
+          "cash": 8250.0,
+          "short_term_investments": 120520.0,
+          "receivables": 29970.0,
+          "inventory": 40220.0,
+          "current_assets": 213240.0,
+          "ppe_net": 91430.0,
+          "total_assets": 784990.0,
+          "accounts_payable": 104860.0,
+          "current_liabilities": 128790.0,
+          "current_debt": 130.0,
+          "long_term_debt": 0.0,
+          "lease_liabilities": 14710.0,
+          "equity": 512180.0,
+          "cfo": 154690.0,
+          "capex": 14770.0,
+          "da": 12160.0,
+          "dividends": 94160.0,
+          "sga": 166270.0,
+          "eps_diluted": 43.760826356938864,
+          "total_liabilities": 272810.0,
+          "buybacks": 0.0,
+          "sbc": 0.0
+        },
+        {
+          "fiscal_year": 2025,
+          "revenue": 605730.0,
+          "cost_of_revenue": 309650.0,
+          "gross_profit": 296080.0,
+          "operating_income": 134530.0,
+          "interest_expense": 3810.0,
+          "interest_income": 7550.0,
+          "pretax_income": 144280.0,
+          "tax_expense": 37480.0,
+          "net_income": 106800.0,
+          "shares_diluted": 2349.59,
+          "cash": 60710.0,
+          "short_term_investments": 59350.0,
+          "receivables": 38190.0,
+          "inventory": 44150.0,
+          "current_assets": 220510.0,
+          "ppe_net": 96900.0,
+          "total_assets": 798800.0,
+          "accounts_payable": 113150.0,
+          "current_liabilities": 165370.0,
+          "current_debt": 10.0,
+          "long_term_debt": 0.0,
+          "lease_liabilities": 16470.0,
+          "equity": 494020.0,
+          "cfo": 118860.0,
+          "capex": 12750.0,
+          "da": 13630.0,
+          "dividends": 124730.0,
+          "sga": 161550.0,
+          "eps_diluted": 45.45473891189526,
+          "total_liabilities": 304780.0,
+          "buybacks": 0.0,
+          "sbc": 0.0
+        },
+        {
+          "fiscal_year": 2026,
+          "revenue": 637630.0,
+          "cost_of_revenue": 328360.0,
+          "gross_profit": 309270.0,
+          "operating_income": 137210.0,
+          "interest_expense": 4100.0,
+          "interest_income": 5460.0,
+          "pretax_income": 138120.0,
+          "tax_expense": 31600.0,
+          "net_income": 106520.0,
+          "shares_diluted": 2349.59,
+          "cash": 25830.0,
+          "short_term_investments": 58260.0,
+          "receivables": 33790.0,
+          "inventory": 47890.0,
+          "current_assets": 190210.0,
+          "ppe_net": 91170.0,
+          "total_assets": 797520.0,
+          "accounts_payable": 133250.0,
+          "current_liabilities": 155490.0,
+          "current_debt": 0.0,
+          "long_term_debt": 0.0,
+          "lease_liabilities": 14780.0,
+          "equity": 487380.0,
+          "cfo": 109990.0,
+          "capex": 13610.0,
+          "da": 14360.0,
+          "dividends": 101240.0,
+          "sga": 172060.0,
+          "eps_diluted": 45.33556918441089,
+          "total_liabilities": 310140.0,
+          "buybacks": 0.0,
+          "sbc": 0.0
+        }
+      ]
+    },
+    "6_financial_forecasts": {
+      "epistemic_label": "MODEL ESTIMATE",
+      "rows": []
+    },
+    "7_forensic_accounting": {
+      "epistemic_label": "MODEL ESTIMATE",
+      "note": "Forensic indicators are screening diagnostics, not proof of fraud or distress.",
+      "records": []
+    },
+    "8_management_and_filing_intelligence": {
+      "epistemic_label": "MANAGEMENT GUIDANCE / FACT",
+      "nlp_summary": [],
+      "limitations": [
+        "FinBERT unavailable_dependency in current Python 3.14 environment.",
+        "100-observation human validation dataset remains pending_human_annotation."
+      ]
+    },
+    "9_valuation": {
+      "epistemic_label": "MODEL ESTIMATE",
+      "scenarios": {
+        "ticker": "HINDUNILVR.NS",
+        "currency": "INR",
+        "valuation_method": "dcf_fcff_and_comps",
+        "market_price": 2052.5,
+        "scenarios": {
+          "base": {
+            "label": "Base Case",
+            "implied_value_per_share": 946.8,
+            "source": "hindunilvr/valuation (Phase 1/5/6)",
+            "epistemic_label": "MODEL ESTIMATE"
+          },
+          "bull": {
+            "label": "Bull Case",
+            "implied_value_per_share": 1259.7336505984902,
+            "source": "Phase 2/5/6 scenario or sensitivity upper bound",
+            "epistemic_label": "MODEL ESTIMATE"
+          },
+          "bear": {
+            "label": "Bear Case",
+            "implied_value_per_share": 613.81,
+            "source": "Phase 2/5/6 scenario or sensitivity lower bound",
+            "epistemic_label": "MODEL ESTIMATE"
+          }
+        },
+        "macro_driver_count": 4
+      },
+      "valuation_bridge": {
+        "ticker": "HINDUNILVR.NS",
+        "currency": "INR",
+        "valuation_method": "dcf_fcff_and_comps",
+        "market_price": 2052.5,
+        "base_implied_value": 946.8,
+        "bull_implied_value": 1259.7336505984902,
+        "bear_implied_value": 613.81,
+        "base_vs_market_upside_pct": -0.5387088915956151,
+        "comps_reconciliation": [],
+        "reconciliation_note": "DCF / Residual Income and Comparable Multiples are reported separately without mechanical averaging.",
+        "bridge_chain": [
+          {
+            "stage": "1_Macro_Drivers",
+            "count": 4
+          },
+          {
+            "stage": "2_Operating_Assumptions",
+            "count": 7
+          },
+          {
+            "stage": "3_Valuation_Model",
+            "method": "dcf_fcff_and_comps",
+            "base_value": 946.8
+          },
+          {
+            "stage": "4_Market_Comparison",
+            "market_price": 2052.5,
+            "implied_upside": -0.5387088915956151
+          }
+        ]
+      }
+    },
+    "10_integrated_investment_thesis": {
+      "thesis": {
+        "ticker": "HINDUNILVR.NS",
+        "company_name": "Hindustan Unilever Limited",
+        "valuation_method": "dcf_fcff_and_comps",
+        "conclusion": "Insufficient evidence",
+        "conclusion_rationale": "Base dcf_fcff_and_comps implies -53.9% vs market price, but valuation is provisional (Provisional DCF pending full lease-note disclosures.).",
+        "supporting_evidence_count": 1,
+        "contradicting_evidence_count": 2,
+        "generated_at_utc": "2026-12-04T12:03:04Z",
+        "confidence_methodology": "Qualitative evidence-quality rubric (not a calibrated probability of investment success)."
+      },
+      "propositions": [
+        {
+          "proposition_id": "TH-QUALITY",
+          "category": "Business Quality",
+          "claim": "Hindustan Unilever Limited (HINDUNILVR.NS) operates a consumer_staples_fmcg model under ind_as_116.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-3114cce12287",
+            "ASM-42a2b2ef39f8",
+            "ASM-90476300236d",
+            "ASM-0500977b90b7",
+            "ASM-5af8abdda0b8"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Low",
+          "status": "neutral_or_inconclusive",
+          "last_updated": "2026-12-04T12:03:04Z"
+        },
+        {
+          "proposition_id": "TH-GROWTH",
+          "category": "Growth",
+          "claim": "Revenue trajectory reflects consumer_staples_fmcg demand and reinvestment.",
+          "supporting_evidence": [
+            "[FACT] YoY revenue growth = +5.27%"
+          ],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-3114cce12287",
+            "ASM-42a2b2ef39f8",
+            "ASM-90476300236d",
+            "ASM-0500977b90b7",
+            "ASM-5af8abdda0b8"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Medium-High",
+          "status": "supported_by_available_evidence",
+          "last_updated": "2026-12-04T12:03:04Z"
+        },
+        {
+          "proposition_id": "TH-PROFITABILITY",
+          "category": "Profitability",
+          "claim": "Operating margins depend on pricing power, mix, and cost discipline.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [
+            "[FACT] Operating margin delta = -0.69%"
+          ],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-3114cce12287",
+            "ASM-42a2b2ef39f8",
+            "ASM-90476300236d",
+            "ASM-0500977b90b7",
+            "ASM-5af8abdda0b8"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Medium",
+          "status": "challenged_by_available_evidence",
+          "last_updated": "2026-12-04T12:03:04Z"
+        },
+        {
+          "proposition_id": "TH-HEALTH",
+          "category": "Financial Health",
+          "claim": "Balance sheet, cash conversion, and forensic quality indicators remain intact.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-3114cce12287",
+            "ASM-42a2b2ef39f8",
+            "ASM-90476300236d",
+            "ASM-0500977b90b7",
+            "ASM-5af8abdda0b8"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Insufficient Evidence",
+          "status": "inconclusive_missing_data",
+          "last_updated": "2026-12-04T12:03:04Z"
+        },
+        {
+          "proposition_id": "TH-VALUATION",
+          "category": "Valuation",
+          "claim": "Intrinsic value assessed via dcf_fcff_and_comps relative to market price.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [
+            "[MODEL ESTIMATE] Base intrinsic value implies -53.9% downside vs market price."
+          ],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-3114cce12287",
+            "ASM-42a2b2ef39f8",
+            "ASM-90476300236d",
+            "ASM-0500977b90b7",
+            "ASM-5af8abdda0b8"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Medium",
+          "status": "challenged_by_available_evidence",
+          "last_updated": "2026-12-04T12:03:04Z"
+        },
+        {
+          "proposition_id": "TH-RISK",
+          "category": "Risk",
+          "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+          "supporting_evidence": [],
+          "contradicting_evidence": [],
+          "neutral_evidence": [],
+          "related_assumptions": [
+            "ASM-3114cce12287",
+            "ASM-42a2b2ef39f8",
+            "ASM-90476300236d",
+            "ASM-0500977b90b7",
+            "ASM-5af8abdda0b8"
+          ],
+          "valuation_impact": "dcf_fcff_and_comps",
+          "confidence_level": "Low",
+          "status": "neutral_or_inconclusive",
+          "last_updated": "2026-12-04T12:03:04Z"
+        }
+      ]
+    },
+    "11_assumption_register_summary": {
+      "validation": {
+        "status": "PASS",
+        "total_assumptions": 7,
+        "by_source_type": {
+          "ANALYST JUDGMENT": 4,
+          "MODEL ESTIMATE": 2,
+          "FACT": 1
+        },
+        "issues": []
+      },
+      "top_assumptions": [
+        {
+          "assumption_id": "ASM-3114cce12287",
+          "ticker": "HINDUNILVR.NS",
+          "currency": "INR",
+          "assumption_name": "Latest Historical Revenue",
+          "assumption_category": "Historical Baseline",
+          "model_variable": "base_revenue",
+          "base_case_value": 637630.0,
+          "bull_case_value": 637630.0,
+          "bear_case_value": 637630.0,
+          "unit": "INR_M",
+          "effective_period": "FY2026.0",
+          "source_type": "FACT",
+          "source_reference": "hindunilvr/canonical_annual_history.csv",
+          "source_date": "2026-11-20",
+          "historical_reference": "FY2026.0",
+          "macro_driver": "",
+          "transmission_mechanism": "Reported historical top-line demand",
+          "company_exposure": "Observed historical baseline",
+          "rationale": "Audited SEC/Exchange filing baseline.",
+          "confidence_level": "High",
+          "validation_status": "validated",
+          "valuation_impact": "Forecast Starting Revenue",
+          "created_at": "2026-12-04T12:03:04Z",
+          "updated_at": "2026-12-04T12:03:04Z"
+        },
+        {
+          "assumption_id": "ASM-42a2b2ef39f8",
+          "ticker": "HINDUNILVR.NS",
+          "currency": "INR",
+          "assumption_name": "Forecast Revenue Growth",
+          "assumption_category": "Operating Driver",
+          "model_variable": "revenue_growth",
+          "base_case_value": NaN,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "ratio",
+          "effective_period": "Forecast Horizon",
+          "source_type": "MODEL ESTIMATE",
+          "source_reference": "config/HINDUNILVR.yaml",
+          "source_date": "2026-11-20",
+          "historical_reference": "Historical CAGR",
+          "macro_driver": "CPIAUCSL",
+          "transmission_mechanism": "Macro demand and pricing volume transmission",
+          "company_exposure": "HINDUNILVR.NS revenue mix",
+          "rationale": "Scenario growth rates configured from Phase 2/5/6 model.",
+          "confidence_level": "Medium",
+          "validation_status": "validated",
+          "valuation_impact": "Forecast Revenue & FCFF",
+          "created_at": "2026-12-04T12:03:04Z",
+          "updated_at": "2026-12-04T12:03:04Z"
+        },
+        {
+          "assumption_id": "ASM-90476300236d",
+          "ticker": "HINDUNILVR.NS",
+          "currency": "INR",
+          "assumption_name": "Discount Rate (wacc)",
+          "assumption_category": "Valuation Parameter",
+          "model_variable": "wacc",
+          "base_case_value": 0.1232,
+          "bull_case_value": 0.1157,
+          "bear_case_value": 0.1307,
+          "unit": "ratio",
+          "effective_period": "Valuation Date",
+          "source_type": "MODEL ESTIMATE",
+          "source_reference": "hindunilvr/valuation",
+          "source_date": "2026-11-20",
+          "historical_reference": "FRED Risk-Free + Beta",
+          "macro_driver": "INDIRLTLT01STM",
+          "transmission_mechanism": "Sovereign yield shifts cost of capital",
+          "company_exposure": "HINDUNILVR.NS capital structure",
+          "rationale": "Phase 1/5/6 discount rate input.",
+          "confidence_level": "Medium",
+          "validation_status": "validated",
+          "valuation_impact": "DCF / Residual Income Equity Value",
+          "created_at": "2026-12-04T12:03:04Z",
+          "updated_at": "2026-12-04T12:03:04Z"
+        },
+        {
+          "assumption_id": "ASM-0500977b90b7",
+          "ticker": "HINDUNILVR.NS",
+          "currency": "INR",
+          "assumption_name": "Macro Exposure: US Consumer Price Index (Headline)",
+          "assumption_category": "Macro Transmission",
+          "model_variable": "Gross Margin & Operating Expense Growth",
+          "base_case_value": 337.476,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "index",
+          "effective_period": "2026-10-01",
+          "source_type": "ANALYST JUDGMENT",
+          "source_reference": "CPIAUCSL_20261125.csv",
+          "source_date": "2026-10-01",
+          "historical_reference": "FRED historical series",
+          "macro_driver": "CPIAUCSL",
+          "transmission_mechanism": "Drives input-cost inflation (COGS/SG&A) and tests consumer pricing power.",
+          "company_exposure": "HINDUNILVR.NS (INR, ind_as_116) \u2014 qualitative exposure assessment.",
+          "rationale": "Persistent inflation compresses margins unless offset by pricing power.",
+          "confidence_level": "Low-Medium",
+          "validation_status": "validated",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "created_at": "2026-12-04T12:03:04Z",
+          "updated_at": "2026-12-04T12:03:04Z"
+        },
+        {
+          "assumption_id": "ASM-5af8abdda0b8",
+          "ticker": "HINDUNILVR.NS",
+          "currency": "INR",
+          "assumption_name": "Macro Exposure: WTI Crude Oil Price",
+          "assumption_category": "Macro Transmission",
+          "model_variable": "COGS & Gross Margin",
+          "base_case_value": 89.53,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "USD/bbl",
+          "effective_period": "2026-11-17",
+          "source_type": "ANALYST JUDGMENT",
+          "source_reference": "DCOILWTICO_20261125.csv",
+          "source_date": "2026-11-17",
+          "historical_reference": "FRED historical series",
+          "macro_driver": "DCOILWTICO",
+          "transmission_mechanism": "Impacts freight, logistics, packaging, and petrochemical input costs.",
+          "company_exposure": "HINDUNILVR.NS (INR, ind_as_116) \u2014 qualitative exposure assessment.",
+          "rationale": "Higher crude prices create freight and raw-material margin headwinds.",
+          "confidence_level": "Low-Medium",
+          "validation_status": "validated",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "created_at": "2026-12-04T12:03:04Z",
+          "updated_at": "2026-12-04T12:03:04Z"
+        },
+        {
+          "assumption_id": "ASM-e8b1eeab9461",
+          "ticker": "HINDUNILVR.NS",
+          "currency": "INR",
+          "assumption_name": "Macro Exposure: India 10-Year Government Bond Yield",
+          "assumption_category": "Macro Transmission",
+          "model_variable": "INR WACC & Discount Rate",
+          "base_case_value": 7.38,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "%",
+          "effective_period": "2026-10-01",
+          "source_type": "ANALYST JUDGMENT",
+          "source_reference": "INDIRLTLT01STM_20261204.csv",
+          "source_date": "2026-10-01",
+          "historical_reference": "FRED historical series",
+          "macro_driver": "INDIRLTLT01STM",
+          "transmission_mechanism": "Sets local INR risk-free rate in WACC and reflects domestic monetary conditions.",
+          "company_exposure": "HINDUNILVR.NS (INR, ind_as_116) \u2014 qualitative exposure assessment.",
+          "rationale": "Higher local yields raise INR discount rate.",
+          "confidence_level": "Low-Medium",
+          "validation_status": "validated",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "created_at": "2026-12-04T12:03:04Z",
+          "updated_at": "2026-12-04T12:03:04Z"
+        },
+        {
+          "assumption_id": "ASM-990e8fce56e9",
+          "ticker": "HINDUNILVR.NS",
+          "currency": "INR",
+          "assumption_name": "Macro Exposure: INR / USD Exchange Rate",
+          "assumption_category": "Macro Transmission",
+          "model_variable": "Gross Margin (Input Cost)",
+          "base_case_value": 92.91,
+          "bull_case_value": NaN,
+          "bear_case_value": NaN,
+          "unit": "INR per USD",
+          "effective_period": "2026-11-23",
+          "source_type": "ANALYST JUDGMENT",
+          "source_reference": "DEXINUS_20261204.csv",
+          "source_date": "2026-11-23",
+          "historical_reference": "FRED historical series",
+          "macro_driver": "DEXINUS",
+          "transmission_mechanism": "Affects imported raw material costs (palm oil, packaging) in INR.",
+          "company_exposure": "HINDUNILVR.NS (INR, ind_as_116) \u2014 qualitative exposure assessment.",
+          "rationale": "INR depreciation raises imported commodity costs.",
+          "confidence_level": "Low-Medium",
+          "validation_status": "validated",
+          "valuation_impact": "FCFF and/or WACC discount rate",
+          "created_at": "2026-12-04T12:03:04Z",
+          "updated_at": "2026-12-04T12:03:04Z"
+        }
+      ]
+    },
+    "12_evidence_monitor": {
+      "ticker": "HINDUNILVR.NS",
+      "evaluated_at_utc": "2026-12-04T12:03:04Z",
+      "total_evidence_items": 2,
+      "supporting_count": 1,
+      "contradicting_count": 1,
+      "neutral_count": 0,
+      "uncertain_requires_review_count": 0,
+      "thesis_version": 1,
+      "thesis_delta": "initial_baseline",
+      "supported_source_types": [
+        "SEC 10-K/10-Q filings",
+        "Phase 7 forensic panel",
+        "Phase 1-6 financials",
+        "FRED macro series"
+      ],
+      "continuous_internet_monitoring": false
+    },
+    "13_risk_assessment": [
+      {
+        "proposition_id": "TH-RISK",
+        "category": "Risk",
+        "claim": "Macro, competitive, execution, and disclosure risks could impair intrinsic value.",
+        "supporting_evidence": [],
+        "contradicting_evidence": [],
+        "neutral_evidence": [],
+        "related_assumptions": [
+          "ASM-3114cce12287",
+          "ASM-42a2b2ef39f8",
+          "ASM-90476300236d",
+          "ASM-0500977b90b7",
+          "ASM-5af8abdda0b8"
+        ],
+        "valuation_impact": "dcf_fcff_and_comps",
+        "confidence_level": "Low",
+        "status": "neutral_or_inconclusive",
+        "last_updated": "2026-12-04T12:03:04Z"
+      }
+    ],
+    "14_investment_conclusion": {
+      "conclusion": "Insufficient evidence",
+      "rationale": "Base dcf_fcff_and_comps implies -53.9% vs market price, but valuation is provisional (Provisional DCF pending full lease-note disclosures.).",
+      "epistemic_label": "ANALYST JUDGMENT"
+    },
+    "15_sources_and_methodology": {
+      "data_quality_gate": {
+        "historical_financials": {
+          "status": "available_validated",
+          "rows": 4,
+          "note": "Sourced from Phase 1-6 canonical history or Phase 7 canonical panel."
+        },
+        "financial_forecasts": {
+          "status": "missing",
+          "rows": 0,
+          "note": "No standalone forecast CSV found."
+        },
+        "valuation_outputs": {
+          "status": "available_with_caveats",
+          "valuation_method": "dcf_fcff_and_comps",
+          "rows": 4,
+          "note": "Provisional DCF pending full lease-note disclosures."
+        },
+        "forensic_accounting": {
+          "status": "missing",
+          "rows": 0,
+          "note": "Phase 7 forensic panel."
+        },
+        "nlp_filing_intelligence": {
+          "status": "missing",
+          "rows": 0,
+          "note": "Ticker not in Phase 8 12-company subset."
+        },
+        "market_efficiency_backtest": {
+          "status": "missing",
+          "rows": 0,
+          "note": "Ticker not in Phase 9 37-company panel."
+        }
+      },
+      "epistemic_taxonomy": [
+        "FACT",
+        "MANAGEMENT GUIDANCE",
+        "EXTERNAL ESTIMATE",
+        "MODEL ESTIMATE",
+        "ANALYST JUDGMENT"
+      ]
+    }
+  }
+}
