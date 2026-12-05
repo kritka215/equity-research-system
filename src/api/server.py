@@ -387,20 +387,24 @@ def _run_job(job_id: str, ticker: str) -> None:
 class ResearchAPIHandler(BaseHTTPRequestHandler):
     """REST JSON handler for the Phase 11 local frontend."""
 
+    def _cors_origin(self) -> str:
+        return os.environ.get("CORS_ORIGIN", "*").strip() or "*"
+
     def _send_json(self, payload: Any, status: int = 200) -> None:
         body = json.dumps(_clean_json(payload)).encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
-        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Origin", self._cors_origin())
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
         self.send_header("Access-Control-Allow-Headers", "Content-Type")
+        self.send_header("Cache-Control", "no-store")
         self.end_headers()
         self.wfile.write(body)
 
     def do_OPTIONS(self) -> None:
         self.send_response(204)
-        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Origin", self._cors_origin())
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
         self.send_header("Access-Control-Allow-Headers", "Content-Type")
         self.end_headers()
@@ -410,7 +414,13 @@ class ResearchAPIHandler(BaseHTTPRequestHandler):
         path = unquote(parsed.path).rstrip("/")
 
         if path == "/api/health":
-            self._send_json({"status": "ok", "backend_frozen": True})
+            self._send_json(
+                {
+                    "status": "ok",
+                    "backend_frozen": True,
+                    "data_processed_present": Path("data/processed/integrated_research/NKE/company_snapshot.json").exists(),
+                }
+            )
             return
 
         if path == "/api/companies":
@@ -449,7 +459,7 @@ class ResearchAPIHandler(BaseHTTPRequestHandler):
                 self.send_header("Content-Type", "application/pdf")
                 self.send_header("Content-Disposition", f'inline; filename="{ticker}_Equity_Research_Report.pdf"')
                 self.send_header("Content-Length", str(len(data)))
-                self.send_header("Access-Control-Allow-Origin", "*")
+                self.send_header("Access-Control-Allow-Origin", self._cors_origin())
                 self.end_headers()
                 self.wfile.write(data)
                 return

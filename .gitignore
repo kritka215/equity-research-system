@@ -18,6 +18,7 @@ coverage/
 *.orig
 *.swp
 *.tmp
+processed_data.tar.gz
 data/raw/*
 data/processed/*
 data/external/*

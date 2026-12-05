@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: equity-research-api
+    runtime: python
+    branch: frontend
+    plan: starter
+    buildCommand: pip install -r requirements-api.txt
+    startCommand: python scripts/bootstrap_render_data.py && python -m src.api.server --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    disk:
+      name: equity-research-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: HOST
+        value: "0.0.0.0"
+      - key: CORS_ORIGIN
+        sync: false # Set to your Vercel URL, e.g. https://equity-research.vercel.app (or * for testing)
+      - key: DATA_ARCHIVE_URL
+        sync: false # Optional HTTPS URL to processed_data.tar.gz for first-boot auto-extraction
+      - key: FRED_API_KEY
+        sync: false
+      - key: SEC_USER_AGENT
+        sync: false
