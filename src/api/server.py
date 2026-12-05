@@ -414,12 +414,21 @@ class ResearchAPIHandler(BaseHTTPRequestHandler):
         path = unquote(parsed.path).rstrip("/")
 
         if path == "/api/health":
+            required = ("NKE", "MSFT", "HINDUNILVR", "JPM", "ADS")
+            ir_base = Path("data/processed/integrated_research")
+            missing = [
+                s for s in required if not (ir_base / s / "company_snapshot.json").is_file()
+            ]
+            healthy = len(missing) == 0
             self._send_json(
                 {
-                    "status": "ok",
+                    "status": "ok" if healthy else "degraded",
                     "backend_frozen": True,
-                    "data_processed_present": Path("data/processed/integrated_research/NKE/company_snapshot.json").exists(),
-                }
+                    "data_processed_present": healthy,
+                    "companies_ready": len(required) - len(missing),
+                    "missing_companies": missing,
+                },
+                status=200 if healthy else 503,
             )
             return
 
